@@ -1,0 +1,108 @@
+\section{Extension-field root bounds}\label{sec:extension}
+
+\subsection*{Proof of Theorem~\ref{thm:extension}}
+
+\begin{proof}
+Let \(m=(p-1)/2\), \(v=(p^{e-1}-1)/2\), and
+\(W=Z^{-1}=\sum_i w_it^i\). Frobenius gives
+\[
+W=D^mW(t^p),\qquad Z=D^{m+1}W(t^p).
+\]
+Since \(\deg D^m=p-1\), each \(w_i\) is the product of the coefficients
+of \(D^m\) at the base-\(p\) digits of \(i\).
+Thus \(w_v=w_m^{e-1}\). For \(2\le i<p\), \(\deg D^{m+1}=p+1\)
+gives \([t^{pv+i}]Z=w_v[t^i]Z\).
+There is only one contributing low exponent because \(i+p>p+1\).
+The equality at exponent \(i\) follows by taking \(v=0\).
+
+Let \(\chi\) be the quadratic character of \(k\), extended by zero.
+Taking the finite-field power sum of \((x+x^{-1}-6)^m\) over \(x\ne0\)
+gives
+\[
+\sum_{x\ne0}\chi(x+x^{-1}-6)\equiv-[t^m]D^m=-w_m\pmod p.
+\]
+Only the constant Laurent coefficient contributes because the exponents
+lie between \(-m\) and \(m\). The substitution \(z=x+x^{-1}-6\) has
+\(1+\chi((z+6)^2-4)\) preimages, since the roots of the resulting
+quadratic are nonzero. Summing over \(z\) and writing \(u=z+4\)
+changes the character sum into \(\sum_u\chi(u^3-16u)\).
+For \(p\equiv3\bmod4\), the terms at \(u,-u\) cancel.
+For \(p\equiv1\bmod4\), the only positive multiple of \(p-1\)
+that can occur in \((u^3-16u)^m\) is \(p-1\). Its coefficient is
+\(\binom{m}{m/2}(-16)^{m/2}\ne0\). The power sum is its negative.
+Therefore \(w_m\) vanishes exactly when \(p\equiv3\bmod4\).
+
+As \(n=pv+m\), if \(w_m=0\) and \(p\ge7\), the digits
+\(i=2,\ldots,m+1\) give \(S_{pv+1}=\cdots=S_n=0\), by
+\(2tA=1-t-Z\). This yields the asserted divisibility by \(X^m\).
+At \(p=3\) the digit interval used in this argument guarantees
+divisibility by \(X\). This bound alone gives no repeated-root
+obstruction. Characteristic two is outside the square-root
+identities used here.
+
+For the upper bound, retain \(p\ge433\) and \(p\equiv1\bmod4\).
+The first two coefficients in the tail of \(A\) are
+\(S_{n+1}=w_v S_{m+1}\), \(S_{n+2}=w_v S_{m+2}\).
+The corresponding low indices in \(Z\) are \(m+2,m+3<p\).
+The two low Schr\"oder coefficients cannot both vanish: recurrence
+from index \(m+2\) down to \(3\) would force \(S_1=0\), since
+all backwards divisors \(j-2\) lie in \([1,m]\).
+As \(w_v\ne0\), this gives \(d_0=n+d\) with \(d=1\) or \(2\).
+The leading-coefficient identity from Section~2 gives
+\((\rho/V)(0)=n+d+1=m+d+1\) in \(k\), where
+\(0<m+d+1<p\). In particular, \(\rho/V\) is a unit.
+
+Set \(h=\lfloor(n-27)/7\rfloor\) and suppose there are at least \(n-h\)
+distinct \(\F_q\) roots. Use \eqref{eq:quotient} with \(Q_0=q\), and apply
+Corollary~\ref{lem:operator} with \(s=2\), \(N_2=6\), \(C_2=25\).
+The two centers modulo \(p\) are \(0,m+d+1\), with cyclic gaps
+at least \((p-5)/2\). Hence the initial-order bands are disjoint.
+Because \(q=2n+1\), \(2d_0>q-1\) and \eqref{eq:error}
+has order \(q-1\). The degree after clearing the denominator is at most
+\(q-n+25+7h\le q-2\). Consequently \(Ly=0\).
+
+Here the Laurent constants have step \(p\), even though the quotient
+uses \(q\). The center \(q\) belongs to \(b=0\).
+Every lower center has upper band endpoint below \(q-1\):
+the nearest lower one is at most \(q-(p-5)/2\), and the upper
+allowance is 6. Every higher band starts at or after \(q+(p-9)/2\).
+By Lemma~\ref{lem:solutions} some \(R\) of height at most 12 satisfies
+\begin{equation}\label{eq:extension-contact}
+\ord_0(t^{-q}y-R)\ge(p-9)/2 .
+\end{equation}
+Since \(t^{-q}y=t^{-1}/P-tJ^2V^2/P\), let
+\(M=t^{-1}J-R\) and use \(1/P-J=O(t^{d_0})\).
+The replacements preserve the displayed order because their
+orders are at least \(d_0-1\) and \(d_0+2d-1\). Both exceed
+\((p-9)/2\) because \(e\ge2\).
+The resulting approximation is to \(U=tJ^3V^2\),
+of order \(2d-1\le3\). The relative order is at least
+\((p-15)/2>208\). Lemma~\ref{lem:recovery} at \(s=2\)
+gives a rational solution \(V_*\) of \(\del V_*=\gamma V_*+\rho\)
+with height at most 66.
+
+We show directly that \(V_*\) has no poles. At a pole of order
+\(k\), one has \(1\le k\le66<p\).
+\begin{itemize}
+\item With \(t\) finite and \(tD\ne0\), \(t\) is a local
+coordinate. The differential term increases pole order by one,
+which exceeds the pole order on the right side.
+\item At either point over \(t=0\), comparison of leading
+terms gives \(k\equiv n+2=(p+3)/2\bmod p\), impossible.
+\item At a branch point \(D=0\), the parameter is \(z=Z\).
+Since \(\gamma=3t-1=t(t-3)\ne0\) at that point, leading terms give
+\(-k\equiv1\bmod p\), impossible.
+\item At either pole of \(t\), use \(1/t\) as local parameter.
+The differential term and \(\gamma V_*\) both have possible pole
+order \(k+2\), with respective leading factors \(k,-(n+1)\).
+Thus \(k\equiv(p-1)/2\bmod p\), impossible.
+\end{itemize}
+Therefore \(V_*\) is constant. Comparing \(t^2\) in the differential
+equation gives \(V_*=0\), since \(n+1=(p+1)/2\) in \(k\).
+This forces \(\rho=0\), contradicting the unit \(\rho/V\).
+Finally, \(X^q-X\) is squarefree and contains exactly the monic
+irreducibles over \(k\) of degrees dividing \(e\).
+When \(F_n\) is squarefree, the missing degree is therefore the total
+degree of the factors whose degrees do not divide \(e\).
+\end{proof}
+

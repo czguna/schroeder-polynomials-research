@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the specific manuscript and this preprint candidate version. Author details are pending confirmation."
+title: "Schroeder Polynomials Research"
+type: software
+authors:
+  - name: "[Author name(s) to be supplied]"
+version: "1.0.0-preprint"
+date-released: 2026-12-04
+repository-code: "https://github.com/czguna/schroeder-polynomials-research"

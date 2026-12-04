@@ -1,0 +1,50 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+
+File: BandArithmetic.lean
+'A006318Stage4.gapEstimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A006318Stage4.exclusionAfterHeightBound' depends on axioms: [propext, Quot.sound]
+'A006318Stage4.bulkEstimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+File: SmallDerivative.lean
+'A006318Stage4.constantRationalOfSmallDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+File: Structural.lean
+'A006318Stage5.reflectedProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A006318Stage5.reverseFrobeniusPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A006318Stage5.reciprocalQuotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A006318Stage5.clearedError' depends on axioms: [propext, Quot.sound]
+'A006318Stage5.derivativeNumerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A006318Stage5.invertFactorCounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A006318Stage5.diagonalSquare' depends on axioms: [propext, Quot.sound]
+'A006318Stage5.diagonalSwap' depends on axioms: [propext, Quot.sound]
+
+File: CurveAlgebra.lean
+'A006318Stage6.inversionIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A006318Stage6.noPoleCycle' depends on axioms: [propext, Quot.sound]
+'A006318Stage6.normNumerator' depends on axioms: [propext, Quot.sound]
+'A006318Stage6.squareResiduesModEight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A006318Stage6.oddSignedResidue' depends on axioms: [propext, Quot.sound]
+
+File: SimpleRootParity.lean
+'A006318Stage9.evenCardOfPairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A006318Stage9.evenFixedPointCard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A006318Stage9.singletonTernaryRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A006318Stage9.pairedCountingIdentity' depends on axioms: [propext, Quot.sound]
+
+File: StageTen.lean
+'A006318StageTen.eliminateTail' depends on axioms: [propext, Quot.sound]
+'A006318StageTen.twoSupportingFactors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A006318StageTen.largeOddDivisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A006318StageTen.certificateGcd' depends on axioms: [propext]
+'A006318StageTen.boundaryValues' does not depend on any axioms
+
+File: StageEleven.lean
+'A006318StageEleven.enoughSmallClusters' depends on axioms: [propext, Quot.sound]
+'A006318StageEleven.rootCountBound' depends on axioms: [propext, Quot.sound]
+'A006318StageEleven.cyclicComponentOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A006318StageEleven.firstProjectionDiscriminant' depends on axioms: [propext, Quot.sound]
+'A006318StageEleven.secondProjectionDiscriminant' depends on axioms: [propext, Quot.sound]
+
+File: StageTwelve.lean
+'A006318StageTwelve.involutionRepresentativeEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A006318StageTwelve.unequalBitsSumOne' depends on axioms: [propext, Classical.choice, Quot.sound]

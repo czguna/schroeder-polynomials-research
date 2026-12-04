@@ -1,0 +1,7 @@
+# Selected proof bridges from the research record
+
+**From a divisor to a root deficit.** Reverse $F_n$ through its nominal degree. For the gcd with $X^p-X$ use the square-free field polynomial to identify distinct roots. The reciprocal quotient carries a denominator of degree no larger than the root defect, even if zero is one of the original roots. The finite algebra in [Structural.lean](../../lean/Structural.lean) records this translation, and Paper 1 then estimates the additional degree cost of clearing that denominator.
+
+**A root-pair obstruction at a bad prime.** Given a single simple $\mathbb F_p$-root of a monic reduction, reduce all roots using one chosen prime above $p$. The unique preimage of the residue root is fixed by a Frobenius lift. A graph of pairs commutes with that lift. Its partner must be fixed too, and would yield a second rational residue or contradict simplicity. Only the particular root has to be simple. This makes the certificate valid without testing the full discriminant modulo $p$.
+
+**Why the diagonal bound counts geometric points.** The two exceptional projection values arise from the quadratic fiber with product $2$. Every other finite value has two preimages, and the two ordinary chain points with coordinates all zero or all infinite cannot be used. These two counting adjustments cancel in the upper bound. The chain scheme can have multiplicities; its intersection length counts them and bounds the number of points.

@@ -1,0 +1,95 @@
+\section{Discriminants and complex conjugation}
+\begin{proof}[Proof of Theorem~\ref{thm:disc}]
+First let \(f=X^n+\sum_{j<n} a_jX^j\), with even \(n\ge4\) and
+\(a_j\equiv2\bmod4\). Let \(C\) be multiplication by \(X\) on
+\(\Z_2[X]/(f)\), \(g=f'/2\), and
+\(\epsilon=(n/2)\bmod2\). In the quotient modulo \(2\), \(C\)
+is nilpotent and \(g(0)=1\). Hence \(\det g(C)\) is odd, and
+\[
+ \Disc f=(-1)^{n/2}2^n\det g(C).
+\]
+
+For \(f_1=f+4h\), \(\deg h<n\), let \(C_1=C+4B\) and
+\(g_1=g+2h'\). The operator \(B\) kills \(1,X,\ldots,X^{n-2}\)
+and sends \(X^{n-1}\) to \(-h\). To compare the two determinants first
+keep \(C\) fixed and put \(J=g(C)^{-1}h'(C)=j(C)\) for
+\(\deg j<n\). Then
+\[
+ \frac{\det g_1(C)}{\det g(C)}\equiv
+ 1+2\Tr J+4e_2(J)\pmod8 ,
+\]
+where \(e_2(J)=[z^2]\det(1+zJ)\).
+With \(h_1=[X]h\), the diagonal of \(J\bmod2\) is constant \(h_1\),
+so \(e_2(J)\equiv\epsilon h_1\bmod2\).
+Newton's identities give \(\Tr(C^k)\equiv-2k\bmod4\)
+for \(1\le k<n\): all earlier power sums are even, leaving only
+\(-ka_{n-k}\) modulo \(4\). In \(\F_2[X]/(X^n)\) we have
+\[
+ g=1+X^2+\cdots+X^{n-2}+\epsilon X^{n-1},\qquad
+ g^{-1}=1+X^2+\epsilon X^{n-1}.
+\]
+Thus \(j_0\equiv h_1\) and the only possible odd-power coefficient
+of \(j\bmod2\) is \(j_{n-1}=\epsilon h_1\). It follows that
+\(\Tr J\equiv n h_1-2\epsilon h_1\equiv0\bmod4\).
+The first determinant ratio is \(1+4\epsilon h_1\bmod8\).
+
+Now keep \(g_1\) fixed and vary \(C\). Expanding modulo \(8\) leaves
+only terms linear in \(4B\); cyclic invariance of the trace and
+commutation of polynomials in \(C\) give the second ratio
+\[
+ \frac{\det g_1(C_1)}{\det g_1(C)}
+ \equiv 1+4\Tr(Bg'(C)g(C)^{-1})\pmod8 .
+\]
+Indeed, the derivative of \(C^j\) in direction \(B\) is the sum
+of the \(j\) products \(C^iBC^{j-1-i}\), all of which give the
+same trace after multiplication by \(g_1(C)^{-1}\).
+The trace of \(BL(C)\) modulo \(2\) equals the coefficient of
+\(X^{n-1}\) in \(-hL\bmod X^n\).
+Since \(g'=\epsilon X^{n-2}\bmod2\), the trace is \(\epsilon h_1\).
+Multiplication of the two ratios proves that \(\det g(C)\bmod8\)
+depends only on the indicated coefficient class.
+
+Take \(f_0=X^n+2\sum_{j<n}X^j\), and write \(N\) for the norm from
+the field of an Eisenstein root \(\alpha\). From
+\((X-1)f_0=X^{n+1}+X^n-2\) we get
+\[
+ 2(\alpha-1)g_0(\alpha)=\alpha^{n-1}((n+1)\alpha+n).
+\]
+Here \(N(\alpha)=2\), \(N(\alpha-1)=2n+1\), and
+\(N((n+1)\alpha+n)=(n+1)^n f_0(-n/(n+1))\). Substituting this
+last argument in \((X-1)f_0\) yields
+\[
+ N(g_0(\alpha))=\frac{(n+1)^{n+1}-n^n/2}{(2n+1)^2}
+ \equiv n+1\pmod8 .
+\]
+The congruence follows since \(8\mid n^n/2\) and odd squares
+are \(1\bmod8\). This gives the valuation and unit formulas for \(F_n\).
+
+For the real sign, let \(a=3-2\sqrt2,\ b=3+2\sqrt2\).
+The probability measure
+\[
+ d\mu(y)=\frac{\sqrt{(b-y)(y-a)}}{2\pi y}\,dy,\qquad a<y<b,
+\]
+has moments \(S_j\), in agreement with the Schr\"oder moment
+representation in \cite{barry}. To see this directly, put
+\(y=3+2\sqrt2\cos\theta\) in the transform of the density without
+the \(1/y\) factor. The integral
+\(\int_0^\pi (z-c\cos\theta)^{-1}d\theta=\pi/\sqrt{z^2-c^2}\)
+for \(z>|c|\) follows by the half-angle substitution. Dividing
+\(\sin^2\theta\) by the resulting linear denominator gives the
+transform \((z-3-\sqrt{(z-3)^2-8})/2\) for \(z>b\).
+By symmetry about \(3\) this expression at \(z=6\) also gives the
+mass of \(\mu\), namely \(1\). The identity
+\(1/(y(z-y))=z^{-1}(1/y+1/(z-y))\) gives its transform
+\((z-1-\sqrt{z^2-6z+1})/(2z)=S(1/z)/z\), proving the moment claim.
+For even \(n\),
+\[
+ F_n(x)=\int_a^b \frac{x^{n+1}-y^{n+1}}{x-y}\,d\mu(y)>0
+ \qquad (x\in\mathbb R).
+\]
+The difference quotient is positive off the diagonal by monotonicity
+of the odd power. Thus complex conjugation swaps \(n/2\) pairs of
+roots, and the real sign of the discriminant is \((-1)^{n/2}\).
+A rational square requires \(4\mid n\) by the real sign, and the
+unit modulo \(8\) then requires \(8\mid n\).
+\end{proof}

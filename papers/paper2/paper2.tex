@@ -1,0 +1,72 @@
+\documentclass[11pt]{amsart}
+\usepackage{mathtools,amssymb}
+\usepackage[margin=1.1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Disc}{\operatorname{Disc}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\title[Ramification and irreducible reductions]{Ramification, Galois Groups, and Irreducible Reductions of Schr\"oder Polynomials}
+\author[Author to be supplied]{[Author name to be supplied]}
+\address{[Affiliation or independent researcher designation to be supplied]}
+\email{[Contact email to be supplied]}
+\date{December 4, 2026 \quad Local preprint candidate}
+\subjclass[2020]{Primary 12F10. Secondary 11S15, 20B15, 12E20.}
+\keywords{Schr\"oder polynomials, wild inertia, Galois groups, irreducible reductions}
+\begin{document}
+\begin{abstract}
+For the monic polynomial \(F_n(X)=\sum_{j=0}^n S_jX^{n-j}\) of large
+Schr\"oder numbers we study irreducibility over the rationals and the
+existence of irreducible reductions. For twice an odd prime \(m\ge5\),
+the Galois group is symmetric or preserves pairs with a nonsolvable
+doubly transitive action on the pairs. No irreducible reduction exists
+exactly when the actual permutation group is the index-two subgroup of
+the pair wreath product in which the parity of the flips equals the
+sign on the pairs. This can occur only for \(m\equiv5,7\bmod8\).
+In particular \(m\equiv1,3\bmod8\) guarantees infinitely many
+irreducible reductions, without a primitive-root assumption. The proof
+uses a local calculation at \(2\), a discriminant square class, and a
+uniform exclusion of affine pair groups. The witness conclusion gives
+no bound of the form asked for by Sun's conjecture.
+\end{abstract}
+\maketitle
+\input{paper2-introduction}
+\input{paper2-discriminant}
+\input{paper2-local}
+\input{paper2-groups}
+\section{Computational verification and open problems}
+The accompanying certificate checks the low-degree simple-root tests
+by two coefficient generators, selected discriminants by a resultant
+determinant, and the degree arithmetic for the primitive exceptions.
+The finite results for \(m=41,43,223\) use respectively the
+\((p,x,F_{2m}'(x))\) triples \((11,6,9),(5,1,2),(5,1,2)\).
+Each listed \(x\) is the only root in its prime field.
+The simple-root lemma and Theorem~\ref{thm:dichotomy} then give the
+symmetric group in those three cases.
+
+The exceptional index-two group is a characterization of the actual
+no-witness case. An occurrence for a Schr\"oder polynomial has yet
+to be established. The pair groups for composite \(m\) are also outside
+the classification here. Sun's quadratic bound for the least prime
+witness remains open.
+
+\section*{Data and code availability}
+The companion local package includes a Python verifier, its JSON
+output, proof audits and selected Lean components. The scripts check
+the finite assertions identified in the reproducibility notes. No
+external dataset is needed.
+\section*{AI-assisted research disclosure}
+ChatGPT and Codex assisted with exploring proof routes, proposing
+statements, deriving and revising proofs, producing certificates and
+independent algorithmic cross-checks, developing selected Lean
+components, and preparing this manuscript. The author details and
+final disclosure are pending confirmation. This version has not
+undergone external peer review.
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

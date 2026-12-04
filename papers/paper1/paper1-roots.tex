@@ -1,0 +1,23 @@
+\section{A uniform lower bound for distinct roots}\label{sec:roots}
+
+We prove Theorem~\ref{thm:root-lower}. This proof uses only the
+Schr\"oder series and the logarithmic derivative of its truncation.
+
+\begin{proof}
+Implicit differentiation of \(A=1+tA+tA^2\) gives
+\(1+2tA'/A=(1+t)/Z\). Truncation to \(P\) preserves this
+identity modulo \(t^{n+1}\) because \(t\,d/dt\) preserves order.
+Write \(P=\prod_\alpha(1-\alpha t)^{e_\alpha}\) over \(\bar k\),
+over the distinct nonzero roots. Let
+\(Q=\prod_{p\nmid e_\alpha}(1-\alpha t)\) and \(r=\deg Q\).
+By the logarithmic derivative,
+\(C=Q(1+2tP'/P)\) is a polynomial of degree at most \(r\).
+Both \(C,Q\) have constant term one. Hence
+\[
+DC^2-(1+t)^2Q^2=O(t^{n+1}),\qquad
+\deg\big(DC^2-(1+t)^2Q^2\big)\le2r+2.
+\]
+For \(n\ge2r+2\) the left side would be identically zero, making
+\(D\) a rational square. Its two simple roots rule this out.
+Therefore \(r\ge\lfloor n/2\rfloor\).
+\end{proof}

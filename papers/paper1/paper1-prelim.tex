@@ -1,0 +1,68 @@
+\section{Schr\"oder generating functions and preliminary identities}
+
+Fix \(n\ge2\) and write \(k=\F_p\) with \(p\) odd. Write
+\[
+A(t)=\sum_{j\ge0}S_jt^j,\quad
+P(t)=t^nF_n(1/t),\quad
+D=1-6t+t^2,\quad Z=1-t-2tA,\quad J=1/A .
+\]
+The Catalan expression \(S_j=\sum_{i=0}^j\binom{j+i}{2i}\operatorname{Cat}_i\)
+gives \(A=(1-t)^{-1}\mathcal C(t/(1-t)^2)\) for the Catalan series
+\(\mathcal C=1+t\mathcal C^2\). Consequently
+\[
+A=1+tA+tA^2,\qquad
+Z^2=D,\qquad J=(1-t+Z)/2,\qquad
+\bar J=(1-t-Z)/2=t/J.
+\]
+The discriminant of \(D\) is \(32\), so \(D\) has two simple roots and is
+not a square in \(\bar k(t)\). Conjugation in \(k(t,Z)\) takes \(Z\) to
+\(-Z\). We use the rational parameter \(u=J\):
+\[
+t=\frac{u(1-u)}{1+u},\qquad Z=\frac{u^2+2u-1}{1+u}.
+\]
+The formal-series sheet is \(u=1\), and the conjugate point above \(t=0\) is
+\(u=0\). At each, \(t\) is a local parameter. At \(u=-1,\infty\), both
+\(t,Z\) have simple poles. Put \(\del=Dt\,d/dt\), so
+\(\del=-u(1-u)Z\,d/du\).
+
+Differentiating \(Z^2=D\) and substituting into the expression for \(A\)
+gives \(\del Z=t(t-3)Z\) and \(\del A=1+t+(3t-1)A\). Comparing the
+coefficient of \(t^j\) in the latter proves
+\[
+(j+1)S_j=3(2j-1)S_{j-1}-(j-2)S_{j-2}\quad(j\ge2).
+\]
+Let
+\[
+T=A-P,\quad V=T/t^{n+1},\quad
+\gamma=3t-1-(n+1)D,\quad \rho=(n+2)S_{n+1}-nS_nt .
+\]
+Truncating the equation of \(A\) gives
+\(\del P=1+t+(3t-1)P-t^{n+1}\rho\), by examining the coefficients at
+\(n+1,n+2\). Thus
+\[
+\del V=\gamma V+\rho,\qquad
+\del H_0=\gamma H_0,\quad H_0=Z/t^{n+2}.
+\]
+If \(p>n+3\), the simultaneous vanishing of \(S_{n+1},S_{n+2}\)
+would give \(S_n=0\) and then, by backwards recurrence, \(S_1=0\).
+Each backwards divisor \(j-2\) is nonzero modulo \(p\).
+Therefore \(d_0=\ord_0 T=n+d\) with \(d\in\{1,2\}\).
+Whenever this tail order holds, the leading term of
+\(\rho=\del V-\gamma V\) gives
+\((\rho/V)(0)=n+d+1\).
+
+For a positive integer \(Q_0\) that is a power of \(p\),
+let \(a=n-\deg\gcd(F_n,X^{Q_0}-X)\), with \(Q_0\ge n\).
+Taking reciprocals of \(F_n/\gcd(F_n,X^{Q_0}-X)\) and
+\((X^{Q_0}-X)/\gcd(F_n,X^{Q_0}-X)\) at their original degrees gives
+polynomials \(B,Q\) satisfying
+\begin{equation}\label{eq:quotient}
+PQ=B(1-t^{Q_0-1}),\quad B(0)=Q(0)=1,\quad
+\deg B\le a,\quad \deg Q\le Q_0-n+a .
+\end{equation}
+The degree bounds allow a root at zero. With \(s\ge1\), set
+\(G_{s-1}=J\sum_{j=0}^{s-1}(JT)^j\). Since \(PJ=1-JT\), we have
+\begin{equation}\label{eq:error}
+y=G_{s-1}-Q/B=\frac{t^{Q_0-1}-(JT)^s}{P}.
+\end{equation}
+

@@ -1,0 +1,98 @@
+\section{Obstructions to direct orbit constructions}
+
+\begin{proposition}\label{prop:projections}
+The two projections \(\pi_v,\pi_w\) from the smooth projective
+normalization of \(R=0\) have different branch loci in every
+odd characteristic. There is no nonconstant self-map \(A\)
+of this normalization with \(\pi_w=\pi_v\circ A\).
+\end{proposition}
+\begin{proof}
+For the quadratic in \(w\) the discriminant is
+\(-v(8v^2+15v+16)\), of valuations \(1,-3\) at \(0,\infty\).
+It is not a square, and the coefficients have no common
+factor (at \(v=-2\) the constant term is \(4\)).
+This proves geometric irreducibility. The two projections
+are separable of degree two. The discriminant of the
+quadratic in \(v\) is
+\((w^2-w+2)(w^2+7w+2)\), of valuations \(0,-4\) at \(0,\infty\).
+In a quadratic extension of the rational function field in
+odd characteristic, a point over the algebraic closure
+ramifies exactly at an odd valuation of the discriminant
+square class. Thus the first projection branches at
+\(0,\infty\) and the second does not.
+The first cubic has three distinct roots unless \(p=7\) or
+\(41\), since the quadratic discriminant is \(-287\).
+The valuations at \(0,\infty\) remain as above in those two
+characteristics. Finally \(\deg\pi_w=\deg\pi_v=2\) would
+force \(\deg A=1\), hence \(A\) an isomorphism, which would
+preserve the branch locus of the composition.
+\end{proof}
+
+\begin{proposition}\label{prop:mobius}
+For a fixed \(k=\F_{p^s}\), suppose \(a^{p^e}=A(a)\) on
+\(\mathbb P^1\), with \(A\in\operatorname{PGL}_2(k)\).
+If a \(k\)-rational function \(\pi\) takes a finite value at
+\(a\), then \([\F_p(\pi(a)):\F_p]\le es|\operatorname{PGL}_2(k)|\).
+\end{proposition}
+\begin{proof}
+For \(\sigma\) the \(p^e\)-power Frobenius,
+\(\sigma^{s_0}\) fixes \(k\) when \(s_0=s/\gcd(e,s)\).
+Iteration gives \(\sigma^{s_0}(a)=C(a)\) with
+\(C=\sigma^{s_0-1}(A)\circ\cdots\circ A\) in the same group.
+Its order \(t\) divides the group order, and
+\(\sigma^{s_0t}\) fixes \(a\) and all the coefficients of
+\(\pi\), hence also \(\pi(a)\).
+\end{proof}
+
+\begin{proposition}\label{prop:seed}
+Fix an odd \(p\), a positive integer \(k\), and an integer \(j\).
+Let \(q_0=p^{e_0}>|j|+2\). If an irreducible polynomial \(g\)
+of degree \(d\) over \(\F_p\) divides \(F_{kq_0+j}\), then it
+divides \(F_{kp^e+j}\) for \(e\equiv e_0\bmod 2d\) with
+\(p^e>|j|+2\). Thus increasing the degree along this progression
+retains a true factor once \(kp^e+j>d\).
+\end{proposition}
+\begin{proof}
+Write \(q=p^e\), and retain terms up to \(t^{kq+1}\) of
+\(Z=H_q\sum_{i\ge0}B_i t^{iq}\). For \(i<k\) the whole
+\(H_q\) enters, while for \(i=k\) only \(1-3t\) enters.
+Reversing gives
+\begin{align*}
+ 2F_{kq}(X)
+ &= (X-1)X^{kq}
+  - D(X)^{(q+1)/2}\sum_{i=0}^{k-1}B_i(X^q)^{k-1-i}
+  -B_kX+3B_k .
+\end{align*}
+The overlap at \(kq,kq+1\) gives
+\(2S_{kq-1}=3B_{k-1}-B_k\) and \(2S_{kq}=3B_k-B_{k-1}\).
+For \(1\le r\le q-2\), the only term at \(kq+r+1\) gives
+\(S_{kq+r}=B_k S_r\). For \(2\le r\le q-1\) the only
+term at \(kq-r+1\) gives
+\(S_{kq-r}=B_{k-1}S_{r-1}\) by reciprocity of \(H_q\).
+Both single-term statements use \(H_q\equiv Z\bmod t^q\).
+These identities fix the coefficients needed to pass to the
+offset \(j\): append the indicated tail for \(j>0\), and for
+\(j=-r<0\) use
+\(X^rF_{kq-r}=F_{kq}-\sum_{i=0}^{r-1}S_{kq-i}X^i\).
+
+Let \(a\in\F_{p^d}\) be a root of \(g\). If \(a=0\), the
+constant coefficient at the indicated offset is independent
+of \(e\) by the formulas just proved. Otherwise take
+\(z^2=D(a)\) in \(\F_{p^{2d}}\), allowing \(z=0\).
+All \(e\)-dependence of \(F_{kq}(a)\) is through \(a^{p^e}\)
+and \(zz^{p^e}\). These are fixed on the specified progression.
+The offset terms are invariant too, and \(a^r\ne0\) for
+negative offsets. Thus \(a\) remains a root.
+\end{proof}
+
+Proposition~\ref{prop:projections} concerns the two projections
+on this normalization with their common target coordinate.
+Proposition~\ref{prop:mobius} concerns a fixed coefficient field,
+and Proposition~\ref{prop:seed} the indicated progression of
+exponents. These constraints leave open different covers, genuine
+multivalued dynamics, and varying coefficient fields.
+For comparison, Ugolini's recursive constructions use explicit
+single-valued rational pullbacks with irreducibility or a controlled
+factor selection at each step \cite[Theorem 3.1]{ugolini}.
+The branch calculation above explains why the present correspondence
+does not directly give that kind of iteration.

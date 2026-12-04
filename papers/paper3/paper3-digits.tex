@@ -1,0 +1,135 @@
+\section{Introduction and main results}
+Let \(S_j\) be the large Schr\"oder numbers with \(S_0=1\), and
+\(F_n(X)=\sum_{j=0}^n S_jX^{n-j}\). Let \(P(n)\) be the least
+prime giving irreducible reduction and set \(P(n)=+\infty\)
+if there is no such prime. The conjecture recorded in~\cite{oeis}
+asks for \(P(n)<n(n+1)\) for \(n>2\). This paper investigates
+which degrees a specified small prime can detect, and the finite
+field factorization on the prime-power diagonal. The first
+question uses the support of a series; the second uses a
+correspondence for the whole root set.
+
+\begin{theorem}\label{thm:density}
+For an odd prime \(p\), let \(b_p\) count the nonzero coefficients of
+\(E_p(t)=(1-6t+t^2)^{(p-1)/2}\) over \(\F_p\). Then
+\[
+ \#\{0\le n\le X:S_n\not\equiv0\bmod p\}
+   =O_p(X^{\log_p b_p}).
+\]
+Fix \(p\equiv3\bmod4\). The number of degrees \(2<n\le X\) with
+irreducible reduction at \(p\) is \(O_p(X^{\log_p(p-1)})\).
+For all but \(O(X/(\log\log X)^2)\) degrees \(2<n\le X\),
+no prime in the following range gives irreducible reduction:
+\[
+ p\equiv3\pmod4,\qquad p\le\log X/(\log\log X)^2.
+\]
+\end{theorem}
+
+\begin{theorem}\label{thm:root}
+Let \(p\) be an odd prime, \(e,d\ge1\) integers, and \(q=p^e\).
+Then over \(\F_p\),
+\[
+ \deg\gcd(F_q,X^{q^d}-X)\le 2^{d+1}.
+\]
+For every integer \(L\ge1\) the total degree of the distinct
+irreducible factors over \(\F_p\) of degree at most \(L\) is
+at most \(2^{L+2}-4\).
+The number \(M_q\) of distinct irreducible factors over \(\F_p\)
+satisfies \(M_q\le (1+o(1))q/\log_2 q\) uniformly as \(q\to\infty\).
+\end{theorem}
+
+The last result concerns \(n=q\) and is separate from the extension
+bound for \(n=(q-1)/2\) in the companion finite-field manuscript.
+We use the central Delannoy digit product as a preliminary identity
+and give the exact convolution used for the Schr\"oder coefficients.
+
+\section{Generating functions and digital coefficients}
+With \(D(t)=1-6t+t^2\), let \(Z=\sqrt D\) have constant term one,
+and \(W=1/Z=\sum_{i\ge0}B_i t^i\). The generating functions of
+large Schr\"oder and central Delannoy numbers are, respectively,
+\[
+ S(t)=1+tS(t)+tS(t)^2,\qquad 2tS=1-t-Z,\qquad
+ W(t)=(1-6t+t^2)^{-1/2}
+\]
+\cite{sun,deutsch}. All subsequent series identities are over
+\(\F_p\) with \(p\) odd. Frobenius gives \(Z(t)^p=Z(t^p)\).
+Multiplying by \(W(t^p)\) gives
+\[
+ W(t)=E_p(t)W(t^p),\qquad
+ Z(t)=H_p(t)W(t^p),\qquad H_p(t)=D(t)^{(p+1)/2}.
+\]
+The degree of \(E_p\) is \(p-1\); thus, when \(i=\sum_j d_jp^j\),
+\[
+ B_i=\prod_j [t^{d_j}]E_p(t).
+\]
+This is the central Delannoy case of the Lucas congruence in
+\cite[Theorem 5.9]{deutsch}. It is also a direct instance of
+the section operator identity in \cite[Section 2.3]{bcd}.
+For \(i=pu+d\), \(0\le d<p\), write \(h_j=[t^j]H_p(t)\).
+The second series gives
+\[
+ [t^{pu+d}]Z=h_d B_u+
+ \begin{cases}h_{p+d}B_{u-1},&0\le d\le1,\\0,&2\le d<p,\end{cases}
+ \qquad B_{-1}=0.
+\]
+The overlap at low digits \(0,1\) is necessary because
+\(\deg H_p=p+1\).
+
+\section{A character sum for the middle digit}
+\begin{proposition}\label{prop:middle}
+For \(a=(p-1)/2\), the coefficient \([t^a]E_p\) is zero for
+\(p\equiv3\bmod4\). For \(p\equiv1\bmod4\) it equals
+\(\binom{a}{a/2}(-16)^{a/2}\bmod p\), and is nonzero.
+\end{proposition}
+\begin{proof}
+Write \(\chi\) for the quadratic character, extended by
+\(\chi(0)=0\). Summing \((x+x^{-1}-6)^a\) over nonzero \(x\)
+selects the constant Laurent coefficient times \(-1\bmod p\),
+since all exponents lie between \(-a\) and \(a\).
+The constant coefficient is \([t^a]E_p\).
+The number of nonzero \(x\) with \(x+x^{-1}-6=z\) is
+\(1+\chi((z+6)^2-4)\) by its quadratic equation with constant
+term one. The character sum becomes
+\(\sum_z\chi(z(z+4)(z+8))=\sum_y\chi(y^3-16y)\), by \(y=z+4\).
+For \(p\equiv3\bmod4\) the terms at \(y\) and \(-y\) cancel.
+For \(p\equiv1\bmod4\), Euler's criterion and the finite-field
+power sum pick only degree \(p-1=2a\) of \((y^3-16y)^a\),
+with sign minus. That coefficient is
+\(\binom{a}{a/2}(-16)^{a/2}\), nonzero since \(a<p\).
+\end{proof}
+
+\section{Fixed-prime and growing-prime density estimates}
+\begin{proof}[Proof of Theorem~\ref{thm:density}]
+In an aligned block of \(p^r\) consecutive coefficient indices
+of \(W\), beginning at a multiple of \(p^r\), the high digits
+are fixed. The product rule therefore gives either zero or
+\(b_p^r\) nonzero positions. Let \(N=\lfloor X\rfloor+1\),
+\(p\le N\), \(J=N/p\), and \(r=\lfloor\log_p J\rfloor\ge0\).
+The integers \(u\le J\), \(u\ge0\), lie in at most
+\(2J/p^r\) such aligned blocks, by counting the last block
+even when its first position is exactly \(J\).
+Hence there are at most \(2J(b_p/p)^r\) nonzero
+\(B_u\) there. Each such index contributes at most \(p+2\)
+positions to \(H_p(t)W(t^p)\); collisions or cancellation can
+only reduce the support. Since \(2S_n=-[t^{n+1}]Z\) for \(n\ge1\),
+their count is at most \(4N(b_p/p)^r\), using \(p\ge3\).
+Add the case \(n=0\). Since \(r\ge\log_p N-2\), the fixed-prime
+claim follows.
+
+If \(p\equiv3\bmod4\), Proposition~\ref{prop:middle} gives
+\(b_p\le p-1\). In particular that fixed-prime count is of
+density zero. Irreducibility for \(n>2\) requires \(S_n\ne0\),
+and the uniform bound for these \(n\) is
+\[
+ O\!\left(X\exp\left(-\frac{\log X}{p\log p}\right)\right),
+ \qquad 3\le p\le X,\quad p\equiv3\bmod4.
+\]
+Indeed \((b_p/p)^r\le\exp(-r/p)\) and the loss from the
+floor is at most the bounded factor \(\exp(2/p)\).
+Let \(\lambda=\log\log X\) and \(U=(\log X)/\lambda^2\)
+for sufficiently large \(X\). For \(3\le p\le U\),
+\(\log p\le\lambda\), hence \(\log X/(p\log p)\ge\lambda\).
+Summing over at most \(\lfloor U\rfloor\) candidates gives
+\(O(UXe^{-\lambda})=O(X/\lambda^2)\) with an absolute
+constant. This bounds the union over the indicated primes.
+\end{proof}

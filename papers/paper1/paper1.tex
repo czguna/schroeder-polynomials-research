@@ -1,0 +1,93 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage[margin=1.12in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\F}{\mathbb F}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\htf}{\operatorname{ht}}
+\newcommand{\del}{\Delta}
+\newcommand{\gdeg}{r}
+\title[Non-splitting of Schr\"oder polynomials]{Superlinear Non-Splitting Ranges and Root Bounds for Schr\"oder Polynomials over Finite Fields}
+\author[Author to be supplied]{[Author name to be supplied]}
+\address{[Affiliation or independent researcher designation to be supplied]}
+\email{[Contact email to be supplied]}
+\date{December 4, 2026 \quad Revision 2, preprint candidate}
+\subjclass[2020]{Primary 12E20. Secondary 11B83, 12H05.}
+\keywords{Schr\"oder numbers, finite fields, complete splitting, differential elimination}
+\begin{document}
+\begin{abstract}
+Let \(F_n(X)=\sum_{j=0}^n S_j X^{n-j}\), where \(S_j\) is the \(j\)-th large
+Schr\"oder number. We prove \(F_n\nmid X^p-X\) over \(\F_p\) for every
+integer \(n\ge10^4\) and prime \(n<p\le n^{5/4}\). For each fixed
+\(0<c<2^{1/4}\), the range extends to \(n<p\le c n^{5/4}\) for all
+sufficiently large \(n\). If \(n\ge160000\) and \(n<p\le n^{5/4}\), then
+\(F_n\) has at most \(n-1-\lfloor\sqrt n/4\rfloor\) distinct roots in
+\(\F_p\). For a prime \(p\ge433\) with \(p\equiv1\bmod4\), an integer
+\(e\ge2\), and \(n=(p^e-1)/2\), it has at most
+\(n-1-\lfloor(n-27)/7\rfloor\) distinct roots in \(\F_{p^e}\).
+In odd characteristic \(p\), for every \(n\ge2\), at least
+\(\lfloor n/2\rfloor\) distinct nonzero roots over
+\(\overline{\F}_p\) have multiplicity not divisible by \(p\).
+The proofs use differential elimination in positive characteristic,
+local valuations, and rational-function recovery from a high-order
+approximation. Sun's conjecture on irreducible reduction at a prime
+below \(n(n+1)\) remains open.
+\end{abstract}
+\maketitle
+
+\input{paper1-introduction}
+\input{paper1-prelim}
+\input{paper1-roots}
+\input{paper1-elimination}
+\input{paper1-uniform}
+\input{paper1-extensions}
+
+\section{Computational verification and reproducibility}\label{sec:repro}
+
+The source package includes a standard-library Python script and its
+JSON output. The script verifies the explicit endpoint polynomials
+and their shifts, checks the summation formulas in the degree budget
+on a specified finite range, and tests the interval inequalities at
+their endpoints for specified parameters. It also cross-checks
+Schr\"oder and Delannoy coefficients, the low-digit truncation and
+tail-unit tests in Section~\ref{sec:extension}, and a small sample of
+the finite-field identities by direct modular arithmetic. The script
+documents which checks are finite and which polynomial comparisons
+admit an exact coefficient certificate. The TeX sources and BibTeX
+database are self-contained. File hashes verify the integrity of the
+package. The full proofs are the arguments given in the text.
+
+\section{Concluding remarks and open problems}
+
+The exponent \(5/4\) comes from the quartic sufficient budget
+\(C_s=\tfrac12s^4+O(s^3)\). The thin gaps between the parameter
+intervals are covered within that budget. A stronger exponent would
+require improved control of the elimination cost or a different
+argument. The extension-field proof uses the special digits of
+\((p^e-1)/2\), and general uniform root bounds in \(\F_{p^e}\) remain open.
+
+For prime \(n\), an independent existence result for a prime \(p\)
+in the non-splitting range with \(F_n\mid X^{p^n}-X\) would yield
+irreducibility: the divisibility forces squarefreeness and all factor
+degrees to divide \(n\), and Theorem~\ref{thm:continuous} excludes
+the case where every degree is one. No such existence result is
+established here.
+
+\section*{AI-assisted research disclosure (candidate)}
+
+ChatGPT and Codex assisted with exploring proof strategies, developing
+and revising mathematical arguments, preparing and checking
+computational certificates, developing selected Lean components in the
+underlying project, and preparing and typesetting this manuscript.
+The recorded checks include automated proof-component checks and exact
+arithmetic tests. No external mathematical review or independent human
+verification is recorded for this revision. The author designation,
+affiliation, contact information, and final wording of this disclosure
+are to be supplied and approved by the author.
+
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

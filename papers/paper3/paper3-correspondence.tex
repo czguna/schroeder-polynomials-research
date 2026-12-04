@@ -1,0 +1,130 @@
+\section{Exact truncation on the prime-power diagonal}
+Write \(q=p^e\) and \(H_q=D^{(q+1)/2}\). Then
+\(Z=H_q W(t^q)\), and \(H_q\) is reciprocal of degree \(q+1\),
+with coefficients \(1,-3\) in degrees \(0,1\).
+Indeed \(H_q\equiv Z\bmod t^q\).
+As \(W(t^q)=1+3t^q+O(t^{2q})\), the truncation of \(Z\)
+through degree \(q+1\) is \(H_q+3t^q-9t^{q+1}\).
+Taking reciprocals in \(2tS=1-t-Z\) gives the identity in
+\(\F_p[X]\)
+\begin{equation}\label{eq:diag}
+ 2F_q(X)=(X-1)X^q-D(X)^{(q+1)/2}-3X+9,\qquad
+ D(X)=X^2-6X+1 .
+\end{equation}
+
+For \(v\ne0\) put \(x=3+v+2/v\) and \(\iota(v)=2/v\).
+Every finite \(x\) has a preimage because
+\(v^2-(x-3)v+2=0\), and the fiber is
+\(\{v,\iota(v)\}\), a singleton exactly at \(v^2=2\).
+For \(w=v^q\) one has \(x^q=3+w+2/w\) and
+\[
+ D(x)^{(q+1)/2}=(v-2/v)(w-2/w).
+\]
+Thus substitution in \eqref{eq:diag} gives
+\begin{align}
+ 2F_q(3+v+2/v)&=\frac{2R(v,v^q)}{v\,v^q},\label{eq:exact}\\
+ R(v,w)&=2v^2+(v+2)w^2+3vw+2v.\nonumber
+\end{align}
+This includes the branch points \(v^2=2\) and gives the full
+root equivalence for either choice of \(v\). In fact
+\(R(v,w)=(v^2w^2/4)R(\iota(v),\iota(w))\), with the equality
+extending to the homogeneous equations. If the \(p\)-Frobenius
+period of \(v\) is \(s\), the period of \(x\) is \(s\) unless
+the two distinct points of its fiber are exchanged by
+\(p^{s/2}\)-Frobenius, in which case it is \(s/2\).
+Indeed the stabilizer of the fiber within the cyclic action on
+the orbit of \(v\) can have order at most two and commutes with
+\(\iota\).
+
+\section{Closed chains and extension-field roots}
+Use the bidegree-\((2,2)\) homogenization of \(R\) on
+\((\mathbb P^1)^2\). Over \(\overline{\F}_p\), an ordinary
+chain of length \(d\) consists of \(v_0,\ldots,v_{d-1}\)
+with \(R(v_i,v_{i+1})=0\), \(v_d=v_0\).
+A twisted chain sets \(v_d=\iota(v_0)\) instead.
+For the ordinary chain, an infinite coordinate forces the
+next coordinate to be infinite by the homogeneous equation;
+the only such point is the all-infinite point.
+
+\begin{lemma}\label{lem:chains}
+Both chain schemes are zero-dimensional, and each has at most
+\(2^{d+1}\) geometric points.
+\end{lemma}
+\begin{proof}
+If an ordinary chain had a positive-dimensional component,
+some coordinate would be nonconstant on it. Intersecting with
+general projective hyperplanes if necessary, take a projective
+curve on which that coordinate remains nonconstant. On its
+normalization it has a pole at some point. The coordinates
+are rational functions on this curve, since an identically
+infinite coordinate would force the whole component to
+be a point. At the chosen place suppose \(v_i\) has
+pole order \(a>0\). In \(R(v_i,v_{i+1})\) the constant term
+in the second variable has pole order \(2a\); the quadratic
+coefficient has pole order \(a\) and the linear coefficient
+has pole order at most \(a\). If \(v_{i+1}\) has no pole,
+the constant term is the unique lowest-valuation term. If
+it has pole order \(b>0\), the linear term cannot tie for
+the minimum unless the quadratic term already ties with the
+constant one. Thus cancellation forces \(b=a/2\).
+Iterating around the chain is impossible, proving dimension zero.
+A twisted chain embeds in an ordinary chain of length \(2d\)
+by adjoining \(\iota(v_0),\ldots,\iota(v_{d-1})\).
+The simultaneous inversion identity and projection to the
+first \(d\) coordinates justify this embedding, so its dimension
+is zero too.
+
+For \(d\ge2\) each equation has divisor class \(2H_i+2H_{i+1}\)
+with cyclic indices. The intersection ring is
+\[
+ \mathbb Z[H_0,\ldots,H_{d-1}]/(H_0^2,\ldots,H_{d-1}^2).
+\]
+The twist is a degree-one automorphism and leaves this class
+unchanged. Iterating the projective bundle formula \cite{bezout}
+gives the indicated ring. The equations at each point of the
+zero-dimensional intersection are a system of parameters in a
+regular local ring of dimension \(d\), hence a regular sequence.
+The degree of the product of the divisor classes is therefore the
+sum of the local lengths. This is the coefficient of
+\(H_0\cdots H_{d-1}\) in their product.
+There are two choices, selecting all first or all second
+indices, and the coefficient is \(2^{d+1}\). This includes
+\(d=2\), when both divisor classes refer to the same factors.
+The length bounds the number of geometric points even with
+nonreduced intersections. For \(d=1\) substituting the
+diagonal or the graph of \(\iota\) into the bihomogeneous
+equation gives a degree-four form on \(\mathbb P^1\).
+Neither form vanishes identically by the zero-dimension argument,
+so the same bound holds.
+\end{proof}
+
+\begin{proof}[Proof of the field-root bound in Theorem~\ref{thm:root}]
+Let \(g\) count the distinct roots in \(\F_{q^d}\).
+For each such \(x\) its preimages \(v\) are finite and nonzero, and
+\(v^{q^d}\) is \(v\) or \(\iota(v)\) since Frobenius preserves
+its fiber. The tuple \(v_i=v^{q^i}\) satisfies the chain
+equations by \eqref{eq:exact} and Frobenius.
+Different preimages give different tuples; a tuple belonging
+to both chain types may be assigned to either one.
+There are at least \(2g-2\) preimages because there are
+at most two branch points. The ordinary chain includes the
+all-zero and all-infinite points, neither usable here.
+Thus \(2g-2\le2^{d+2}-2\), giving \(g\le2^{d+1}\).
+The gcd counts \(g\) since \(X^{q^d}-X\) is square-free.
+All coefficients used in the pole argument remain valid in
+odd characteristic, including \(3,7,41\).
+\end{proof}
+
+\section{Counting distinct irreducible factors}
+A factor of degree \(j\) over \(\F_p\) divides \(X^{p^{ej}}-X\),
+since its roots lie in \(\F_{p^j}\subseteq\F_{p^{ej}}\).
+Taking distinct factors and summing the degree bound with \(d=j\)
+gives \(2^{L+2}-4\) for the total degree through \(L\).
+The remaining factors have degree at least \(L+1\); their
+number is at most \(q/(L+1)\), regardless of multiplicities.
+Put \(T=\log_2 q\) and \(L=\lfloor T-2\log_2 T\rfloor\)
+for sufficiently large \(q\). Then \(2^{L+2}\le4q/T^2\),
+and \(L+1>T-2\log_2 T\).
+In particular \(M_q\le(q/T)(1+O(\log T/T))\) with an
+absolute constant. This proves the last claims of
+Theorem~\ref{thm:root}.

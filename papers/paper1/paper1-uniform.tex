@@ -1,0 +1,210 @@
+\section{Continuous superlinear non-splitting}\label{sec:continuous}
+
+\subsection{Clearing a denominator}
+
+Suppose \eqref{eq:quotient} holds with \(a\le h\).
+Write \(\del^i(Q/B)=U_i/B^{i+1}\). From
+\[
+U_{i+1}=B\del U_i-(i+1)(\del B)U_i,\qquad U_0=Q,
+\]
+we get \(\deg U_i\le\deg Q+i(a+2)\).
+For the operator of Corollary~\ref{lem:operator},
+\(B^{N_s+1}L(Q/B)\) has degree at most
+\(Q_0-n+C_s+(N_s+1)h\). By \eqref{eq:error}, it has order at least
+\(\min(Q_0-1,sd_0)\), since \(B(0)=1\) and differentiation by \(\del\)
+preserves order. In particular, putting
+\[
+B_s(h)=C_s+(N_s+1)h,
+\]
+we have \(Ly=0\) whenever
+\begin{equation}\label{eq:transfer}
+Q_0-n+B_s(h)<\min(Q_0-1,sd_0).
+\end{equation}
+
+\subsection{A recovery lemma}
+
+\begin{lemma}\label{lem:recovery}
+Assume \(\rho/V\) is a unit at \(u=1\), \(p>s\), and \(M\in k(u)\)
+has height at most \(6s+3\). Let \(U=t^jJ^{s+1}V^s\) for an integer \(j\).
+If \(\ord_0(M-U)>\ord_0 U\) and the relative order
+\(\ell=\ord_0(M-U)-\ord_0 U\) is greater than \(54s+100\), there is
+\(V_*\in k(u)\) of height at most \(18s+30\) satisfying
+\[
+\ord_0(V-V_*)\ge\ell,\qquad \del V_*=\gamma V_*+\rho .
+\]
+\end{lemma}
+
+\begin{proof}
+Height is subadditive under addition and multiplication.
+From \(\del=-u(1-u)Z\,d/du\), we have
+\(\htf(\del f)\le2\htf(f)+4\).
+Define
+\[
+K_*=\del M/M-jD-(s+1)\del J/J-s\gamma.
+\]
+The logarithmic derivative of \(U\) yields the same expression with
+\(M\) replaced by \(U\), and the result is \(s\rho/V\).
+Logarithmic derivatives of quantities agreeing to relative order
+\(\ell>0\) agree to order \(\ell\): write their quotient as
+\(1+O(t^\ell)\) and apply \(\del\). Thus \(K_*\) is a unit and
+\(V_*=s\rho/K_*\) satisfies the order estimate. Inversion of the two
+units preserves the relative error, and \(\rho\) is regular at zero.
+The bounds
+\(\htf(D),\htf(\gamma)\le4\), \(\htf(\rho)\le2\),
+\(\htf(\del J/J)\le7\) give \(\htf(K_*)\le18s+28\) and
+\(\htf(V_*)\le18s+30\).
+The residual \(\del V_*-\gamma V_*-\rho\) has height at most
+\(54s+100\) and order at least \(\ell\). A nonzero rational function
+cannot have order greater than its height at \(u=1\). The residual is zero.
+\end{proof}
+
+\subsection{The parameterized estimate and the thin gaps}
+
+\begin{theorem}\label{thm:main}
+Let \(h\ge0\), \(K\ge3\), and \(n>B_K(h)+100K+200\) be integers.
+Set \(U_s(h)=(s+1)n+s-B_s(h)-1\). For every prime \(n<p\le U_K(h)\),
+\[
+\deg\gcd(F_n,X^p-X)\le n-h-1 .
+\]
+\end{theorem}
+
+\begin{proof}
+Argue by contradiction using \eqref{eq:quotient} with \(Q_0=p\) and
+\(a\le h\). Write \(L_s=sn+4s+10\) and work with \(1\le s\le K\).
+The hypothesis on \(n\) is valid with \(K\) replaced by \(s\), since the
+budget increases with \(s\).
+
+\emph{Initial segment.} If \(n<p<L_1=n+14\), then \(Q/B-J=O(t^n)\)
+by the reciprocal quotient, even at \(p=n+1\).
+The norm of \(Q-BJ\) is a nonzero polynomial of degree at most
+\(2(p-n+h)\le26+2h<n\): each conjugate has weighted degree
+at most \(p-n+a\), where \(Z\) has weight one. It is nonzero because
+\(B(0)=1\) and \(J\notin k(t)\). The conjugate is regular at zero,
+and \(Q-BJ\) vanishes to order at least \(n\), a contradiction.
+
+\emph{Individual intervals.} For \(L_s\le p\le U_s(h)\),
+we have \(p>n+3\), \(n>4s\), and
+\(p-(s-1)(d_0+1)\ge n+s+13>4s\). These inequalities
+separate the bands \eqref{eq:bands}. The transfer \eqref{eq:transfer}
+holds since \(n>B_s(h)+1\) and
+\(p-n+B_s(h)\le s(n+1)-1<sd_0\).
+Here \(p-1>sd_0\), so \eqref{eq:error} has exact order \(sd_0\).
+The bands with \(l\le0\) end by \((s-1)(d_0+1)+3s<sd_0\), whereas
+the bands with \(l\ge1\) start at or above \(p-s>sd_0\).
+As a nonzero sum has its initial term in its lowest occupied band,
+this is impossible.
+
+\emph{Gaps.} Put \(s\ge2\), and take \(U_{s-1}(h)<p<L_s\).
+Write \(p=sn+r\). Then
+\begin{align}
+s-1-B_{s-1}(h)&\le r\le4s+9, \label{eq:gap-r}\\
+p-(s-1)(d_0+1)&\ge n-2s+2-B_{s-1}(h)>4s+1. \label{eq:gap-disjoint}
+\end{align}
+We have \(p>n+3\). The rightmost inequality separates the bands and
+places all \(l\le0\) bands strictly below \(p-1\).
+They are also below \(sd_0\) by the first of the next inequalities.
+The remaining two verify the transfer condition \eqref{eq:transfer}:
+\begin{align}
+sd_0-\bigl((s-1)(d_0+1)+3s\bigr)&=d_0-4s+1>0, \label{eq:gap-low}\\
+p-n+B_s(h)&<p-1, \label{eq:gap-transfer-p}\\
+p-n+B_s(h)&\le(s-1)n+4s+9+B_s(h)<s(n+1)\le sd_0. \label{eq:gap-transfer-tail}
+\end{align}
+Thus \(Ly=0\). By Lemma~\ref{lem:solutions}, any term from a band
+strictly below \(\min(p-1,sd_0)\) must vanish: otherwise the
+lowest occupied band would give the initial order of \(y\).
+Therefore no \(l\le0\) band can occur.
+For \(l=1,b\ge1\) the lower endpoint is at least \(p+n+2-s\).
+For \(l\ge2\) it is at least \(2p-s\).
+It follows that, for some \(R\) of height at most \(6s\),
+\begin{equation}\label{eq:gapapprox}
+\ord_0(t^{-p}y-R)\ge n+2-s.
+\end{equation}
+This uses the entire series in the single band with \(l=1,b=0\),
+and includes the case \(R=0\).
+
+Set \(M=t^{-1}J-R\), \(U=t^{s-r}J^{s+1}V^s\), and \(\lambda=sd-r\).
+From \eqref{eq:error}, \(t^{-p}y=t^{-1}/P-t^{s-r}J^sV^s/P\).
+Replacing \(1/P\) by \(J\) introduces errors of orders at least
+\(d_0-1\) and \(d_0+\lambda\), since \(1/P-J=O(t^{d_0})\).
+By \eqref{eq:gap-r}, \(\lambda\ge-3s-9\).
+Together with \eqref{eq:gapapprox} this gives the first of the following
+inequalities, where all orders are at \(O\):
+\begin{align}
+\ord_0(M-U)&\ge n-3s-9, \label{eq:gap-absolute}\\
+\lambda&\le B_{s-1}(h)+s+1<n-3s-9. \label{eq:gap-ordinary}
+\end{align}
+In particular, \(\ord_0 M=\lambda\) and
+\(|\lambda|\le\htf(M)\le6s+3\). The relative accuracy satisfies
+\begin{equation}\label{eq:gap-relative}
+\ord_0(M-U)-\lambda\ge n-9s-12>54s+100.
+\end{equation}
+Apply Lemma~\ref{lem:recovery}.
+
+Now \((V-V_*)/H_0\) has zero derivative. In terms of \(u\) it is
+\[
+\frac{1-t-Z-2tP-2t^{n+2}V_*}{2Z}.
+\]
+At \(I_-\) and \(I_\infty\), the simple poles of \(t,Z\) give a
+pole order at most \(n+1+\htf(V_*)\le n+18s+31\) at each point.
+At points with \(t\) finite the only additional poles beyond those
+of \(V_*\) can come from the simple zeros of \(Z\). There the bound is
+\(\htf(V_*)+1\le18s+31\). These are bounds at individual points.
+From \(\lambda\le6s+3\) we get \(r\ge-5s-3\), so
+\begin{equation}\label{eq:gap-characteristic}
+p\ge2n-5s-3>n+18s+31.
+\end{equation}
+A rational function of zero derivative over the perfect field \(k\)
+is a \(p\)-th power: reduce numerator and denominator to coprime form,
+then vanishing of the derivative forces each polynomial's derivative
+to vanish. All poles of a \(p\)-th power have orders divisible by \(p\).
+The quotient above thus has no poles and is constant. Its zero at
+\(O\) makes it identically zero. This gives \(V=V_*\).
+At \(O'\), \(A=1/u\) has a simple pole and \(P\) is regular,
+so \(V\) has a pole of order \(n+2>\htf(V_*)\).
+The contradiction fills the gap.
+
+The starting interval, each individual interval and each intervening gap
+cover the claimed range. Indeed \(L_s\le U_s(h)\) by the budget hypothesis,
+and \(U_s(h)\ge sn\). The endpoints \(U_s(h)\) increase for \(s\le K\)
+because the increment of \(B_s(h)\) is at most \(B_K(h)\).
+\end{proof}
+
+\subsection*{Proof of Theorem~\ref{thm:continuous}}
+
+\begin{proof}
+Use \(h=0\). For the explicit bound, let \(x=\lfloor n^{1/4}\rfloor\ge10\)
+and \(K=x+1\). Expansion gives
+\[
+6(C_K+100K+200)=3x^4+16x^3+42x^2+659x+1830<6x^4\le6n.
+\]
+In fact the difference between \(6x^4\) and the displayed quartic
+is, with \(z=x-10\),
+\[
+1380+5701z+1278z^2+104z^3+3z^4>0 .
+\]
+Also \(U_K(0)>Kn>n^{5/4}\).
+For the asymptotic conclusion with \(c>0\), use \(K=\lceil c n^{1/4}\rceil\),
+so that \(C_K/n\to c^4/2<1\) and \(U_K(0)>Kn\).
+\end{proof}
+
+\section{Quantitative bounds on linear factors}
+
+\subsection*{Proof of Theorem~\ref{thm:linear}}
+\begin{proof}
+The asymptotic statement follows by taking
+\(h=\lfloor\eta\sqrt n\rfloor\), \(K=\lceil c n^{1/4}\rceil\) in
+Theorem~\ref{thm:main}, since \(B_K(h)/n\to c^4/2+\eta c^2\).
+For the explicit claim take \(x=\lfloor n^{1/4}\rfloor\ge20\),
+\(K=x+1\), \(h=\lfloor\sqrt n/4\rfloor<(x+1)^2/4\).
+Substitution yields
+\[
+12(B_K(h)+100K+200)
+ <9x^4+47x^3+114x^2+1345x+3669<12x^4\le12n .
+\]
+Writing \(z=x-20\), the difference between \(12x^4\) and the displayed
+quartic is
+\[
+27831+33695z+4266z^2+193z^3+3z^4>0 .
+\]
+We again have \(U_K(h)>Kn>n^{5/4}\).
+\end{proof}

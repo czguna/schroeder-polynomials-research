@@ -1,0 +1,267 @@
+\section{Exclusion of affine groups on the pairs}
+
+\begin{lemma}\label{lem:single}
+If a monic separable polynomial over \(\Z\) has a reduction with
+exactly one root in \(\F_p\), and that root is simple, its Galois
+group cannot preserve pairs.
+\end{lemma}
+\begin{proof}
+Reduce all integral roots at a prime of the splitting field above
+\(p\), and choose a lift of arithmetic residue Frobenius in the
+decomposition group. The simple rational residue has a unique
+root above it and that root is fixed by the lift. The fixed roots
+of the lift come in pairs if the group preserves pairs, since the
+pair involution commutes with the lift. The other root in its
+pair would give a second rational residue or would violate
+simplicity. This argument allows \(p\) dividing the discriminant.
+\end{proof}
+
+\begin{lemma}\label{lem:residue}
+For \(m\ge7\) prime and each odd prime \(p\), the reduction of
+\(F_{2m}\) has at least three distinct nonzero roots of
+multiplicity at most two over \(\overline{\F}_p\).
+\end{lemma}
+\begin{proof}
+We recall the short effective-root argument from the companion
+finite-field manuscript to make this proof self-contained.
+For \(n=2m\) put \(A=t^nF_n(1/t)\) and \(Z=\sqrt{D(t)}\).
+Differentiating the generating function gives
+\(1+2tS'/S=(1+t)/Z\), also modulo \(t^{n+1}\) after replacing
+\(S\) by \(A\). Let \(Q\) be the product of \(1-\alpha t\)
+over distinct nonzero roots \(\alpha\) whose multiplicity does
+not vanish in the field. Then \(C=Q(1+2tA'/A)\) is a polynomial
+of degree at most \(\deg Q=r\), by partial fractions. The
+polynomial \(DC^2-(1+t)^2Q^2\) has degree at most \(2r+2\) and
+order at least \(n+1\) at zero. It is nonzero because \(D\)
+has two simple roots in odd characteristic and is no rational
+square. Thus \(r\ge m\).
+
+We now bound the number of nonzero roots of multiplicity at least
+three. The generating function satisfies
+\(tD S'+(1-3t)S=1+t\), by differentiation.
+Truncating at \(n\), the only extra coefficients are
+\(-(n+2)S_{n+1}t^{n+1}+nS_nt^{n+2}\).
+Reversing the identity gives, with \(D(X)=X^2-6X+1\),
+\[
+ -XD(X)F_n'+(nD(X)+X(X-3))F_n=R,\qquad
+ R=(X+1)X^{n+1}-AX+B,
+\]
+where \(A=(n+2)S_{n+1}\) and \(B=nS_n\) in this formula.
+A root of \(F_n\) of multiplicity at least three is a common
+root of \(R\) and \(R'\), even at zeros of \(XD(X)\).
+The combination
+\[
+ ((n+2)X+n+1)R-(X+1)XR'
+ =-(n+1)AX^2+((n+2)B-nA)X+(n+1)B
+\]
+shows, if \(p\nmid n+1\), that there are at most two such
+nonzero roots. When the right side vanishes identically,
+\(A=B=0\) and \(R\) has just the simple nonzero root \(-1\).
+When \(p\mid n+1\) and \(n+1=p^a u\), \(p\nmid u\), the
+derivative is \(X^{n+1}-A\), with at most \(u\) different roots
+by Frobenius. For \(m\ge11\) at least
+\(m-\max(2,\lfloor(2m+1)/3\rfloor)\ge4\) roots remain.
+For \(m=7\) only \(p=3\) needs separate treatment.
+The coefficient recurrence gives \(S_{14}=0\bmod3\) (see the
+finite certificate), so \(B=0\) and at zeros of \(R'\) one has
+\(R=A\). If \(A=0\), \(R=X^{15}(X+1)\) again has no repeated
+nonzero root. This leaves the required roots in all cases.
+\end{proof}
+
+\begin{proposition}\label{prop:affine}
+For any odd prime \(m\), the group on pairs, if present, is not
+a subgroup of \(\operatorname{AGL}_1(\F_m)\).
+\end{proposition}
+\begin{proof}
+For \(m=3,5\) the exact evaluations give respectively a unique
+simple root \(0\) modulo \(7\) for \(F_6\), and \(3\) modulo \(5\)
+for \(F_{10}\), with derivative values \(2,3\). Apply
+Lemma~\ref{lem:single}.
+Now let \(m\ge7\). If the group preserves pairs, the pair
+involution commutes with wild inertia. Its orbits of size two
+in Proposition~\ref{prop:local} have distinct characters, so
+the pair involution preserves each of those orbits. A fixed-point-free
+involution on each two-element orbit must interchange its two points.
+This identifies the global and local pairs.
+
+In an affine pair group the translations are its unique Sylow
+\(m\)-subgroup. The quotient by translations is the cyclic
+multiplier group of order dividing \(m-1\), giving a cyclic
+number field \(T\). At \(2\) the inertia image on pairs consists
+of translations and the multiplier of arithmetic Frobenius is
+\(2\), using the labels of Proposition~\ref{prop:local}.
+Changing the generator of the translations makes a linear change
+of coordinates and does not affect this multiplier.
+Thus \(T\) is unramified at \(2\) with Frobenius order
+\(\operatorname{ord}_m(2)>2\).
+
+If inertia at any odd \(p\) had a multiplier of order \(j>2\),
+lift it to inertia in the splitting field. On pairs it has one
+fixed pair and all other orbits have length \(j\): translate
+the unique fixed point to the origin. Roots outside the fixed
+pair then have inertia orbits of size at least \(j\). All roots
+in each such orbit have the same reduction, so every residue
+of multiplicity at most two must come from the fixed pair.
+This gives at most two such residues, contrary to
+Lemma~\ref{lem:residue}. The inertia images at finite primes
+therefore have order at most two. They generate the cyclic
+Galois group of \(T\), since their common quotient would fix
+an everywhere-finitely-unramified extension of \(\Q\), impossible
+by Minkowski's discriminant bound. The cyclic group has order
+at most two, contradicting the order of Frobenius at \(2\).
+\end{proof}
+
+\section{Global permutation groups}
+\begin{proof}[Proof of Theorem~\ref{thm:dichotomy}]
+Eisenstein irreducibility makes inertia at \(2\) transitive:
+the root field is totally ramified, so wild and tame inertia
+together act transitively on its embeddings. Let \(U\) be wild
+inertia, and \(\tau\) a lift of a tame generator of order \(m\).
+By Proposition~\ref{prop:local}, \(I=\langle U,\tau\rangle\),
+\(\tau\) is a double \(m\)-cycle, and \([\tau,U]=U\).
+Thus every map \(I\to C_2\) is trivial, excluding a system
+of two blocks of size \(m\) since inertia would interchange them.
+The only other nontrivial block size is two. In that case
+Proposition~\ref{prop:affine} and the prime degree classification
+\cite[Theorem 1.2(1) and Comment 2]{jones} show that the group on
+pairs is nonsolvable and doubly transitive: it is primitive by
+prime degree and contains the \(m\)-cycle induced by \(\tau\).
+
+For the primitive case on \(2m\) points use M\"uller's theorem
+\cite[Theorem 3.3]{muller} with both cycle lengths \(m\).
+Affine degrees are prime powers and product-action degrees are
+squares. Aside from the alternating and symmetric groups, the
+applicable almost simple cases are \(A_5\le G\le S_5\) on
+two-subsets, \(M_{22}\le G\le\operatorname{Aut}(M_{22})\), and
+the natural projective action of a group between
+\(\operatorname{PSL}_j(q)\) and \(\operatorname{P\Gamma L}_j(q)\)
+for \(q\) odd and \(j\) even. In the other cases of part 3,
+(c) has a fixed point, (e) has a cycle of length two, and
+(f), (g), (h), and (j) have degrees outside \(2m\).
+In the projective
+case \(2m=1+q+\cdots+q^{j-1}\). If \(j\ge4\), the factorization
+into \(q^{j/2}+1\) and \(1+q+\cdots+q^{j/2-1}\) is impossible:
+the first factor is even and greater than two, and the second
+is greater than one. So \(j=2\).
+
+For \(q\) odd, an elementary abelian \(2\)-subgroup of
+\(\operatorname{PGL}_2(q)\) has rank at most two. The group
+centralizes an involution and preserves the set of its two
+eigenlines over an algebraic closure. The pointwise line
+stabilizer contributes rank at most one, as it is diagonal,
+and the action on the two lines contributes at most one.
+The cyclic field automorphism quotient adds at most one.
+For \(m\ge11\), \(f=\operatorname{ord}_m(2)\ge4\), since the
+only odd prime divisors of \(2^j-1\) for \(j\le3\) are \(3,7\).
+For \(m=5\) one also has \(f=4\), while \(m=7\) has \(q=13\)
+prime, with rank at most two and \(f=3\). In every case wild
+inertia has too large a rank for the projective group.
+The degree-ten exceptional group has order dividing \(120\),
+whose \(2\)-valuation is three, less than \(f=4\).
+The degree-twenty-two candidate has order dividing
+\(887040\) \cite{atlas}, with \(2\)-valuation eight, less than \(f=10\).
+Thus the primitive group contains \(A_{2m}\).
+Complex conjugation is odd by Theorem~\ref{thm:disc},
+so this group is \(S_{2m}\).
+\end{proof}
+
+\section{Fermat cases and the obstruction to irreducible reductions}
+Let \(G\) preserve pairs and let \(H\) be its action on them.
+Choose an orientation in each pair and embed \(G\) in
+\(\F_2^m\rtimes H\). The flip kernel \(K\) is a vector subspace
+of \(\F_2^m\), and the sign of \((v,h)\) on the roots is
+\((-1)^{\sum v_i}\). If \(K\) has an odd flip, an \(m\)-cycle
+on pairs lifts to a \(2m\)-cycle by choosing the parity of its
+lift. Indeed after \(m\) steps each pair has been flipped by
+the total parity along the cycle. If all of \(K\) is even,
+the nontrivial sign of \(G\) descends to a quadratic character
+of \(H\).
+
+By Jones \cite[Theorem 1.2(1)]{jones}, the possibilities for
+\(H\) after the affine exclusion are \(A_m,S_m\),
+\(\operatorname{PSL}_2(11),M_{11},M_{23}\), and
+\(\operatorname{PGL}_j(q)\le H\le\operatorname{P\Gamma L}_j(q)\),
+where \(m=1+q+\cdots+q^{j-1}\).
+The alternating and the three simple exceptions have no
+nontrivial quadratic character. In the projective case the
+primality of \(m\) forces \(j\) prime and \(\gcd(j,q-1)=1\),
+by factoring a composite-length geometric sum and, in the
+second case, reducing the sum modulo \(j\). Consequently
+\(\operatorname{PGL}_j(q)=\operatorname{PSL}_j(q)\).
+Write \(q=\ell^b\). If a prime \(s\mid b\) differs from \(j\),
+then \(\Phi_j(X)\mid\Phi_j(X^s)\). Evaluating at
+\(\ell^{b/s}\) gives a proper divisor of \(m\), so \(b\) is
+a power of \(j\), including \(1\).
+For \(j\) odd the simple projective group and the odd
+field automorphism quotient give no quadratic character.
+Here the small nonsimple projective linear groups do not
+arise for odd \(j\).
+For \(j=2\), \(m=q+1\) odd implies \(q=2^b\), with
+\(b\) a power of two. The case \(m=5\) was handled by the
+simple-root test, and \(m=3\) is outside the theorem.
+
+Suppose now that \(m=2^b+1\ge17\) is prime. Put
+\(L=\operatorname{PSL}_2(2^b)\), a nonabelian simple group.
+The arithmetic Frobenius \(h\) and tame element \(\tau\)
+on pairs satisfy \(h\tau h^{-1}=\tau^2\).
+The order of \(2\bmod m\) is \(2b\): it divides \(2b\)
+but does not divide \(b\), and \(b\) is a power of two.
+The odd-order \(\tau\) belongs to \(L\), since \(H/L\)
+is contained in the cyclic field automorphism group \(C_b\).
+If \(t\) is the order of \(h\) in this quotient, \(t\mid b\)
+and \(h^t\) belongs to \(L\) and normalizes \(\langle\tau\rangle\).
+The nonsplit torus normalizer in \(L\) acts by identity and
+inversion \cite[Lemma A.2]{guralnickzieve}. In this case the
+conclusion also follows by taking the two eigenlines over the
+quadratic field: a normalizer preserves or exchanges them,
+leaving the eigenvalue ratio fixed or inverting it. It follows
+that \(2^t\equiv\pm1\bmod m\), whence \(2b\mid2t\) and \(t=b\).
+Thus \(H/L=C_b\). Every quadratic character of \(H\) factors
+through \(C_b\), where the elements of order at most two
+are squares since \(4\mid b\). Complex conjugation has image
+of order at most two in \(H\) but is odd on the roots.
+Therefore the root sign cannot descend in this case.
+
+It remains to handle \(H=S_m\). The only nontrivial quadratic
+character is its sign. Conjugating a pure flip by a lift of \(h\)
+permutes its coordinates by \(h\), so \(K\) is \(S_m\)-invariant.
+Proposition~\ref{prop:local} gives a nonzero vector of even weight
+in \(K\). Since \(m\) is odd, it has unequal entries at two
+coordinates \(i,j\), and adding its \((i,j)\)-conjugate yields
+\(e_i+e_j\). The conjugates of this vector span
+\(W=\{v:\sum_i v_i=0\}\). Thus \(K=W\) or \(K=\F_2^m\).
+For \(K=W\), the sign descends and the group is contained in the
+index-two subgroup specified in Theorem~\ref{thm:witness}.
+Both groups have \(2^{m-1}m!\) elements, giving equality.
+
+We next check when this subgroup is excluded by local signs.
+A Frobenius lift at \(2\) acts as \(x\mapsto2x+b\) on pairs,
+with sign \((2/m)\) by the permutation sign formula for
+multiplication modulo an odd prime (or the sign of its
+\((m-1)/\operatorname{ord}_m(2)\) nonzero cycles).
+On roots its sign is detected by the discriminant square root.
+By Theorem~\ref{thm:disc}, the local square class is the odd
+unit \(5\bmod8\) for \(m\equiv1\bmod4\) and \(1\bmod8\)
+for \(m\equiv3\bmod4\). The class \(5\) gives the unramified
+quadratic extension, as seen by the unit equation
+\(u^2-u-1=0\) with irreducible reduction, while the class \(1\)
+is square. Hence the root sign of Frobenius is \(-1\) in the
+first case and \(+1\) in the second. By the supplementary
+law for \(2\), the two signs disagree for \(m\equiv1,3\bmod8\).
+This excludes \(K=W\) for those residues.
+
+\begin{proof}[Conclusion of the proof of Theorem~\ref{thm:witness}]
+The subgroup in the theorem contains no \(2m\)-cycle.
+Such a cycle projects to an even \(m\)-cycle on pairs while it
+is odd on roots, contradicting the defining sign equality.
+All other possibilities above contain a \(2m\)-cycle.
+A prime not dividing the discriminant gives an irreducible
+reduction exactly when its Frobenius is a full cycle, since the
+irreducible factors are the Frobenius orbits of the distinct
+reduced roots. A prime dividing the discriminant cannot give an
+irreducible reduction, because the monic reduction has a multiple
+root and finite fields are perfect. Conversely, if there is a
+full cycle, Chebotarev applied to its class gives infinitely
+many primes, and the finitely many discriminant divisors can
+be removed \cite[Theorem 28.9]{sutherlandcheb}.
+\end{proof}

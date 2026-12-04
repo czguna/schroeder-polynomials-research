@@ -1,0 +1,57 @@
+\section{Introduction and main results}
+
+Let \(S_j\) be the large Schr\"oder numbers, with \(S_0=1\), and put
+\[
+F_n(X)=\sum_{j=0}^n S_jX^{n-j},\qquad
+G_n=\Gal(F_n/\Q).
+\]
+We regard the latter as a permutation group on the roots. Write \(P(n)\)
+for the least prime at which \(F_n\) has irreducible reduction, with
+\(P(n)=+\infty\) if that set is empty. Sun's conjecture as recorded in
+\cite{oeis} asks for \(P(n)<n(n+1)\) when \(n>2\).
+Here we address existence with no upper bound, in degree twice an odd
+prime. The local action at \(2\) places strong restrictions on which
+transitive groups can occur.
+
+\begin{theorem}\label{thm:dichotomy}
+For every odd prime \(m\ge5\), either \(G_{2m}=S_{2m}\) or \(G_{2m}\)
+preserves a unique system of pairs. In the second case the induced
+group on the pairs is nonsolvable and doubly transitive.
+\end{theorem}
+
+\begin{theorem}\label{thm:witness}
+Let \(m\ge5\) be an odd prime. Then \(P(2m)=+\infty\) if and only if, in
+suitable pair coordinates, the actual permutation group \(G_{2m}\) is
+\[
+ \bigl\{(v,h)\in\F_2^m\rtimes S_m:
+           (-1)^{\sum_i v_i}=\operatorname{sgn}(h)\bigr\}.
+\]
+This group can occur only for \(m\equiv5,7\pmod8\). For
+\(m\equiv1,3\pmod8\), infinitely many primes give irreducible
+reduction of \(F_{2m}\).
+\end{theorem}
+
+The local input includes the following discriminant formula, also
+recorded in the public problem notes \cite{lts}. We supply an
+independent proof with a comparison across all monic polynomials
+having the same coefficients modulo \(4\).
+\begin{theorem}\label{thm:disc}
+For even \(n\ge4\), \(v_2(\Disc F_n)=n\) and
+\[
+ 2^{-n}\Disc F_n\equiv (-1)^{n/2}(n+1)\pmod8 .
+\]
+The polynomial \(F_n\) has no real roots. If its discriminant is a
+rational square, then \(8\mid n\).
+\end{theorem}
+
+\section{Generating functions and Eisenstein irreducibility}
+Put \(S(t)=\sum_{j\ge0}S_jt^j\) and \(D(t)=1-6t+t^2\). The
+generating function is characterized by \(S=1+tS+tS^2\) and
+\(2tS=1-t-\sqrt D\), with the square root having constant term one
+\cite{sun}. With \(S=1+2C\) the recurrence gives
+\(C=t+3tC+2tC^2\); the series \(C\) is integral by coefficient
+recursion. Thus \(C\equiv t/(1-t)\pmod2\), so
+\(S_j\equiv2\pmod4\) for \(j\ge1\).
+Consequently \(F_n\) is \(2\)-Eisenstein for \(n\ge1\) and separable
+over \(\Q\). Its root field at \(2\) is totally ramified of degree
+\(n\), and every root has valuation \(1/n\) for \(v_2(2)=1\).

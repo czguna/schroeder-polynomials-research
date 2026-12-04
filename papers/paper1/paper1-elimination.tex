@@ -1,0 +1,242 @@
+\section{Differential elimination and degree estimates}\label{sec:elimination}
+
+Assume throughout this section that \(d_0=n+d\) with \(d\in\{1,2\}\).
+All series are expanded at the point \(O\) given by \(u=1\). Write
+\(O'\) for \(u=0\), and \(I_-,I_\infty\) for \(u=-1,\infty\), respectively.
+When a series is a rational function of \(u\), its series order
+\(\ord_0\) is its order at \(O\), since \(t\) is a uniformizer there.
+Let \(1\le s<p\) and put \(N=N_s=s(s+1)\).
+
+\begin{lemma}[Differential system and fundamental matrix]\label{lem:system}
+For \(0\le a\le j<s\) and \(e\in\{0,1\}\), let
+\(f_{j,a,e}=t^{j(n+1)}Z^eV^a\). The \(N\) states arranged in a column
+\(\mathbf f\) satisfy \(\del\mathbf f=M\mathbf f\) with
+\(M\in\operatorname{Mat}_{N}(k[t])\) of entry degrees at most two.
+If \(v_0\) is the polynomial row with \(G_{s-1}=v_0\mathbf f\), then
+\(v_{i+1}=\del v_i+v_iM\) gives \(\del^iG_{s-1}=v_i\mathbf f\).
+The system has a fundamental matrix \(\Phi\) over \(k(t,Z)\) whose
+block for \((j,e)\) has entries
+\[
+\Phi_{a,i}=t^{j(n+1)}Z^e\binom ai V^{a-i}H_0^i
+\quad (0\le i\le a\le j),
+\]
+and zero entries for \(a<i\).
+\end{lemma}
+
+\begin{proof}
+The product rule gives
+\[
+\del f_{j,a,e}=
+\big(j(n+1)D+e\,t(t-3)+a\gamma\big)f_{j,a,e}
++a\rho f_{j,a-1,e},
+\]
+with the last term omitted at \(a=0\).
+Write \(J^{j+1}=C_{j,0}+Z C_{j,1}\) with \(C_{j,e}\in k[t]\) of degree
+at most \(j+1-e\). This follows by expanding \(((1-t+Z)/2)^{j+1}\)
+and replacing \(Z^2\) by \(D\). In \(v_0\) these are the coefficients of
+the states with \(a=j\). The row recursion follows by differentiation.
+The rows of the stated \(\Phi\) satisfy the same system since
+\(\del H_0=\gamma H_0\) and
+\((a-i)\binom ai=a\binom{a-1}{i}\), with the derivative contribution
+zero when \(a=i\). Each block is triangular with nonzero diagonal.
+\end{proof}
+
+For \(0\le b<s\) and \(\ell\in\mathbb Z\), define
+\begin{equation}\label{eq:bands}
+\mathcal I_{b,\ell}
+=[\,b(d_0+1)+\ell p-s,\ b(d_0+1)+\ell p+3s\,].
+\end{equation}
+We use the following disjointness hypothesis: all intervals
+in \eqref{eq:bands} are pairwise disjoint. For \(s>1\), a sufficient
+condition is \(d_0+1>4s\) and \(p-(s-1)(d_0+1)>4s\).
+In the two applications, the hypotheses are verified for the
+actual values of \(d_0,p,s\).
+
+\begin{lemma}[Initial orders and rank]\label{lem:rank}
+Under the disjointness hypothesis, the matrix with rows
+\(v_0,\ldots,v_{N-1}\) has rank \(N\).
+The \(N\) scalar outputs \(v_0\Phi\) are independent over
+the constant field \(k((t^p))\) of \((k((t)),\del)\).
+\end{lemma}
+
+\begin{proof}
+Set \(b=j-i\) for the block column \((j,e,i)\) and \(k_b=s-b\).
+Because \(j<p\), the factors \(\binom ji\) in the outputs from
+Lemma~\ref{lem:system} are nonzero. After rescaling, the outputs are
+\[
+t^{b(n+2)} V^b t^{-j} C_{j,e}Z^{e+j-b},
+\qquad b\le j<s,\quad e=0,1 .
+\]
+Adding and subtracting the two outputs for \(e=0,1\) replaces
+\(C_{j,e}Z^e\) by \(J^{j+1}\) and \(\bar J^{j+1}\).
+These changes are invertible over \(k\) since \(p\) is odd.
+After removal of the common factor \(t^{b(n+2)}V^b\), whose order is
+\(b(d_0+1)\), the \(J\)-columns have orders \(-j\).
+The \(\bar J\)-columns become \(tJ^{-1}Z^{-b}(Z/J)^j\).
+Since \(Z/J-1=(u-1)/(u(1+u))\), one may replace the consecutive powers
+of \(Z/J\), after factoring \((Z/J)^b\), by consecutive powers of
+\(Z/J-1\). The resulting \(\bar J\)-columns have orders
+\(1,\ldots,k_b\). The full list of orders is distinct modulo \(p\):
+equality of residues would produce an intersection of two shifted
+bands, or equality of two distinct orders within a band.
+
+As \(D(0)=1\), for a scalar series of order \(w\) and initial
+coefficient \(a_w\), the coefficient at \(t^w\) in its \(i\)-th
+\(\del\)-derivative is \(a_w w^i\), even if this coefficient vanishes.
+After factoring the initial powers from the columns, the lowest
+possible determinant coefficient of the first \(N\) derivative
+rows is a nonzero scalar times the Vandermonde in the residues \(w\).
+This is the usual leading-term computation for a Wronskian
+\cite{bostan-dumas}, here for \(\del\) with distinct orders modulo \(p\).
+By Lemma~\ref{lem:system}, the derivative matrix is obtained from
+the \(v_i\) rows by multiplication by \(\Phi\) and a constant basis
+change. It follows that those rows have rank \(N\).
+Since \(Dt\ne0\), a Laurent series is killed by \(\del\) exactly
+when all its exponents with nonzero coefficients are multiples of
+\(p\). Its constants are therefore \(k((t^p))\).
+A linear relation over this field among the outputs would also
+annihilate all the derivative rows and contradict the nonzero
+determinant.
+\end{proof}
+
+Let \(m_i\) be the signed maximal minor of the matrix with rows
+\(v_0,\ldots,v_N\) obtained by deleting row \(i\), with signs so that
+\(\sum_i m_i v_i=0\). Row \(N\) can be deleted to give \(m_N\ne0\).
+For degree comparisons, multiplication by \(\det\Phi\) turns \(m_i\),
+up to sign, into the determinant of the corresponding derivatives
+of the scalar outputs. An invertible constant change of columns
+alters that determinant only by a nonzero scalar. Write
+\[
+T_s=\sum_{j=0}^{s-1}(j+1)^2=\frac{N(2s+1)}6,\qquad
+M_s=\frac{N(N-1)}2-T_s .
+\]
+
+\begin{lemma}[Valuation and pole estimates for the minors]\label{lem:minors}
+Under the disjointness hypothesis, for every \(i\) we have
+\begin{align}
+t^{sN/2}&\mid m_i, \label{eq:origin-save}\\
+D^{\lceil M_s/2\rceil}&\mid m_i, \label{eq:branch-save}\\
+\deg m_i+2i&\le N(N+1)-\frac{N(s-1)}6
+\quad\text{if }m_i\ne0. \label{eq:infty-save}
+\end{align}
+\end{lemma}
+
+\begin{proof}
+\emph{At \(O\).}
+The diagonal entries of \(\Phi\) with \(b=j-i\) have orders
+\(b(n+2)-j\), each twice as \(e\) varies.
+As \(\del\) preserves order at \(O\), the determinant of outputs
+and their derivatives vanishes to at least the sum of the output
+orders of Lemma~\ref{lem:rank}. For each group \(b\), the difference
+between this sum and the sum of the diagonal orders is at least
+\[
+\sum_{j=b}^{s-1}j+\frac{k_b(k_b+1)}2+2k_b b(d-1)\ \ge\ sk_b .
+\]
+Summing gives \eqref{eq:origin-save}.
+
+\emph{At the two branch points.}
+At a root \(\alpha\) of \(D\), take \(z=Z\) as uniformizer.
+The functions \(t\), \(Z\), \(J\), and \(V\) are regular at this point:
+\(\alpha\ne0\), and \(A=(1-t-Z)/(2t)\).
+All the scalar outputs are regular. Since
+\(\del=t(t-3)z\,d/dz\), taking derivatives does not lower the
+orders there. The rank of the derivative matrix from
+Lemma~\ref{lem:rank} also gives linear independence over \(\bar k\)
+of the output germs. In their finite-dimensional span, successive
+cancellation of lowest coefficients gives a basis of different
+nonnegative orders. The sum of its orders is at least \(N(N-1)/2\).
+The diagonal of \(\Phi\) has total \(z\)-order
+\(\sum_{j=0}^{s-1}\sum_{i=0}^j\sum_{e=0}^1(e+i)=T_s\).
+Thus \(m_i\) has \(z\)-order at least \(M_s\).
+Since \(t-\alpha\) has \(z\)-order two and \(m_i\in k[t]\), it is
+divisible by \((t-\alpha)^{\lceil M_s/2\rceil}\) over \(\bar k\).
+Using both simple roots proves \eqref{eq:branch-save}.
+
+\emph{At \(I_-\).}
+Use signed pole orders (the negatives of valuations), so a zero
+has negative signed pole order. Let \(d_P=\deg P\ge1\), since
+the coefficient of \(t\) is \(2\). Here \(t,Z,\bar J\) have simple
+poles, \(J\) is a unit, and \(V\) has signed pole order \(d_P-n-1\)
+because \(A=1/J\) is regular.
+After removing \(t^{b(n+2)}V^b\), the \(J\)-columns are
+\(JZ^{-b}(ZJ/t)^j\). Since \(ZJ/t+1=u(u+1)/(1-u)\) has a simple
+zero at \(I_-\), the same consecutive-power change of basis gives
+full signed pole orders \(bd_P-r\) for \(0\le r<k_b\).
+The \(\bar J\)-columns have signed pole orders \(bd_P+j+1\).
+The diagonal entries of \(\Phi\) have signed pole orders
+\(b(n+1)+e\). The difference of the two group sums is
+\[
+-k_b b\bigl(2(n+1-d_P)-1\bigr)\le-k_b b .
+\]
+In the coordinate \(1/t\) at \(I_-\), \(\del\) increases signed
+pole order by at most two. The total increase for the rows
+retained after deleting row \(i\) is at most \(N(N+1)-2i\).
+For a polynomial in \(t\), its signed pole order at \(I_-\)
+equals its degree. Summing \(\sum_b k_b b=N(s-1)/6\)
+proves \eqref{eq:infty-save}.
+\end{proof}
+
+\begin{corollary}[Quartic degree budget]\label{lem:operator}
+Under the disjointness hypothesis there is an annihilator
+\(L=\sum_{i=0}^N c_i\del^i\) of \(G_{s-1}\) with \(c_N\ne0\)
+and \(c_i\in k[t]\). Its nonzero coefficients satisfy
+\begin{equation}\label{eq:quartic}
+\deg c_i+2i\le C_s,\qquad C_s=\frac{s(s+1)(3s^2+s+11)}6 .
+\end{equation}
+\end{corollary}
+
+\begin{proof}
+Divide the \(m_i\) by the common factor
+\(t^{sN/2}D^{\lceil M_s/2\rceil}\) from
+\eqref{eq:origin-save} and \eqref{eq:branch-save}. These two
+factors are coprime since \(D(0)=1\), and \(M_s\ge0\), including
+\(M_1=0\). The resulting coefficients still give a row relation
+and \(c_N\ne0\). Subtracting the discarded degrees from
+\eqref{eq:infty-save} gives an upper bound of
+\[
+N(N+1)-\frac{N(s-1)}6-\frac{sN}2-M_s
+=\frac{s(s+1)(3s^2+s+11)}6 .
+\]
+\end{proof}
+
+\begin{lemma}[Laurent solutions and height]\label{lem:solutions}
+For \(L\) as in Corollary~\ref{lem:operator}, each solution \(Ly=0\)
+in \(k((t))\) is a sum of terms
+\[
+y=\sum_{0\le b<s,\,\ell\in\mathbb Z}
+t^{b(n+2)+\ell p} V^b R_{b,\ell}(t).
+\]
+Only finitely many negative \(\ell\) occur. Each nonzero term has
+initial order in \(\mathcal I_{b,\ell}\), and
+\(\htf(R_{b,\ell})\le6s\) in \(k(u)\).
+Here height is the maximum of the degrees of the reduced numerator
+and denominator in \(u\), with height zero assigned to the zero
+function.
+\end{lemma}
+
+\begin{proof}
+An order-\(N\) scalar equation over a differential field has at most
+\(N\) independent solutions over its constants. To see this, if a
+nonzero solution \(z\) exists, substitute \(y=zw\). The resulting
+operator in \(w\) has zero constant term and nonzero coefficient
+of \(\del^N\), so \(\del w\) solves an equation of order \(N-1\).
+The kernel of \(w\mapsto\del w\) consists of the constants.
+Induction proves the assertion in any characteristic.
+The independent outputs of Lemma~\ref{lem:rank} form a basis:
+each is killed by the row relation giving \(L\).
+Expand the coefficients in \(k((t^p))\) in that basis and group
+the resulting terms by \(b,\ell\).
+
+Each \(R_{b,\ell}\) is a \(k\)-linear combination of
+\(t^{-j}C_{j,e}Z^{e+j-b}\).
+Writing \(t^{s-1}R_{b,\ell}=A_0+B_0Z\) gives
+\(\max(\deg A_0,1+\deg B_0)\le2s-1\).
+For a nonzero expression its norm is nonzero of degree at most
+\(4s-2\), and the conjugate factor is regular over \(t=0\).
+The expression is regular at \(O\), with order at most \(4s-2\).
+Thus \(\ord_0 R_{b,\ell}\in[-s,3s]\), giving
+\eqref{eq:bands}. Substituting the formulas for \(t,Z\) in \(u\)
+gives a common denominator \((1+u)^{2s-1}\) and numerator degree
+at most \(4s-2\) for \(t^{s-1}R_{b,\ell}\).
+Dividing by \(t^{s-1}\), of height \(2(s-1)\), gives the bound \(6s\).
+\end{proof}

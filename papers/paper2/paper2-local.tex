@@ -1,0 +1,137 @@
+\section{Local ramification and root clusters at \(2\)}
+We use the standard inertia filtration for a finite Galois extension
+of a local field \cite[Section 4.4]{kedlaya}. In particular tame
+inertia is cyclic, embeds into the multiplicative residue field, and
+its order is the prime-to-residue-characteristic part of the
+ramification index.
+
+\begin{lemma}\label{lem:distances}
+Let \(n=rm\), where \(r=2^a\ge2\), \(m\) is odd, and \(s=m(r-1)>1\).
+At \(2\) the roots fall into \(m\) clusters of \(r\) roots. With
+\(v_2(2)=1\), the difference of roots in different clusters has
+valuation \(1/n\), and that of distinct roots in one cluster has
+valuation \(1/s\).
+\end{lemma}
+\begin{proof}
+Adjoin a root \(\varpi^n=2\). The reduction of \(F_n(\varpi U)/2\)
+is \(U^n+1=(U^m+1)^r\). All scaled roots are units. Reducing their
+linear factors shows that each of the \(m\) labels has \(r\) roots.
+Roots of distinct labels differ by a unit after scaling.
+
+For roots \(\alpha,\beta\) of the same label put \(x=\beta-\alpha\)
+and \(w=v_2(x)>1/n\). Write \(F_n(\alpha+X)=\sum_{j=1}^n A_jX^j\).
+The linear coefficient has valuation \(1\), since \(2b_1\) is its
+unique term of minimal valuation in the notation
+\(F_n=X^n+2\sum_{j<n}b_j X^j\). In fact the leading monomial's
+derivative has valuation at least \(1+(n-1)/n\). For \(2\le j<r\)
+the binomial coefficient \(\binom nj\) is even, so \(v_2(A_j)\ge1\).
+For \(j=r\) it is odd, so \(v_2(A_r)=(n-r)/n\).
+These parity assertions also follow from \((1+X)^n=(1+X^r)^m\)
+in characteristic two. For \(j>r\), \(v_2(A_j)\ge(n-j)/n\).
+In \(F_n(\alpha+x)/x\) every \(2\le j<r\) term has valuation
+greater than \(1\), and every \(j>r\) term has valuation greater
+than the \(j=r\) term by at least \((j-r)(w-1/n)>0\).
+The two possible minimum terms must tie, giving
+\(1=(n-r)/n+(r-1)w\), hence \(w=1/s\).
+\end{proof}
+
+\begin{proposition}\label{prop:local}
+Let \(n=2m\) with \(m>1\) odd, \(f=\operatorname{ord}_m(2)\),
+and \(M\) the splitting field over \(\Q_2\).
+The wild inertia group is the additive group of \(\F_{2^f}\).
+On the pair labelled by \(\lambda\in\mu_m(\F_{2^f})\) its flip
+character is \(u\mapsto\Tr_{\F_{2^f}/\F_2}(u\lambda^{-1})\).
+The tame inertia quotient has order \(m\). In exponent coordinates on
+the labels, a generator acts by translation by \(1\), and an arithmetic
+Frobenius lift acts by \(x\mapsto2x+b\) for some \(b\).
+\end{proposition}
+\begin{proof}
+Take \(K_0/\Q_2\) unramified of degree \(f\), \(c^m=2\), and
+\(E=K_0(c)\). This is Galois, with ramification index \(m\).
+Use the valuation \(v(c)=1\), so that \(v(2)=m\).
+Set \(y=\alpha/c\) for a root \(\alpha\). The label of a pair
+can be taken to be \(\lambda=\overline{cy^2}\). Indeed if
+\(\varpi^2=c\), then \(cy^2=(\alpha/\varpi)^2\).
+For its Teichm\"uller lift \(l=[\lambda]\) write \(w_0=cy^2/l-1\).
+The equation for \(y\) is
+\[
+ (1+w_0)^m+b_0+b_1cy+b_2c^2y^2+\cdots=0.
+\]
+The constant \(1+b_0\) has valuation at least \(m\), \(v(cy)=1/2\),
+and the first term of \((1+w_0)^m-1\) has valuation \(v(w_0)\).
+Comparing minima gives \(v(w_0)=1/2\) and
+\(w_0\equiv-b_1cy/m\) up to terms of valuation \(>1/2\).
+It follows that \(\overline{w_0^2/c}=\lambda\).
+
+Divide by \(c\) and retain terms of valuation at most zero.
+Put \(\eta=l/m\) and \(z=y/\eta\). The linear term in \(w_0\)
+contributes \(m(y^2/l-1/c)\); the terms of second order in the
+expansion and the \(b_2\)-term contribute residues
+\(\binom m2\lambda\) and \(\lambda\).
+Terms of higher order have positive valuation. Since \(m\) and
+\(b_1\) are odd, normalization by \(\eta\) gives
+\[
+ z^2-z=[\lambda^{-1}]/c+\epsilon+\text{terms of valuation \(>0\)},
+ \qquad \epsilon=1+\binom m2\bmod2 .
+\]
+The sign change of the linear term and the replacement of its odd
+coefficient give positive-valuation errors. The same holds for
+replacing \(1/\eta\) by \([\lambda^{-1}]\) in the polar coefficient,
+since that difference is divisible by \(2\).
+
+Hensel's lemma applied to \(T^2-T\) on the maximal ideal replaces
+\(z\) by an exact root of \(T^2-T=[\lambda^{-1}]/c+\epsilon\)
+at positive-valuation distance. For the two original roots of a
+given label the difference in \(z\) has valuation zero by
+Lemma~\ref{lem:distances}, so their exact quadratic roots are different.
+The assignment is equivariant under \(\Gal(EM/E)\).
+The stabilizers of all these quadratic roots fix all original
+roots, so these quadratic extensions generate \(EM/E\).
+
+For completeness, write a quadratic class as
+\(1+4([u]/c+\delta)\), \(u\in\F_{2^f}\), \(\delta\) integral.
+Products add the leading residues \(u\): the Teichm\"uller carry
+is divisible by \(2\), and the cross term after division by \(4\)
+has valuation at least \(2m-2>0\).
+A change of right side by positive valuation is trivial in the
+square-class group by the same Hensel argument. A nonzero residue
+\(u\) gives a quadratic root of valuation \(-1/2\), hence a
+ramified quadratic extension. A zero residue gives at most an
+unramified quadratic extension, by lifting the separable
+residue equation \(T^2-T=\bar\delta\).
+The polar residues of the generators span all of \(\F_{2^f}\):
+powers of a primitive \(m\)-th root generate the finite field
+and span it over \(\F_2\).
+By quadratic Kummer duality \cite[Section 1.2]{kedlaya}, inertia is
+dual to this residue span.
+The nondegenerate trace pairing gives the claimed characters.
+
+The extension \(EM/E\) is a \(2\)-extension with residue degree at
+most two. Thus \(EM/\Q_2\) has tame ramification index \(m\).
+The difference of two roots in a pair forces
+\(m\mid e(M/\Q_2)\) by Lemma~\ref{lem:distances}.
+Adjoining the tame Galois extension \(E\) leaves the wild inertia
+order unchanged: the wild group upstairs maps injectively to that
+downstairs because the kernel is tame, and surjectively by the
+inertia exact sequence and passage to the Sylow \(2\)-subgroup.
+Consequently \(e(M/\Q_2)=e(EM/\Q_2)\).
+The residue field of \(M\) contains \(\mu_m\), by the tame inertia
+embedding, so \(K_0\subset M\). Now \([EM:M]\mid m\) and it is an
+unramified degree dividing the residue degree ratio, which divides
+two. Hence \(E\subset M\).
+
+For an automorphism \(g\) over \(\Q_2\), write \(g(c)/c=\xi\)
+with \(\xi\in\mu_m\). The label of \(g(\alpha)\) is
+\(\bar\xi\,g(\lambda)\). This gives multiplication by an \(m\)-th
+root on labels for tame inertia, and squaring followed by such a
+multiplication for an arithmetic Frobenius lift. This proves the
+stated actions.
+\end{proof}
+
+In particular the pair characters are nontrivial and distinct, and
+their sum is zero because \(\sum_{\lambda\in\mu_m}\lambda^{-1}=0\).
+Conjugation by a tame generator acts on wild inertia by a nontrivial
+scalar of order \(m\), as is also seen by permuting the trace
+characters. A tame generator of order exactly \(m\) may be chosen
+by taking the odd-order part of a lift. Its action on the \(2m\)
+roots consists of two disjoint \(m\)-cycles.

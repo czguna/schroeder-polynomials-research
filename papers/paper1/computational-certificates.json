@@ -1,0 +1,160 @@
+{
+  "budget_and_thresholds": {
+    "budget_samples": 179,
+    "quartic_identity_points": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "threshold_difference_coefficients": [
+      [
+        1380,
+        5701,
+        1278,
+        104,
+        3
+      ],
+      [
+        27831,
+        33695,
+        4266,
+        193,
+        3
+      ]
+    ]
+  },
+  "extension_identity_samples": [
+    {
+      "e": 2,
+      "n": 4,
+      "p": 3,
+      "zero_root_multiplicity_lower_bound": 1
+    },
+    {
+      "e": 3,
+      "n": 13,
+      "p": 3,
+      "zero_root_multiplicity_lower_bound": 1
+    },
+    {
+      "e": 2,
+      "n": 24,
+      "p": 7,
+      "zero_root_multiplicity_lower_bound": 3
+    },
+    {
+      "e": 3,
+      "n": 171,
+      "p": 7,
+      "zero_root_multiplicity_lower_bound": 3
+    },
+    {
+      "e": 2,
+      "n": 60,
+      "p": 11,
+      "zero_root_multiplicity_lower_bound": 5
+    },
+    {
+      "e": 3,
+      "n": 665,
+      "p": 11,
+      "zero_root_multiplicity_lower_bound": 5
+    },
+    {
+      "e": 2,
+      "n": 84,
+      "p": 13,
+      "rho_over_V_at_origin": 8,
+      "tail_coefficients_mod_p": [
+        11,
+        7
+      ]
+    },
+    {
+      "e": 3,
+      "n": 1098,
+      "p": 13,
+      "rho_over_V_at_origin": 8,
+      "tail_coefficients_mod_p": [
+        1,
+        3
+      ]
+    },
+    {
+      "e": 2,
+      "n": 144,
+      "p": 17,
+      "rho_over_V_at_origin": 10,
+      "tail_coefficients_mod_p": [
+        14,
+        8
+      ]
+    },
+    {
+      "e": 3,
+      "n": 2456,
+      "p": 17,
+      "rho_over_V_at_origin": 10,
+      "tail_coefficients_mod_p": [
+        11,
+        16
+      ]
+    },
+    {
+      "e": 2,
+      "n": 93744,
+      "p": 433,
+      "rho_over_V_at_origin": 218,
+      "tail_coefficients_mod_p": [
+        49,
+        147
+      ]
+    },
+    {
+      "e": 3,
+      "n": 40591368,
+      "p": 433,
+      "rho_over_V_at_origin": 218,
+      "tail_coefficients_mod_p": [
+        367,
+        235
+      ]
+    },
+    {
+      "e": 2,
+      "n": 104424,
+      "p": 457,
+      "rho_over_V_at_origin": 230,
+      "tail_coefficients_mod_p": [
+        262,
+        329
+      ]
+    },
+    {
+      "e": 3,
+      "n": 47721996,
+      "p": 457,
+      "rho_over_V_at_origin": 230,
+      "tail_coefficients_mod_p": [
+        36,
+        108
+      ]
+    },
+    {
+      "e": 2,
+      "n": 1864380,
+      "p": 1931,
+      "zero_root_multiplicity_lower_bound": 965
+    },
+    {
+      "e": 3,
+      "n": 3600118745,
+      "p": 1931,
+      "zero_root_multiplicity_lower_bound": 965
+    }
+  ],
+  "sun_boundary_evaluations": 148,
+  "thin_gap_endpoint_samples": 1248
+}

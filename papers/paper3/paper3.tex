@@ -1,0 +1,68 @@
+\documentclass[11pt]{amsart}
+\usepackage{mathtools,amssymb}
+\usepackage[margin=1.1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\F}{\mathbb F}
+\title[Digital structure and Frobenius factorization]{Digital Structure and Frobenius Factorization of Schr\"oder Polynomials}
+\author[Author to be supplied]{[Author name to be supplied]}
+\address{[Affiliation or independent researcher designation to be supplied]}
+\email{[Contact email to be supplied]}
+\date{December 4, 2026 \quad Local preprint candidate}
+\subjclass[2020]{Primary 12E20. Secondary 11B83, 14G15, 37P05.}
+\keywords{Schr\"oder numbers, digital congruences, Frobenius correspondences, finite fields}
+\begin{document}
+\begin{abstract}
+We study reductions of the monic Schr\"oder polynomial
+\(F_n(X)=\sum_{j=0}^nS_jX^{n-j}\). At an odd prime \(p\),
+the support of the constant term is controlled by the number of
+nonzero coefficients of \((1-6t+t^2)^{(p-1)/2}\bmod p\).
+For almost all \(n\le X\), no prime \(p\equiv3\bmod4\) up to
+\(\log X/(\log\log X)^2\) gives an irreducible reduction.
+For \(q=p^e\), the full root set of \(F_q\bmod p\) is obtained by
+projecting an explicit Frobenius intersection of a bidegree-\((2,2)\)
+correspondence. We bound its number of roots in \(\F_{q^d}\) by
+\(2^{d+1}\), uniformly in \(p,e,d\). This yields a bound on the
+number of distinct irreducible factors over \(\F_p\).
+We also give precise obstructions to three proposed orbit
+constructions. Sun's least-witness conjecture remains open.
+\end{abstract}
+\maketitle
+\input{paper3-digits}
+\input{paper3-correspondence}
+\input{paper3-obstructions}
+\section{Computational verification}
+The companion scripts compare two coefficient algorithms on
+finite ranges, test the middle-digit formula, check the exact
+diagonal polynomial identity, and compute gcd degrees by modular
+Frobenius powering for sample \(p,e,d\), including characteristics
+\(3,7,41\). The range and outputs are in the JSON certificate.
+The proofs above establish the bounds for unbounded parameters.
+
+\section{Concluding remarks}
+On the diagonal the branch geometry limits the root count in
+each short extension and places a bound on the number of distinct
+irreducible factors. The entire Frobenius orbit remains to be
+determined. For a construction through a varying correspondence
+one would need a root of full degree \(n\), or an equivalent
+transitivity argument on the whole root set. The density theorem
+leaves open sparse infinite sets of degrees at a fixed prime,
+and it imposes no restriction on witnesses in all prime classes.
+
+\section*{Data and code availability}
+The local package includes a Python verifier, its JSON certificate,
+and selected Lean identities. The calculations require no
+external dataset.
+\section*{AI-assisted research disclosure}
+ChatGPT and Codex assisted with exploring proof routes, proposing
+statements, deriving and revising proofs, producing certificates and
+independent algorithmic cross-checks, developing selected Lean
+components, and preparing this manuscript. The author details and
+final disclosure are pending confirmation. This version has not
+undergone external peer review.
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

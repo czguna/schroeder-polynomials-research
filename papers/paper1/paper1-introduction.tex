@@ -1,0 +1,82 @@
+\section{Introduction and main results}
+
+The large Schr\"oder numbers \(S_0,S_1,\ldots\) start with
+\(1,2,6,22,90\). Write \(F_n(X)=\sum_{j=0}^n S_jX^{n-j}\).
+OEIS A006318 records Sun's conjecture that, for every \(n>2\), some
+prime \(p<n(n+1)\) makes the reduction of \(F_n\) irreducible
+\cite{oeis}. For a prime power \(q=p^e\), write
+\(\gdeg_q(F_n)=\deg\gcd(F_n,X^q-X)\), with the gcd taken over \(\F_p\).
+This is the number of distinct roots in \(\F_q\). In this paper
+complete splitting means \(n\) distinct roots over the field in
+question. Over \(\F_p\), it is equivalent to \(F_n\mid X^p-X\).
+
+\begin{theorem}\label{thm:continuous}
+For every integer \(n\ge10000\) and prime \(n<p\le n^{5/4}\),
+the polynomial \(F_n\) does not split completely over \(\F_p\).
+For every fixed \(0<c<2^{1/4}\), the same conclusion holds for
+all primes \(n<p\le c n^{5/4}\) once \(n\) is sufficiently large.
+\end{theorem}
+
+\begin{theorem}\label{thm:linear}
+For \(n\ge160000\) and prime \(n<p\le n^{5/4}\),
+\[
+\gdeg_p(F_n)\le n-1-\lfloor\sqrt n/4\rfloor.
+\]
+More generally, fix \(c>0\) and \(\eta\ge0\) with
+\(c^4/2+\eta c^2<1\). For all sufficiently large \(n\) and all primes
+\(n<p\le c n^{5/4}\), the bound is \(n-1-\lfloor\eta\sqrt n\rfloor\).
+\end{theorem}
+
+\begin{theorem}\label{thm:extension}
+Let \(e\ge2\), \(q=p^e\), and \(n=(q-1)/2\). If \(p\) is a prime
+with \(p\ge433\) and \(p\equiv1\bmod4\), then
+\[
+\gdeg_q(F_n)\le n-1-\left\lfloor\frac{n-27}{7}\right\rfloor.
+\]
+If \(p\ge7\) is prime and \(p\equiv3\bmod4\), then
+\(X^{(p-1)/2}\mid F_n\) over \(\F_p\).
+\end{theorem}
+
+\begin{theorem}\label{thm:root-lower}
+For every \(n\ge2\) in odd characteristic \(p\), at least
+\(\lfloor n/2\rfloor\) distinct nonzero roots of \(F_n\) in
+\(\overline{\F}_p\) have multiplicities not divisible by \(p\).
+\end{theorem}
+
+Theorems~\ref{thm:continuous} and \ref{thm:linear} follow from a
+parameterized estimate for \(\gdeg_p(F_n)\). The proof constructs
+annihilating differential operators for a truncated inverse.
+The degrees of the coefficients are controlled at the formal
+origin, the branch points of a quadratic function field, and
+infinity. A logarithmic derivative recovers a rational solution
+in the gaps between the parameter intervals. Comparing two points
+over \(t=0\) rules out that solution. Section~\ref{sec:roots} gives a
+shorter application of the generating function before developing
+this elimination argument.
+
+\paragraph{Previous results.}
+Sun's congruence for a weighted sum of Schr\"oder numbers
+\cite[Theorem~1.2]{sun} determines the values of \(F_{p-1}\) on
+\(\F_p^\times\): for \(x\ne0\), it gives
+\[
+F_{p-1}(x)
+=1+\frac{x^2-6x+1}{2x}\bigl(1-\chi(x^2-6x+1)\bigr)
+\quad\text{in }\F_p,
+\]
+where \(\chi(0)=0\) and \(\chi\) is the quadratic character.
+In particular, a nonzero root must satisfy \(x^2-5x+1=0\).
+This gives a stronger root bound on the boundary slice \(n=p-1\).
+The digital formula for the central Delannoy numbers used below
+is also classical \cite[Theorem~5.9, Section~5.5]{deutsch-sagan}.
+Section~\ref{sec:extension} uses its generating-function version
+to identify the first two omitted Schr\"oder coefficients at a
+particular extension-field degree. Section operators provide a
+general framework for such digit extractions
+\cite[Section~2.3, Definition~1 and Eq.~(7)]{bcd}.
+The use of a leading Vandermonde in a Wronskian is standard
+\cite[Lemmas~1--3]{bostan-dumas}. The discussion after their Theorem~2
+also distinguishes the constant field in positive characteristic.
+The estimates here follow from the specific state space and its
+local degree savings, together with the gap argument. Earlier
+project notes record finite checks and a linear-range obstruction
+\cite{lts}.
