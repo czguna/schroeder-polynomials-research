@@ -8,3 +8,34 @@ authors:
 version: "1.0.0-preprint"
 date-released: 2026-12-04
 repository-code: "https://github.com/czguna/schroeder-polynomials-research"
+references:
+  - type: unpublished
+    status: preprint
+    title: "Superlinear Non-Splitting Ranges and Root Bounds for Schröder Polynomials over Finite Fields"
+    authors:
+      - family-names: Chen
+        given-names: ZG
+    year: 2026
+    version: v1.0.0-preprint
+    doi: 10.5281/zenodo.24856777
+    url: https://doi.org/10.5281/zenodo.24856777
+  - type: unpublished
+    status: preprint
+    title: "Ramification, Galois Groups, and Irreducible Reductions of Schröder Polynomials"
+    authors:
+      - family-names: Chen
+        given-names: ZG
+    year: 2026
+    version: v1.0.0-preprint
+    doi: 10.5281/zenodo.24856798
+    url: https://doi.org/10.5281/zenodo.24856798
+  - type: unpublished
+    status: preprint
+    title: "Digital Structure and Frobenius Factorization of Schröder Polynomials"
+    authors:
+      - family-names: Chen
+        given-names: ZG
+    year: 2026
+    version: v1.0.0-preprint
+    doi: 10.5281/zenodo.24856806
+    url: https://doi.org/10.5281/zenodo.24856806

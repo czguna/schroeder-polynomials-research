@@ -6,6 +6,8 @@ The large Schröder numbers $S_j$ form [OEIS A006318](https://oeis.org/A006318).
 
 ## Papers
 
+Zenodo preserves the exact version of each preprint. [Paper 1 version DOI](https://doi.org/10.5281/zenodo.24856777) · [Paper 2 version DOI](https://doi.org/10.5281/zenodo.24856798) · [Paper 3 version DOI](https://doi.org/10.5281/zenodo.24856806)
+
 The three manuscripts are by **Chen ZG**, an independent researcher. ChatGPT and Codex assisted the project. [Paper landing pages](https://czguna.github.io/schroeder-polynomials-research/) · [AI research disclosure](AI_DISCLOSURE.md)
 
 The [final discoverability audit](FINAL-RELEASE-AUDIT.md) documents statement checks, archival identifiers and the status of the manuscript metadata.

@@ -22,6 +22,7 @@ Three preprint candidates study **OEIS A006318**, the large Schröder numbers an
 - **Machine-readable resources** [theorem JSON](docs/theorems.json) · [paper metadata](metadata/papers.json) · [individual BibTeX citations](CITATIONS.bib)
 - **Proof and prior work** [unified proof audit](audits/proof-audit.md) · [originality and literature](audits/originality-and-literature.md) · [Lean status](FORMALIZATION.md)
 - **Continue the research** [reading guide](AGENTS.md) · [open problems](OPEN_PROBLEMS.md) · [failed approaches](FAILED_APPROACHES.md)
-- **Archival preparation** [Zenodo metadata and DOI plan](metadata/zenodo/README.md) · [static site source and local preview](DISCOVERABILITY.md)
+- **Zenodo archives** [Paper 1 version DOI](https://doi.org/10.5281/zenodo.24856777) · [Paper 2 version DOI](https://doi.org/10.5281/zenodo.24856798) · [Paper 3 version DOI](https://doi.org/10.5281/zenodo.24856806)
+- **Archive metadata** [Version records and verification](metadata/zenodo/README.md) · [static site source and local preview](DISCOVERABILITY.md)
 
 For stable scholarly references cite the [versioned release](https://github.com/czguna/schroeder-polynomials-research/releases/tag/v1.0.0-preprint), the specific paper and its displayed theorem number.

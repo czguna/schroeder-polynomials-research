@@ -1,5 +1,5 @@
 {
-  "template_status": "local planning metadata; not an API payload",
+  "template_status": "verified public version metadata; not an API payload",
   "resource_type_label": "Publication / Preprint",
   "title": "Digital Structure and Frobenius Factorization of Schröder Polynomials",
   "title_zh": "Schröder 多项式的数位结构与 Frobenius 分解",
@@ -32,7 +32,7 @@
     }
   ],
   "license": "CC-BY-NC-4.0",
-  "doi": null,
+  "doi": "10.5281/zenodo.24856806",
   "file": {
     "path": "papers/paper3/paper3.pdf",
     "sha256": "7bfd88621aaeba3c0dc00690652cbe712a79ab8d2eda550c5ddb0f27a93a759f"

@@ -1,5 +1,5 @@
 {
-  "template_status": "local planning metadata; not an API payload",
+  "template_status": "verified public version metadata; not an API payload",
   "resource_type_label": "Publication / Preprint",
   "title": "Ramification, Galois Groups, and Irreducible Reductions of Schröder Polynomials",
   "title_zh": "局部分歧、伽罗瓦群与 Schröder 多项式的不可约约化",
@@ -32,7 +32,7 @@
     }
   ],
   "license": "CC-BY-NC-4.0",
-  "doi": null,
+  "doi": "10.5281/zenodo.24856798",
   "file": {
     "path": "papers/paper2/paper2.pdf",
     "sha256": "ed56a87abb092d8c6a0164bab350af5f58ef87cc9a2287c0ab921bbe89e04d2c"

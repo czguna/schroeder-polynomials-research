@@ -21,7 +21,7 @@ Write $F_n(X)=\sum_{j=0}^n S_jX^{n-j}$ with $S_0=1$, and $r_q(F_n)=\deg\gcd(F_n,
 
 ## Superlinear Non-Splitting Ranges and Root Bounds for Schröder Polynomials over Finite Fields
 
-[PDF](papers/paper1/paper1.pdf)
+[PDF](papers/paper1/paper1.pdf) · [Zenodo version DOI 10.5281/zenodo.24856777](https://doi.org/10.5281/zenodo.24856777)
 
 ### P1-T01
 
@@ -114,7 +114,7 @@ $$
 
 ## Ramification, Galois Groups, and Irreducible Reductions of Schröder Polynomials
 
-[PDF](papers/paper2/paper2.pdf)
+[PDF](papers/paper2/paper2.pdf) · [Zenodo version DOI 10.5281/zenodo.24856798](https://doi.org/10.5281/zenodo.24856798)
 
 ### P2-T01
 
@@ -277,7 +277,7 @@ multiplicity at most two over $\overline{\mathbb{F}}_p$.
 
 ## Digital Structure and Frobenius Factorization of Schröder Polynomials
 
-[PDF](papers/paper3/paper3.pdf)
+[PDF](papers/paper3/paper3.pdf) · [Zenodo version DOI 10.5281/zenodo.24856806](https://doi.org/10.5281/zenodo.24856806)
 
 ### P3-T01
 

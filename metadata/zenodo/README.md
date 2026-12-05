@@ -1,6 +1,6 @@
-# Zenodo deposit and DOI plan
+# Zenodo preprint archives
 
-Prepared 2026-12-05. These are local field maps for three **separate preprint records**, one per manuscript. The JSON files carry titles, abstracts, keywords, MSC 2020 codes, exact-version GitHub links, and checksums of the PDFs. They are planning data for the Zenodo form. The author is Chen ZG, independent researcher, for all three papers. The approved Zenodo file license is CC BY-NC 4.0 and the files are to be publicly downloadable. DOI fields remain empty until registration and verification.
+Prepared 2026-12-05. These metadata files document three **separate preprint records**, one per manuscript. The JSON files carry titles, abstracts, keywords, MSC 2020 codes, exact-version GitHub links, and checksums of the PDFs. The deposit instructions below document the release and future versions. The author is Chen ZG, independent researcher, for all three papers. The approved Zenodo file license is CC BY-NC 4.0 and the files are to be publicly downloadable. All three records are public. The version DOIs resolve and the archived PDFs match the frozen originals byte for byte. [Paper 1 version DOI](https://doi.org/10.5281/zenodo.24856777) · [Paper 2 version DOI](https://doi.org/10.5281/zenodo.24856798) · [Paper 3 version DOI](https://doi.org/10.5281/zenodo.24856806)
 
 | Planned record | Metadata | Exact PDF in this checkout |
 | --- | --- | --- |
@@ -20,4 +20,4 @@ Prepared 2026-12-05. These are local field maps for three **separate preprint re
 - Use the old release attachment as the same-version provenance link. If the PDF changes, keep the historical version accessible and decide on the updated edition before opening or publishing the deposit.
 - Export and check each record's citation after separately authorized publication. Match its DOI to the correct title and PDF before updating GitHub or Pages metadata. [Three citation formats](CITATION-FORMATS.md) · [Decisions awaiting confirmation](../../release/USER-CONFIRMATIONS.md)
 
-**中文说明** 为三篇论文分别建立预印本记录，每篇使用自己的 DOI 版本序列。共享代码与证书如另行存档，则单独编号并与论文互链。作者为 Chen ZG（独立研究者），选定存档 PDF 许可证为 CC BY-NC 4.0。DOI 在实际注册并核验后补入。
+**中文说明** 为三篇论文分别建立预印本记录，每篇使用自己的 DOI 版本序列。共享代码与证书如另行存档，则单独编号并与论文互链。作者为 Chen ZG（独立研究者），选定存档 PDF 许可证为 CC BY-NC 4.0。三个版本 DOI 均已匿名解析，下载文件与历史原版逐字节一致。

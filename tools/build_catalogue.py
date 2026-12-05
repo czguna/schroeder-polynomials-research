@@ -96,7 +96,10 @@ def markdown(catalog, records):
     ]
     for paper in catalog["papers"]:
         pid = paper["id"]
-        parts.append(f"## {paper['title']}\n\n[PDF](papers/{pid}/{pid}.pdf)")
+        links = [f"[PDF](papers/{pid}/{pid}.pdf)"]
+        if paper["doi"]:
+            links.append(f"[Zenodo version DOI {paper['doi']}](https://doi.org/{paper['doi']})")
+        parts.append(f"## {paper['title']}\n\n" + " · ".join(links))
         for r in records:
             if r["paper"] != pid:
                 continue
@@ -200,7 +203,8 @@ def deposit(catalog, paper):
     pid = paper["id"]
     path = f"papers/{pid}/{pid}.pdf"
     return {
-        "template_status": "local planning metadata; not an API payload",
+        "template_status": ("verified public version metadata; not an API payload" if paper["doi"]
+                            else "local planning metadata; not an API payload"),
         "resource_type_label": "Publication / Preprint",
         "title": paper["title"], "title_zh": paper["title_zh"],
         "description": paper["abstract"], "language": "eng",

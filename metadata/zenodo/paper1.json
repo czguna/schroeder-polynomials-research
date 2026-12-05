@@ -1,5 +1,5 @@
 {
-  "template_status": "local planning metadata; not an API payload",
+  "template_status": "verified public version metadata; not an API payload",
   "resource_type_label": "Publication / Preprint",
   "title": "Superlinear Non-Splitting Ranges and Root Bounds for Schröder Polynomials over Finite Fields",
   "title_zh": "Schröder 多项式在有限域上的超线性非分裂范围与根数界",
@@ -30,7 +30,7 @@
     }
   ],
   "license": "CC-BY-NC-4.0",
-  "doi": null,
+  "doi": "10.5281/zenodo.24856777",
   "file": {
     "path": "papers/paper1/paper1.pdf",
     "sha256": "5446a1b8659672b6033b8b916b02fa172a55c4345f868daae318a585580577a0"
