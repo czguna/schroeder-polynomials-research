@@ -1,5 +1,7 @@
 # Schröder 多项式研究
 
+[研究索引](RESEARCH_INDEX.md) · [定理总表](THEOREMS.md) · [AI 研究代理导读](AGENTS.md) · [三篇论文 BibTeX](CITATIONS.bib)
+
 大 Schröder 数 $S_j$ 见 [OEIS A006318](https://oeis.org/A006318)。令 $F_n(X)=\sum_{j=0}^nS_jX^{n-j}$，并记 $P(n)$ 为使它约化不可约的最小素数。没有见证时 $P(n)=+\infty$。Sun 的猜想要求每个 $n>2$ 都有 $P(n)<n(n+1)$。
 
 **原猜想仍开放。本仓库包含阶段性数学定理、证明草稿、计算证书和部分形式化引理。** 三篇论文以预印本候选稿发布。[下载](https://github.com/czguna/schroeder-polynomials-research/releases/tag/v1.0.0-preprint) · [English](README.md)

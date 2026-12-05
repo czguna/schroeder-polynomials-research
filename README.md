@@ -6,6 +6,10 @@ The large Schröder numbers $S_j$ form [OEIS A006318](https://oeis.org/A006318).
 
 ## Papers
 
+The [final discoverability audit](FINAL-RELEASE-AUDIT.md) documents statement checks, archival identifiers and the status of the manuscript metadata.
+
+Find a result by topic in the [research index](RESEARCH_INDEX.md). For exact statements and versioned proof locators use the [theorem catalogue](THEOREMS.md) and [theorem JSON](docs/theorems.json). The [agent guide](AGENTS.md) records the notation and verification boundaries. Individual [BibTeX citations](CITATIONS.bib) are available.
+
 | Paper | Results and scope | Files |
 | --- | --- | --- |
 | **Superlinear Non-Splitting Ranges and Root Bounds for Schröder Polynomials over Finite Fields** / **Schröder 多项式在有限域上的超线性非分裂范围与根数界** | For $n\ge10^4$ and prime $n<p\le n^{5/4}$, $F_n\nmid X^p-X$. For $n\ge160000$ in that prime range there are at most $n-1-\lfloor\sqrt n/4\rfloor$ distinct roots. The paper also treats the stated extension conditions at $n=(p^e-1)/2$ and gives a lower bound for distinct effective nonzero roots in odd characteristic. Complete written proofs, local audit in v2. | [PDF](papers/paper1/paper1.pdf) · [TeX](papers/paper1/paper1.tex) · [Audit](papers/paper1/proof-audit.md) |

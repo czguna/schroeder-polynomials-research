@@ -1,0 +1,32 @@
+{
+  "template_status": "local planning metadata; not an API payload",
+  "resource_type_label": "Publication / Preprint",
+  "title": "Superlinear Non-Splitting Ranges and Root Bounds for Schröder Polynomials over Finite Fields",
+  "title_zh": "Schröder 多项式在有限域上的超线性非分裂范围与根数界",
+  "description": "Let Fₙ(X) be the monic polynomial with the first n+1 large Schröder numbers as coefficients in reverse order. Over the field of p elements, Fₙ does not divide Xᵖ−X for every integer n ≥ 10,000 and prime n < p ≤ n^(5/4). For each fixed 0 < c < 2^(1/4), the range extends to n < p ≤ c n^(5/4) for all sufficiently large n. For n ≥ 160,000 in the first prime range there are at most n−1−⌊√n/4⌋ distinct roots. If p ≥ 433 is prime, p ≡ 1 modulo 4, e ≥ 2 is an integer, and n = (pᵉ−1)/2, there are at most n−1−⌊(n−27)/7⌋ distinct roots over the field of pᵉ elements. In every odd characteristic p, for n ≥ 2 at least ⌊n/2⌋ distinct nonzero roots over the algebraic closure have multiplicity prime to p. The proofs use positive-characteristic differential elimination, local valuations and recovery of a rational function from high-order contact. Sun’s quadratic irreducible-witness conjecture remains open.",
+  "language": "eng",
+  "keywords": [
+    "OEIS A006318",
+    "Schröder polynomials",
+    "finite-field factorization",
+    "complete splitting",
+    "root bounds",
+    "positive-characteristic differential elimination"
+  ],
+  "msc2020": [
+    "12E20",
+    "11B83",
+    "12H05"
+  ],
+  "version": "v1.0.0-preprint",
+  "manuscript_edition": "Revision 2, preprint candidate",
+  "first_public_release_date_for_exact_version": "2026-12-04",
+  "creators": [],
+  "license": null,
+  "doi": null,
+  "file": {
+    "path": "papers/paper1/paper1.pdf",
+    "sha256": "5446a1b8659672b6033b8b916b02fa172a55c4345f868daae318a585580577a0"
+  },
+  "same_version_url": "https://github.com/czguna/schroeder-polynomials-research/releases/download/v1.0.0-preprint/paper1-superlinear-non-splitting.pdf"
+}

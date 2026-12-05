@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Theorem catalogue · Schröder Polynomials</title>
+<link rel="canonical" href="https://czguna.github.io/schroeder-polynomials-research/theorems/">
+<link rel="stylesheet" href="../style.css">
+<meta name="description" content="Research on OEIS A006318, Schröder polynomials, finite-field factorization, Galois groups, irreducible reductions, Frobenius correspondence, and ramification.">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="wrap" aria-label="Main navigation">
+    <a class="brand" href="../index.html">Schröder Polynomials</a>
+    <div class="nav-links"><a href="../theorems/index.html">Theorems</a><a href="https://github.com/czguna/schroeder-polynomials-research">GitHub</a></div>
+  </nav>
+</header>
+<main id="main" class="wrap">
+<section class="intro"><p class="eyebrow">Paper proofs</p><h1>Theorem catalogue</h1>
+<p>Ten main theorems and selected supporting results, with stable identifiers and versioned arguments. The catalogue records preprint claims and local audits. Independent validation is not established by this catalogue.</p>
+<p class="actions"><a href="../THEOREMS.md" download>Markdown</a><a href="../THEOREMS.tex" download>LaTeX</a><a href="../theorems.json">JSON</a></p></section>
+<section class="theorem-group"><h2><a href="../papers/paper1/index.html">Superlinear Non-Splitting Ranges and Root Bounds for Schröder Polynomials over Finite Fields</a></h2><article class="theorem-row" id="p1-t01">
+<h3><a href="#p1-t01">P1-T01</a> · Continuous superlinear non-splitting</h3>
+<p class="translation" lang="zh-Hans">连续超线性非分裂</p>
+<p>Theorem 1.1 · Proof §5, Proof of Theorem 1.1 · Written proof in preprint</p>
+<p><a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper1/paper1-uniform.tex#L172">Proof source 1</a> · <a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper1/proof-audit.md">Proof audit</a></p>
+<details><summary>Exact statement (LaTeX)</summary><pre>Here complete splitting means \(\deg\gcd(F_n,X^p-X)=n\), equivalently \(F_n\mid X^p-X\) over \(\mathbb{F}_p\).
+
+For every integer \(n\ge10000\) and prime \(n&lt;p\le n^{5/4}\),
+the polynomial \(F_n\) does not split completely over \(\mathbb{F}_p\).
+For every fixed \(0&lt;c&lt;2^{1/4}\), the same conclusion holds for
+all primes \(n&lt;p\le c n^{5/4}\) once \(n\) is sufficiently large.</pre></details>
+</article><article class="theorem-row" id="p1-t02">
+<h3><a href="#p1-t02">P1-T02</a> · Square-root deficit for linear factors</h3>
+<p class="translation" lang="zh-Hans">一次根的平方根级缺额</p>
+<p>Theorem 1.2 · Proof §6 · Written proof in preprint</p>
+<p><a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper1/paper1-uniform.tex#L192">Proof source 1</a> · <a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper1/proof-audit.md">Proof audit</a></p>
+<details><summary>Exact statement (LaTeX)</summary><pre>For \(n\ge160000\) and prime \(n&lt;p\le n^{5/4}\),
+\[
+r_p(F_n)\le n-1-\lfloor\sqrt n/4\rfloor.
+\]
+More generally, fix \(c&gt;0\) and \(\eta\ge0\) with
+\(c^4/2+\eta c^2&lt;1\). For all sufficiently large \(n\) and all primes
+\(n&lt;p\le c n^{5/4}\), the bound is \(n-1-\lfloor\eta\sqrt n\rfloor\).</pre></details>
+</article><article class="theorem-row" id="p1-t03">
+<h3><a href="#p1-t03">P1-T03</a> · Half-diagonal extension-field root bound</h3>
+<p class="translation" lang="zh-Hans">半对角线扩域根数界</p>
+<p>Theorem 1.3 · Proof §7 · Written proof in preprint</p>
+<p><a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper1/paper1-extensions.tex#L3">Proof source 1</a> · <a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper1/proof-audit.md">Proof audit</a></p>
+<details><summary>Exact statement (LaTeX)</summary><pre>Let \(e\ge2\), \(q=p^e\), and \(n=(q-1)/2\). If \(p\) is a prime
+with \(p\ge433\) and \(p\equiv1\bmod4\), then
+\[
+r_q(F_n)\le n-1-\left\lfloor\frac{n-27}{7}\right\rfloor.
+\]
+If \(p\ge7\) is prime and \(p\equiv3\bmod4\), then
+\(X^{(p-1)/2}\mid F_n\) over \(\mathbb{F}_p\).</pre></details>
+</article><article class="theorem-row" id="p1-t04">
+<h3><a href="#p1-t04">P1-T04</a> · Distinct nonzero roots of multiplicity prime to p</h3>
+<p class="translation" lang="zh-Hans">重数与特征互素的不同非零根</p>
+<p>Theorem 1.4 · Proof §3 · Written proof in preprint</p>
+<p><a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper1/paper1-roots.tex#L6">Proof source 1</a> · <a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper1/proof-audit.md">Proof audit</a></p>
+<details><summary>Exact statement (LaTeX)</summary><pre>For every \(n\ge2\) in odd characteristic \(p\), at least
+\(\lfloor n/2\rfloor\) distinct nonzero roots of \(F_n\) in
+\(\overline{\mathbb{F}}_p\) have multiplicities not divisible by \(p\).</pre></details>
+</article><article class="theorem-row" id="p1-t05">
+<h3><a href="#p1-t05">P1-T05</a> · Parameterized bound for the number of prime-field roots</h3>
+<p class="translation" lang="zh-Hans">参数化一次根数界</p>
+<p>Theorem 5.2 · Proof §5.3 · Written proof in preprint</p>
+<p><a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper1/paper1-uniform.tex#L71">Proof source 1</a> · <a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper1/proof-audit.md">Proof audit</a></p>
+<details><summary>Exact statement (LaTeX)</summary><pre>For integer \(s\ge1\), set \(N_s=s(s+1)\), \(C_s=s(s+1)(3s^2+s+11)/6\), and \(B_s(h)=C_s+(N_s+1)h\). The gcd is over \(\mathbb{F}_p\).
+
+Let \(h\ge0\), \(K\ge3\), and \(n&gt;B_K(h)+100K+200\) be integers.
+Set \(U_s(h)=(s+1)n+s-B_s(h)-1\). For every prime \(n&lt;p\le U_K(h)\),
+\[
+\deg\gcd(F_n,X^p-X)\le n-h-1 .
+\]</pre></details>
+</article></section><section class="theorem-group"><h2><a href="../papers/paper2/index.html">Ramification, Galois Groups, and Irreducible Reductions of Schröder Polynomials</a></h2><article class="theorem-row" id="p2-t01">
+<h3><a href="#p2-t01">P2-T01</a> · Symmetric group or a unique system of root pairs</h3>
+<p class="translation" lang="zh-Hans">全对称群或唯一根配对</p>
+<p>Theorem 1.1 · Proof §6 · Written proof in preprint</p>
+<p><a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper2/paper2-groups.tex#L115">Proof source 1</a> · <a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper2/proof-audit.md">Proof audit</a></p>
+<details><summary>Exact statement (LaTeX)</summary><pre>For every odd prime \(m\ge5\), either \(G_{2m}=S_{2m}\) or \(G_{2m}\)
+preserves a unique system of pairs. In the second case the induced
+group on the pairs is nonsolvable and doubly transitive.</pre></details>
+</article><article class="theorem-row" id="p2-t02">
+<h3><a href="#p2-t02">P2-T02</a> · Exact obstruction to irreducible reductions in twice-prime degree</h3>
+<p class="translation" lang="zh-Hans">二倍素数次数的无见证充要条件</p>
+<p>Theorem 1.2 · Proof §7 · Written proof in preprint</p>
+<p><a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper2/paper2-groups.tex#L168">Proof source 1</a> · <a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper2/paper2-groups.tex#L253">Proof source 2</a> · <a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper2/proof-audit.md">Proof audit</a></p>
+<details><summary>Exact statement (LaTeX)</summary><pre>Let \(m\ge5\) be an odd prime. Then \(P(2m)=+\infty\) if and only if, in
+suitable pair coordinates, the actual permutation group \(G_{2m}\) is
+\[
+ \bigl\{(v,h)\in\mathbb{F}_2^m\rtimes S_m:
+           (-1)^{\sum_i v_i}=\operatorname{sgn}(h)\bigr\}.
+\]
+This group can occur only for \(m\equiv5,7\pmod8\). For
+\(m\equiv1,3\pmod8\), infinitely many primes give irreducible
+reduction of \(F_{2m}\).</pre></details>
+</article><article class="theorem-row" id="p2-t03">
+<h3><a href="#p2-t03">P2-T03</a> · Even-degree discriminants and absence of real roots</h3>
+<p class="translation" lang="zh-Hans">偶数次数判别式及无实根</p>
+<p>Theorem 1.3 · Proof §3 · Written proof in preprint</p>
+<p><a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper2/paper2-discriminant.tex#L2">Proof source 1</a> · <a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper2/proof-audit.md">Proof audit</a></p>
+<details><summary>Exact statement (LaTeX)</summary><pre>For even \(n\ge4\), \(v_2(\operatorname{Disc} F_n)=n\) and
+\[
+ 2^{-n}\operatorname{Disc} F_n\equiv (-1)^{n/2}(n+1)\pmod8 .
+\]
+The polynomial \(F_n\) has no real roots. If its discriminant is a
+rational square, then \(8\mid n\).</pre></details>
+</article><article class="theorem-row" id="p2-s01">
+<h3><a href="#p2-s01">P2-S01</a> · Eisenstein irreducibility</h3>
+<p class="translation" lang="zh-Hans">Eisenstein 不可约性</p>
+<p>§2 · Proof §2 · Written proof in preprint</p>
+<p><a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper2/paper2-introduction.tex#L47">Proof source 1</a> · <a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper2/proof-audit.md">Proof audit</a></p>
+<details><summary>Exact statement (LaTeX)</summary><pre>For every \(j\ge1\), \(S_j\equiv2\pmod4\). For every \(n\ge1\), \(F_n\) is \(2\)-Eisenstein, irreducible and separable over \(\mathbb{Q}\). Its root field at \(2\) is totally ramified of degree \(n\); every root has valuation \(1/n\) for \(v_2(2)=1\).</pre></details>
+</article><article class="theorem-row" id="p2-s02">
+<h3><a href="#p2-s02">P2-S02</a> · Root distances at 2</h3>
+<p class="translation" lang="zh-Hans">2 处根簇与根差</p>
+<p>Lemma 4.1 · Proof §4 · Written proof in preprint</p>
+<p><a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper2/paper2-local.tex#L8">Proof source 1</a> · <a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper2/proof-audit.md">Proof audit</a></p>
+<details><summary>Exact statement (LaTeX)</summary><pre>Let \(n=rm\), where \(r=2^a\ge2\), \(m\) is odd, and \(s=m(r-1)&gt;1\).
+At \(2\) the roots fall into \(m\) clusters of \(r\) roots. With
+\(v_2(2)=1\), the difference of roots in different clusters has
+valuation \(1/n\), and that of distinct roots in one cluster has
+valuation \(1/s\).</pre></details>
+</article><article class="theorem-row" id="p2-s03">
+<h3><a href="#p2-s03">P2-S03</a> · Wild inertia and Frobenius on the local root pairs</h3>
+<p class="translation" lang="zh-Hans">局部根对上的野惯性与 Frobenius</p>
+<p>Proposition 4.2 · Proof §4 · Written proof in preprint</p>
+<p><a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper2/paper2-local.tex#L38">Proof source 1</a> · <a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper2/proof-audit.md">Proof audit</a></p>
+<details><summary>Exact statement (LaTeX)</summary><pre>Let \(n=2m\) with \(m&gt;1\) odd, \(f=\operatorname{ord}_m(2)\),
+and \(M\) the splitting field over \(\mathbb{Q}_2\).
+The wild inertia group is the additive group of \(\mathbb{F}_{2^f}\).
+On the pair labelled by \(\lambda\in\mu_m(\mathbb{F}_{2^f})\) its flip
+character is \(u\mapsto\operatorname{Tr}_{\mathbb{F}_{2^f}/\mathbb{F}_2}(u\lambda^{-1})\).
+The tame inertia quotient has order \(m\). In exponent coordinates on
+the labels, a generator acts by translation by \(1\), and an arithmetic
+Frobenius lift acts by \(x\mapsto2x+b\) for some \(b\).</pre></details>
+</article><article class="theorem-row" id="p2-s04">
+<h3><a href="#p2-s04">P2-S04</a> · Exclusion of all transitive affine pair groups</h3>
+<p class="translation" lang="zh-Hans">排除所有传递仿射根对群</p>
+<p>Proposition 5.3 · Proof §5 · Written proof in preprint</p>
+<p><a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper2/paper2-groups.tex#L71">Proof source 1</a> · <a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper2/proof-audit.md">Proof audit</a></p>
+<details><summary>Exact statement (LaTeX)</summary><pre>The pairs are a \(G_{2m}\)-invariant partition of the roots of \(F_{2m}\), and the group in the statement is the induced action on those pairs.
+
+For any odd prime \(m\), the group on pairs, if present, is not
+a subgroup of \(\operatorname{AGL}_1(\mathbb{F}_m)\).</pre></details>
+</article><article class="theorem-row" id="p2-s05">
+<h3><a href="#p2-s05">P2-S05</a> · Single simple residue root rules out a pairing</h3>
+<p class="translation" lang="zh-Hans">唯一简单余根排除根配对</p>
+<p>Lemma 5.1 · Proof §5 · Written proof in preprint</p>
+<p><a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper2/paper2-groups.tex#L3">Proof source 1</a> · <a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper2/proof-audit.md">Proof audit</a></p>
+<details><summary>Exact statement (LaTeX)</summary><pre>If a monic separable polynomial over \(\mathbb{Z}\) has a reduction with
+exactly one root in \(\mathbb{F}_p\), and that root is simple, its Galois
+group cannot preserve pairs.</pre></details>
+</article><article class="theorem-row" id="p2-s06">
+<h3><a href="#p2-s06">P2-S06</a> · Three nonzero residue roots of small multiplicity</h3>
+<p class="translation" lang="zh-Hans">至少三个低重数的不同非零余根</p>
+<p>Lemma 5.2 · Proof §5 · Written proof in preprint</p>
+<p><a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper2/paper2-groups.tex#L19">Proof source 1</a> · <a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper2/proof-audit.md">Proof audit</a></p>
+<details><summary>Exact statement (LaTeX)</summary><pre>For \(m\ge7\) prime and each odd prime \(p\), the reduction of
+\(F_{2m}\) has at least three distinct nonzero roots of
+multiplicity at most two over \(\overline{\mathbb{F}}_p\).</pre></details>
+</article></section><section class="theorem-group"><h2><a href="../papers/paper3/index.html">Digital Structure and Frobenius Factorization of Schröder Polynomials</a></h2><article class="theorem-row" id="p3-t01">
+<h3><a href="#p3-t01">P3-T01</a> · Digital support and the growing prime window</h3>
+<p class="translation" lang="zh-Hans">数位支集界与增长素数窗口</p>
+<p>Theorem 1.1 · Proof §4 · Written proof in preprint</p>
+<p><a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper3/paper3-digits.tex#L102">Proof source 1</a> · <a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper3/proof-audit.md">Proof audit</a></p>
+<details><summary>Exact statement (LaTeX)</summary><pre>For an odd prime \(p\), let \(b_p\) count the nonzero coefficients of
+\(E_p(t)=(1-6t+t^2)^{(p-1)/2}\) over \(\mathbb{F}_p\). Then
+\[
+ \#\{0\le n\le X:S_n\not\equiv0\bmod p\}
+   =O_p(X^{\log_p b_p}).
+\]
+Fix \(p\equiv3\bmod4\). The number of degrees \(2&lt;n\le X\) with
+irreducible reduction at \(p\) is \(O_p(X^{\log_p(p-1)})\).
+For all but \(O(X/(\log\log X)^2)\) degrees \(2&lt;n\le X\),
+no prime in the following range gives irreducible reduction:
+\[
+ p\equiv3\pmod4,\qquad p\le\log X/(\log\log X)^2.
+\]</pre></details>
+</article><article class="theorem-row" id="p3-t02">
+<h3><a href="#p3-t02">P3-T02</a> · Diagonal bounds for extension roots and irreducible factors</h3>
+<p class="translation" lang="zh-Hans">对角线扩域根数及不可约因子数界</p>
+<p>Theorem 1.2 · Proof §§6–7 · Written proof in preprint</p>
+<p><a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper3/paper3-correspondence.tex#L101">Proof source 1</a> · <a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper3/paper3-correspondence.tex#L118">Proof source 2</a> · <a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper3/proof-audit.md">Proof audit</a></p>
+<details><summary>Exact statement (LaTeX)</summary><pre>Let \(p\) be an odd prime, \(e,d\ge1\) integers, and \(q=p^e\).
+Then over \(\mathbb{F}_p\),
+\[
+ \deg\gcd(F_q,X^{q^d}-X)\le 2^{d+1}.
+\]
+For every integer \(L\ge1\) the total degree of the distinct
+irreducible factors over \(\mathbb{F}_p\) of degree at most \(L\) is
+at most \(2^{L+2}-4\).
+The number \(M_q\) of distinct irreducible factors over \(\mathbb{F}_p\)
+satisfies \(M_q\le (1+o(1))q/\log_2 q\) uniformly as \(q\to\infty\).</pre></details>
+</article><article class="theorem-row" id="p3-s01">
+<h3><a href="#p3-s01">P3-S01</a> · Middle digit and quadratic character sum</h3>
+<p class="translation" lang="zh-Hans">中位系数与二次特征和</p>
+<p>Proposition 3.1 · Proof §3 · Written proof in preprint</p>
+<p><a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper3/paper3-digits.tex#L79">Proof source 1</a> · <a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper3/proof-audit.md">Proof audit</a></p>
+<details><summary>Exact statement (LaTeX)</summary><pre>For the odd prime \(p\), \(E_p(t)=(1-6t+t^2)^{(p-1)/2}\in\mathbb{F}_p[t]\).
+
+For \(a=(p-1)/2\), the coefficient \([t^a]E_p\) is zero for
+\(p\equiv3\bmod4\). For \(p\equiv1\bmod4\) it equals
+\(\binom{a}{a/2}(-16)^{a/2}\bmod p\), and is nonzero.</pre></details>
+</article><article class="theorem-row" id="p3-s02">
+<h3><a href="#p3-s02">P3-S02</a> · Exact diagonal identity and Frobenius correspondence</h3>
+<p class="translation" lang="zh-Hans">对角线截断恒等式与全根对应</p>
+<p>§5, equations (1)–(2) · Proof §5 · Written proof in preprint</p>
+<p><a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper3/paper3-correspondence.tex#L1">Proof source 1</a> · <a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper3/proof-audit.md">Proof audit</a></p>
+<details><summary>Exact statement (LaTeX)</summary><pre>Let \(q=p^e\) with \(p\) odd prime and integer \(e\ge1\). Put \(D(X)=X^2-6X+1\). Over \(\mathbb{F}_p\),
+\[
+2F_q(X)=(X-1)X^q-D(X)^{(q+1)/2}-3X+9.
+\]
+For \(v\in\overline{\mathbb{F}}_p^{\times}\), put \(x=3+v+2/v\) and \(R(v,w)=2v^2+(v+2)w^2+3vw+2v\). Then \(F_q(x)=R(v,v^q)/(v\,v^q)\). Every \(x\in\overline{\mathbb{F}}_p\) has preimages \(\{v,2/v\}\) under this projection, a singleton exactly when \(v^2=2\).</pre></details>
+</article><article class="theorem-row" id="p3-s03">
+<h3><a href="#p3-s03">P3-S03</a> · Zero-dimensional ordinary and twisted chains</h3>
+<p class="translation" lang="zh-Hans">普通与扭转闭链均为零维</p>
+<p>Lemma 6.1 · Proof §6 · Written proof in preprint</p>
+<p><a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper3/paper3-correspondence.tex#L49">Proof source 1</a> · <a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper3/proof-audit.md">Proof audit</a></p>
+<details><summary>Exact statement (LaTeX)</summary><pre>Over \(\overline{\mathbb F}_p\) for odd prime \(p\), use the bidegree-\((2,2)\) homogenization of \(R\) from P3-S02. For integer \(d\ge1\), the scheme is in \((\mathbb P^1)^d\) on coordinates \(v_0,\ldots,v_{d-1}\). Impose \(R(v_i,v_{i+1})=0\) for \(0\le i&lt;d\), with \(v_d=v_0\) (ordinary) or \(v_d=2/v_0\) (twisted, using the projective involution).
+
+Both chain schemes are zero-dimensional, and each has at most
+\(2^{d+1}\) geometric points.</pre></details>
+</article><article class="theorem-row" id="p3-s04">
+<h3><a href="#p3-s04">P3-S04</a> · Branch-locus obstruction to a self-map of the normalization</h3>
+<p class="translation" lang="zh-Hans">正规化曲线的分歧轨迹障碍</p>
+<p>Proposition 8.1 · Proof §8 · Written proof in preprint</p>
+<p><a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper3/paper3-obstructions.tex#L3">Proof source 1</a> · <a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper3/proof-audit.md">Proof audit</a></p>
+<details><summary>Exact statement (LaTeX)</summary><pre>\(R\) denotes the bidegree-\((2,2)\) correspondence from P3-S02. The two maps project to its \(v\)- and \(w\)-coordinates.
+
+The two projections \(\pi_v,\pi_w\) from the smooth projective
+normalization of \(R=0\) have different branch loci in every
+odd characteristic. There is no nonconstant self-map \(A\)
+of this normalization with \(\pi_w=\pi_v\circ A\).</pre></details>
+</article><article class="theorem-row" id="p3-s05">
+<h3><a href="#p3-s05">P3-S05</a> · Degree bound for fractional-linear Frobenius orbits</h3>
+<p class="translation" lang="zh-Hans">分式线性 Frobenius 轨道的次数界</p>
+<p>Proposition 8.2 · Proof §8 · Written proof in preprint</p>
+<p><a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper3/paper3-obstructions.tex#L31">Proof source 1</a> · <a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper3/proof-audit.md">Proof audit</a></p>
+<details><summary>Exact statement (LaTeX)</summary><pre>Here \(p\) is prime, \(s,e\ge1\) are integers and \(a\) is a point of \(\mathbb P^1(\overline{\mathbb F}_p)\).
+
+For a fixed \(k=\mathbb{F}_{p^s}\), suppose \(a^{p^e}=A(a)\) on
+\(\mathbb P^1\), with \(A\in\operatorname{PGL}_2(k)\).
+If a \(k\)-rational function \(\pi\) takes a finite value at
+\(a\), then \([\mathbb{F}_p(\pi(a)):\mathbb{F}_p]\le es|\operatorname{PGL}_2(k)|\).</pre></details>
+</article><article class="theorem-row" id="p3-s06">
+<h3><a href="#p3-s06">P3-S06</a> · Persistence of an irreducible seed factor</h3>
+<p class="translation" lang="zh-Hans">不可约种子因子沿指数进程保留</p>
+<p>Proposition 8.3 · Proof §8 · Written proof in preprint</p>
+<p><a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper3/paper3-obstructions.tex#L47">Proof source 1</a> · <a href="https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/papers/paper3/proof-audit.md">Proof audit</a></p>
+<details><summary>Exact statement (LaTeX)</summary><pre>Here \(p\) is an odd prime and \(e_0,e\ge1\) are integer exponents.
+
+Fix an odd \(p\), a positive integer \(k\), and an integer \(j\).
+Let \(q_0=p^{e_0}&gt;|j|+2\). If an irreducible polynomial \(g\)
+of degree \(d\) over \(\mathbb{F}_p\) divides \(F_{kq_0+j}\), then it
+divides \(F_{kp^e+j}\) for \(e\equiv e_0\bmod 2d\) with
+\(p^e&gt;|j|+2\). Thus increasing the degree along this progression
+retains a true factor once \(kp^e+j&gt;d\).</pre></details>
+</article></section>
+
+</main>
+<footer class="wrap">OEIS A006318 · <a href="https://github.com/czguna/schroeder-polynomials-research/releases/tag/v1.0.0-preprint">v1.0.0-preprint</a></footer>
+</body>
+</html>

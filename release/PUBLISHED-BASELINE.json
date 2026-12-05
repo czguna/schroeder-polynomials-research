@@ -1,0 +1,39 @@
+{
+  "observed_on": "2026-12-05",
+  "repository": "czguna/schroeder-polynomials-research",
+  "tag": "v1.0.0-preprint",
+  "tag_commit": "21cf67dbc7dbdf93d043efd72ef6bb72cc504037",
+  "main_commit": "21cf67dbc7dbdf93d043efd72ef6bb72cc504037",
+  "release_id": 469233869,
+  "published_utc": "2026-12-04T13:57:55Z",
+  "is_prerelease": true,
+  "planned_pages_http_status": 404,
+  "assets": [
+    {
+      "file": "papers/paper1/paper1.pdf",
+      "asset": "paper1-superlinear-non-splitting.pdf",
+      "sha256": "5446a1b8659672b6033b8b916b02fa172a55c4345f868daae318a585580577a0",
+      "anonymous_download_http_status": 200
+    },
+    {
+      "file": "papers/paper2/paper2.pdf",
+      "asset": "paper2-ramification-and-galois-groups.pdf",
+      "sha256": "ed56a87abb092d8c6a0164bab350af5f58ef87cc9a2287c0ab921bbe89e04d2c",
+      "anonymous_download_http_status": 200
+    },
+    {
+      "file": "papers/paper3/paper3.pdf",
+      "asset": "paper3-digital-structure-and-frobenius.pdf",
+      "sha256": "7bfd88621aaeba3c0dc00690652cbe712a79ab8d2eda550c5ddb0f27a93a759f",
+      "anonymous_download_http_status": 200
+    },
+    {
+      "asset": "schroeder-polynomials-research-v1.0.0-preprint.zip",
+      "sha256": "ddd0c21b8a77b3194cd05d56022ae5cbc86f4946bbd535eac696c65bf228acf7"
+    },
+    {
+      "asset": "SHA256SUMS.txt",
+      "sha256": "75b6ad6edfedbb1bafd856d27402611543e8cd5f8caeab8eadcff32482d9d267"
+    }
+  ]
+}

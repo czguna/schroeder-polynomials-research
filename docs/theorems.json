@@ -1,0 +1,813 @@
+{
+  "schema": "schroeder-theorem-index/v2",
+  "release": "v1.0.0-preprint",
+  "path_base": "https://github.com/czguna/schroeder-polynomials-research/blob/v1.0.0-preprint/",
+  "papers": [
+    {
+      "id": "paper1",
+      "title": "Superlinear Non-Splitting Ranges and Root Bounds for Schröder Polynomials over Finite Fields",
+      "title_zh": "Schröder 多项式在有限域上的超线性非分裂范围与根数界",
+      "authors": [],
+      "doi": null,
+      "license": null,
+      "edition": "Revision 2, preprint candidate",
+      "asset": "paper1-superlinear-non-splitting.pdf",
+      "citation_key": "schroeder-nonsplitting-2026",
+      "msc": [
+        "12E20",
+        "11B83",
+        "12H05"
+      ],
+      "keywords": [
+        "OEIS A006318",
+        "Schröder polynomials",
+        "finite-field factorization",
+        "complete splitting",
+        "root bounds",
+        "positive-characteristic differential elimination"
+      ],
+      "summary": "Continuous superlinear non-splitting, quantitative deficits for linear roots, and a separate finite-extension theorem at degree (q−1)/2.",
+      "abstract": "Let Fₙ(X) be the monic polynomial with the first n+1 large Schröder numbers as coefficients in reverse order. Over the field of p elements, Fₙ does not divide Xᵖ−X for every integer n ≥ 10,000 and prime n < p ≤ n^(5/4). For each fixed 0 < c < 2^(1/4), the range extends to n < p ≤ c n^(5/4) for all sufficiently large n. For n ≥ 160,000 in the first prime range there are at most n−1−⌊√n/4⌋ distinct roots. If p ≥ 433 is prime, p ≡ 1 modulo 4, e ≥ 2 is an integer, and n = (pᵉ−1)/2, there are at most n−1−⌊(n−27)/7⌋ distinct roots over the field of pᵉ elements. In every odd characteristic p, for n ≥ 2 at least ⌊n/2⌋ distinct nonzero roots over the algebraic closure have multiplicity prime to p. The proofs use positive-characteristic differential elimination, local valuations and recovery of a rational function from high-order contact. Sun’s quadratic irreducible-witness conjecture remains open."
+    },
+    {
+      "id": "paper2",
+      "title": "Ramification, Galois Groups, and Irreducible Reductions of Schröder Polynomials",
+      "title_zh": "局部分歧、伽罗瓦群与 Schröder 多项式的不可约约化",
+      "authors": [],
+      "doi": null,
+      "license": null,
+      "edition": "First preprint candidate",
+      "asset": "paper2-ramification-and-galois-groups.pdf",
+      "citation_key": "schroeder-ramification-2026",
+      "msc": [
+        "12F10",
+        "11S15",
+        "20B15",
+        "12E20"
+      ],
+      "keywords": [
+        "OEIS A006318",
+        "Schröder polynomials",
+        "Galois groups",
+        "irreducible reductions",
+        "ramification",
+        "wild inertia",
+        "root pairs"
+      ],
+      "summary": "Wild inertia at 2, the Galois group in twice-prime degree, and an exact obstruction to the existence of any irreducible reduction.",
+      "abstract": "We study irreducibility over the rationals and the existence of irreducible reductions of the monic Schröder polynomial Fₙ. For degree 2m, with m ≥ 5 an odd prime, the Galois group is symmetric or preserves pairs with a nonsolvable doubly transitive action on the pairs. No irreducible reduction exists exactly when the actual group is the index-two subgroup of the pair wreath product for which the parity of the flips equals the sign on pairs. This group can occur only for m ≡ 5 or 7 modulo 8. In particular, m ≡ 1 or 3 modulo 8 guarantees infinitely many irreducible reductions without a primitive-root assumption. The proof combines local ramification at 2, the discriminant square class, and exclusion of all transitive affine pair groups. It provides existence without the bound asked for by Sun’s conjecture."
+    },
+    {
+      "id": "paper3",
+      "title": "Digital Structure and Frobenius Factorization of Schröder Polynomials",
+      "title_zh": "Schröder 多项式的数位结构与 Frobenius 分解",
+      "authors": [],
+      "doi": null,
+      "license": null,
+      "edition": "First preprint candidate",
+      "asset": "paper3-digital-structure-and-frobenius.pdf",
+      "citation_key": "schroeder-frobenius-2026",
+      "msc": [
+        "12E20",
+        "11B83",
+        "14G15",
+        "37P05"
+      ],
+      "keywords": [
+        "OEIS A006318",
+        "Schröder polynomials",
+        "finite-field factorization",
+        "irreducible reductions",
+        "Frobenius correspondence",
+        "digital congruences",
+        "Delannoy numbers"
+      ],
+      "summary": "Digital constraints on possible small-prime witnesses and a root-count bound for the prime-power diagonal via a bidegree-(2,2) correspondence.",
+      "abstract": "For reductions of the monic Schröder polynomial Fₙ, the support of the constant term at an odd prime p is controlled by the nonzero coefficients of (1−6t+t²)^((p−1)/2) modulo p. For almost all n ≤ X, no prime p ≡ 3 modulo 4 up to log X/(log log X)² gives an irreducible reduction. For an odd prime power q = pᵉ, the full root set of F_q modulo p is obtained by projecting the intersection of a Frobenius graph with an explicit bidegree-(2,2) correspondence. The number of its distinct roots in the field of qᵈ elements is at most 2^(d+1), uniformly in p, e and d. This bounds the number of distinct irreducible factors over the field of p elements. We give separate obstructions to three specific orbit constructions. Sun’s least-witness conjecture remains open."
+    }
+  ],
+  "theorems": [
+    {
+      "id": "P1-T01",
+      "anchor": "p1-t01",
+      "title": "Continuous superlinear non-splitting",
+      "title_zh": "连续超线性非分裂",
+      "kind": "main",
+      "paper": "paper1",
+      "paper_edition": "Revision 2, preprint candidate",
+      "release": "v1.0.0-preprint",
+      "paper_number": "Theorem 1.1",
+      "proof_section": "§5, Proof of Theorem 1.1",
+      "statement_tex": "For every integer \\(n\\ge10000\\) and prime \\(n<p\\le n^{5/4}\\),\nthe polynomial \\(F_n\\) does not split completely over \\(\\mathbb{F}_p\\).\nFor every fixed \\(0<c<2^{1/4}\\), the same conclusion holds for\nall primes \\(n<p\\le c n^{5/4}\\) once \\(n\\) is sufficiently large.",
+      "statement_location": {
+        "path": "papers/paper1/paper1-introduction.tex",
+        "line": 13
+      },
+      "context_tex": "Here complete splitting means \\(\\deg\\gcd(F_n,X^p-X)=n\\), equivalently \\(F_n\\mid X^p-X\\) over \\(\\mathbb{F}_p\\).",
+      "proof_locations": [
+        {
+          "path": "papers/paper1/paper1-uniform.tex",
+          "line": 172
+        }
+      ],
+      "scope_note": null,
+      "dependencies": [
+        "P1-T05"
+      ],
+      "status": "preprint-written-proof",
+      "audit": "papers/paper1/proof-audit.md",
+      "independent_validation": "not-established-by-this-audit",
+      "full_formalization": false,
+      "external_peer_review": false
+    },
+    {
+      "id": "P1-T02",
+      "anchor": "p1-t02",
+      "title": "Square-root deficit for linear factors",
+      "title_zh": "一次根的平方根级缺额",
+      "kind": "main",
+      "paper": "paper1",
+      "paper_edition": "Revision 2, preprint candidate",
+      "release": "v1.0.0-preprint",
+      "paper_number": "Theorem 1.2",
+      "proof_section": "§6",
+      "statement_tex": "For \\(n\\ge160000\\) and prime \\(n<p\\le n^{5/4}\\),\n\\[\nr_p(F_n)\\le n-1-\\lfloor\\sqrt n/4\\rfloor.\n\\]\nMore generally, fix \\(c>0\\) and \\(\\eta\\ge0\\) with\n\\(c^4/2+\\eta c^2<1\\). For all sufficiently large \\(n\\) and all primes\n\\(n<p\\le c n^{5/4}\\), the bound is \\(n-1-\\lfloor\\eta\\sqrt n\\rfloor\\).",
+      "statement_location": {
+        "path": "papers/paper1/paper1-introduction.tex",
+        "line": 20
+      },
+      "context_tex": null,
+      "proof_locations": [
+        {
+          "path": "papers/paper1/paper1-uniform.tex",
+          "line": 192
+        }
+      ],
+      "scope_note": null,
+      "dependencies": [
+        "P1-T05"
+      ],
+      "status": "preprint-written-proof",
+      "audit": "papers/paper1/proof-audit.md",
+      "independent_validation": "not-established-by-this-audit",
+      "full_formalization": false,
+      "external_peer_review": false
+    },
+    {
+      "id": "P1-T03",
+      "anchor": "p1-t03",
+      "title": "Half-diagonal extension-field root bound",
+      "title_zh": "半对角线扩域根数界",
+      "kind": "main",
+      "paper": "paper1",
+      "paper_edition": "Revision 2, preprint candidate",
+      "release": "v1.0.0-preprint",
+      "paper_number": "Theorem 1.3",
+      "proof_section": "§7",
+      "statement_tex": "Let \\(e\\ge2\\), \\(q=p^e\\), and \\(n=(q-1)/2\\). If \\(p\\) is a prime\nwith \\(p\\ge433\\) and \\(p\\equiv1\\bmod4\\), then\n\\[\nr_q(F_n)\\le n-1-\\left\\lfloor\\frac{n-27}{7}\\right\\rfloor.\n\\]\nIf \\(p\\ge7\\) is prime and \\(p\\equiv3\\bmod4\\), then\n\\(X^{(p-1)/2}\\mid F_n\\) over \\(\\mathbb{F}_p\\).",
+      "statement_location": {
+        "path": "papers/paper1/paper1-introduction.tex",
+        "line": 30
+      },
+      "context_tex": null,
+      "proof_locations": [
+        {
+          "path": "papers/paper1/paper1-extensions.tex",
+          "line": 3
+        }
+      ],
+      "scope_note": null,
+      "dependencies": [],
+      "status": "preprint-written-proof",
+      "audit": "papers/paper1/proof-audit.md",
+      "independent_validation": "not-established-by-this-audit",
+      "full_formalization": false,
+      "external_peer_review": false
+    },
+    {
+      "id": "P1-T04",
+      "anchor": "p1-t04",
+      "title": "Distinct nonzero roots of multiplicity prime to p",
+      "title_zh": "重数与特征互素的不同非零根",
+      "kind": "main",
+      "paper": "paper1",
+      "paper_edition": "Revision 2, preprint candidate",
+      "release": "v1.0.0-preprint",
+      "paper_number": "Theorem 1.4",
+      "proof_section": "§3",
+      "statement_tex": "For every \\(n\\ge2\\) in odd characteristic \\(p\\), at least\n\\(\\lfloor n/2\\rfloor\\) distinct nonzero roots of \\(F_n\\) in\n\\(\\overline{\\mathbb{F}}_p\\) have multiplicities not divisible by \\(p\\).",
+      "statement_location": {
+        "path": "papers/paper1/paper1-introduction.tex",
+        "line": 40
+      },
+      "context_tex": null,
+      "proof_locations": [
+        {
+          "path": "papers/paper1/paper1-roots.tex",
+          "line": 6
+        }
+      ],
+      "scope_note": null,
+      "dependencies": [],
+      "status": "preprint-written-proof",
+      "audit": "papers/paper1/proof-audit.md",
+      "independent_validation": "not-established-by-this-audit",
+      "full_formalization": false,
+      "external_peer_review": false
+    },
+    {
+      "id": "P1-T05",
+      "anchor": "p1-t05",
+      "title": "Parameterized bound for the number of prime-field roots",
+      "title_zh": "参数化一次根数界",
+      "kind": "main",
+      "paper": "paper1",
+      "paper_edition": "Revision 2, preprint candidate",
+      "release": "v1.0.0-preprint",
+      "paper_number": "Theorem 5.2",
+      "proof_section": "§5.3",
+      "statement_tex": "Let \\(h\\ge0\\), \\(K\\ge3\\), and \\(n>B_K(h)+100K+200\\) be integers.\nSet \\(U_s(h)=(s+1)n+s-B_s(h)-1\\). For every prime \\(n<p\\le U_K(h)\\),\n\\[\n\\deg\\gcd(F_n,X^p-X)\\le n-h-1 .\n\\]",
+      "statement_location": {
+        "path": "papers/paper1/paper1-uniform.tex",
+        "line": 63
+      },
+      "context_tex": "For integer \\(s\\ge1\\), set \\(N_s=s(s+1)\\), \\(C_s=s(s+1)(3s^2+s+11)/6\\), and \\(B_s(h)=C_s+(N_s+1)h\\). The gcd is over \\(\\mathbb{F}_p\\).",
+      "proof_locations": [
+        {
+          "path": "papers/paper1/paper1-uniform.tex",
+          "line": 71
+        }
+      ],
+      "scope_note": null,
+      "dependencies": [],
+      "status": "preprint-written-proof",
+      "audit": "papers/paper1/proof-audit.md",
+      "independent_validation": "not-established-by-this-audit",
+      "full_formalization": false,
+      "external_peer_review": false
+    },
+    {
+      "id": "P2-T01",
+      "anchor": "p2-t01",
+      "title": "Symmetric group or a unique system of root pairs",
+      "title_zh": "全对称群或唯一根配对",
+      "kind": "main",
+      "paper": "paper2",
+      "paper_edition": "First preprint candidate",
+      "release": "v1.0.0-preprint",
+      "paper_number": "Theorem 1.1",
+      "proof_section": "§6",
+      "statement_tex": "For every odd prime \\(m\\ge5\\), either \\(G_{2m}=S_{2m}\\) or \\(G_{2m}\\)\npreserves a unique system of pairs. In the second case the induced\ngroup on the pairs is nonsolvable and doubly transitive.",
+      "statement_location": {
+        "path": "papers/paper2/paper2-introduction.tex",
+        "line": 16
+      },
+      "context_tex": null,
+      "proof_locations": [
+        {
+          "path": "papers/paper2/paper2-groups.tex",
+          "line": 115
+        }
+      ],
+      "scope_note": null,
+      "dependencies": [
+        "P2-S02",
+        "P2-S03",
+        "P2-S04"
+      ],
+      "status": "preprint-written-proof",
+      "audit": "papers/paper2/proof-audit.md",
+      "independent_validation": "not-established-by-this-audit",
+      "full_formalization": false,
+      "external_peer_review": false
+    },
+    {
+      "id": "P2-T02",
+      "anchor": "p2-t02",
+      "title": "Exact obstruction to irreducible reductions in twice-prime degree",
+      "title_zh": "二倍素数次数的无见证充要条件",
+      "kind": "main",
+      "paper": "paper2",
+      "paper_edition": "First preprint candidate",
+      "release": "v1.0.0-preprint",
+      "paper_number": "Theorem 1.2",
+      "proof_section": "§7",
+      "statement_tex": "Let \\(m\\ge5\\) be an odd prime. Then \\(P(2m)=+\\infty\\) if and only if, in\nsuitable pair coordinates, the actual permutation group \\(G_{2m}\\) is\n\\[\n \\bigl\\{(v,h)\\in\\mathbb{F}_2^m\\rtimes S_m:\n           (-1)^{\\sum_i v_i}=\\operatorname{sgn}(h)\\bigr\\}.\n\\]\nThis group can occur only for \\(m\\equiv5,7\\pmod8\\). For\n\\(m\\equiv1,3\\pmod8\\), infinitely many primes give irreducible\nreduction of \\(F_{2m}\\).",
+      "statement_location": {
+        "path": "papers/paper2/paper2-introduction.tex",
+        "line": 22
+      },
+      "context_tex": null,
+      "proof_locations": [
+        {
+          "path": "papers/paper2/paper2-groups.tex",
+          "line": 168
+        },
+        {
+          "path": "papers/paper2/paper2-groups.tex",
+          "line": 253
+        }
+      ],
+      "scope_note": "Existence has no upper bound on the witness prime. The manuscript does not show that the obstructing group occurs.",
+      "dependencies": [
+        "P2-T01",
+        "P2-T03",
+        "P2-S03"
+      ],
+      "status": "preprint-written-proof",
+      "audit": "papers/paper2/proof-audit.md",
+      "independent_validation": "not-established-by-this-audit",
+      "full_formalization": false,
+      "external_peer_review": false
+    },
+    {
+      "id": "P2-T03",
+      "anchor": "p2-t03",
+      "title": "Even-degree discriminants and absence of real roots",
+      "title_zh": "偶数次数判别式及无实根",
+      "kind": "main",
+      "paper": "paper2",
+      "paper_edition": "First preprint candidate",
+      "release": "v1.0.0-preprint",
+      "paper_number": "Theorem 1.3",
+      "proof_section": "§3",
+      "statement_tex": "For even \\(n\\ge4\\), \\(v_2(\\operatorname{Disc} F_n)=n\\) and\n\\[\n 2^{-n}\\operatorname{Disc} F_n\\equiv (-1)^{n/2}(n+1)\\pmod8 .\n\\]\nThe polynomial \\(F_n\\) has no real roots. If its discriminant is a\nrational square, then \\(8\\mid n\\).",
+      "statement_location": {
+        "path": "papers/paper2/paper2-introduction.tex",
+        "line": 38
+      },
+      "context_tex": null,
+      "proof_locations": [
+        {
+          "path": "papers/paper2/paper2-discriminant.tex",
+          "line": 2
+        }
+      ],
+      "scope_note": "The manuscript gives its own proof of the mod-eight formula, also recorded in public Left to Solve notes. This attribution does not imply independent peer review.",
+      "dependencies": [],
+      "status": "preprint-written-proof",
+      "audit": "papers/paper2/proof-audit.md",
+      "independent_validation": "not-established-by-this-audit",
+      "full_formalization": false,
+      "external_peer_review": false
+    },
+    {
+      "id": "P2-S01",
+      "anchor": "p2-s01",
+      "title": "Eisenstein irreducibility",
+      "title_zh": "Eisenstein 不可约性",
+      "kind": "supporting",
+      "paper": "paper2",
+      "paper_edition": "First preprint candidate",
+      "release": "v1.0.0-preprint",
+      "paper_number": "§2",
+      "proof_section": "§2",
+      "statement_tex": "For every \\(j\\ge1\\), \\(S_j\\equiv2\\pmod4\\). For every \\(n\\ge1\\), \\(F_n\\) is \\(2\\)-Eisenstein, irreducible and separable over \\(\\mathbb{Q}\\). Its root field at \\(2\\) is totally ramified of degree \\(n\\); every root has valuation \\(1/n\\) for \\(v_2(2)=1\\).",
+      "statement_location": {
+        "path": "papers/paper2/paper2-introduction.tex",
+        "line": 47
+      },
+      "context_tex": null,
+      "proof_locations": [
+        {
+          "path": "papers/paper2/paper2-introduction.tex",
+          "line": 47
+        }
+      ],
+      "scope_note": "Catalogue wording paraphrases the unnumbered paragraph in Paper 2, Section 2. Irreducibility over the rationals is the stated Eisenstein consequence.",
+      "dependencies": [],
+      "status": "preprint-written-proof",
+      "audit": "papers/paper2/proof-audit.md",
+      "independent_validation": "not-established-by-this-audit",
+      "full_formalization": false,
+      "external_peer_review": false
+    },
+    {
+      "id": "P2-S02",
+      "anchor": "p2-s02",
+      "title": "Root distances at 2",
+      "title_zh": "2 处根簇与根差",
+      "kind": "supporting",
+      "paper": "paper2",
+      "paper_edition": "First preprint candidate",
+      "release": "v1.0.0-preprint",
+      "paper_number": "Lemma 4.1",
+      "proof_section": "§4",
+      "statement_tex": "Let \\(n=rm\\), where \\(r=2^a\\ge2\\), \\(m\\) is odd, and \\(s=m(r-1)>1\\).\nAt \\(2\\) the roots fall into \\(m\\) clusters of \\(r\\) roots. With\n\\(v_2(2)=1\\), the difference of roots in different clusters has\nvaluation \\(1/n\\), and that of distinct roots in one cluster has\nvaluation \\(1/s\\).",
+      "statement_location": {
+        "path": "papers/paper2/paper2-local.tex",
+        "line": 8
+      },
+      "context_tex": null,
+      "proof_locations": [
+        {
+          "path": "papers/paper2/paper2-local.tex",
+          "line": 8
+        }
+      ],
+      "scope_note": null,
+      "dependencies": [
+        "P2-S01"
+      ],
+      "status": "preprint-written-proof",
+      "audit": "papers/paper2/proof-audit.md",
+      "independent_validation": "not-established-by-this-audit",
+      "full_formalization": false,
+      "external_peer_review": false
+    },
+    {
+      "id": "P2-S03",
+      "anchor": "p2-s03",
+      "title": "Wild inertia and Frobenius on the local root pairs",
+      "title_zh": "局部根对上的野惯性与 Frobenius",
+      "kind": "supporting",
+      "paper": "paper2",
+      "paper_edition": "First preprint candidate",
+      "release": "v1.0.0-preprint",
+      "paper_number": "Proposition 4.2",
+      "proof_section": "§4",
+      "statement_tex": "Let \\(n=2m\\) with \\(m>1\\) odd, \\(f=\\operatorname{ord}_m(2)\\),\nand \\(M\\) the splitting field over \\(\\mathbb{Q}_2\\).\nThe wild inertia group is the additive group of \\(\\mathbb{F}_{2^f}\\).\nOn the pair labelled by \\(\\lambda\\in\\mu_m(\\mathbb{F}_{2^f})\\) its flip\ncharacter is \\(u\\mapsto\\operatorname{Tr}_{\\mathbb{F}_{2^f}/\\mathbb{F}_2}(u\\lambda^{-1})\\).\nThe tame inertia quotient has order \\(m\\). In exponent coordinates on\nthe labels, a generator acts by translation by \\(1\\), and an arithmetic\nFrobenius lift acts by \\(x\\mapsto2x+b\\) for some \\(b\\).",
+      "statement_location": {
+        "path": "papers/paper2/paper2-local.tex",
+        "line": 38
+      },
+      "context_tex": null,
+      "proof_locations": [
+        {
+          "path": "papers/paper2/paper2-local.tex",
+          "line": 38
+        }
+      ],
+      "scope_note": null,
+      "dependencies": [
+        "P2-S02"
+      ],
+      "status": "preprint-written-proof",
+      "audit": "papers/paper2/proof-audit.md",
+      "independent_validation": "not-established-by-this-audit",
+      "full_formalization": false,
+      "external_peer_review": false
+    },
+    {
+      "id": "P2-S04",
+      "anchor": "p2-s04",
+      "title": "Exclusion of all transitive affine pair groups",
+      "title_zh": "排除所有传递仿射根对群",
+      "kind": "supporting",
+      "paper": "paper2",
+      "paper_edition": "First preprint candidate",
+      "release": "v1.0.0-preprint",
+      "paper_number": "Proposition 5.3",
+      "proof_section": "§5",
+      "statement_tex": "For any odd prime \\(m\\), the group on pairs, if present, is not\na subgroup of \\(\\operatorname{AGL}_1(\\mathbb{F}_m)\\).",
+      "statement_location": {
+        "path": "papers/paper2/paper2-groups.tex",
+        "line": 71
+      },
+      "context_tex": "The pairs are a \\(G_{2m}\\)-invariant partition of the roots of \\(F_{2m}\\), and the group in the statement is the induced action on those pairs.",
+      "proof_locations": [
+        {
+          "path": "papers/paper2/paper2-groups.tex",
+          "line": 71
+        }
+      ],
+      "scope_note": null,
+      "dependencies": [
+        "P1-T04",
+        "P2-S03",
+        "P2-S05",
+        "P2-S06"
+      ],
+      "status": "preprint-written-proof",
+      "audit": "papers/paper2/proof-audit.md",
+      "independent_validation": "not-established-by-this-audit",
+      "full_formalization": false,
+      "external_peer_review": false
+    },
+    {
+      "id": "P2-S05",
+      "anchor": "p2-s05",
+      "title": "Single simple residue root rules out a pairing",
+      "title_zh": "唯一简单余根排除根配对",
+      "kind": "supporting",
+      "paper": "paper2",
+      "paper_edition": "First preprint candidate",
+      "release": "v1.0.0-preprint",
+      "paper_number": "Lemma 5.1",
+      "proof_section": "§5",
+      "statement_tex": "If a monic separable polynomial over \\(\\mathbb{Z}\\) has a reduction with\nexactly one root in \\(\\mathbb{F}_p\\), and that root is simple, its Galois\ngroup cannot preserve pairs.",
+      "statement_location": {
+        "path": "papers/paper2/paper2-groups.tex",
+        "line": 3
+      },
+      "context_tex": null,
+      "proof_locations": [
+        {
+          "path": "papers/paper2/paper2-groups.tex",
+          "line": 3
+        }
+      ],
+      "scope_note": null,
+      "dependencies": [],
+      "status": "preprint-written-proof",
+      "audit": "papers/paper2/proof-audit.md",
+      "independent_validation": "not-established-by-this-audit",
+      "full_formalization": false,
+      "external_peer_review": false
+    },
+    {
+      "id": "P2-S06",
+      "anchor": "p2-s06",
+      "title": "Three nonzero residue roots of small multiplicity",
+      "title_zh": "至少三个低重数的不同非零余根",
+      "kind": "supporting",
+      "paper": "paper2",
+      "paper_edition": "First preprint candidate",
+      "release": "v1.0.0-preprint",
+      "paper_number": "Lemma 5.2",
+      "proof_section": "§5",
+      "statement_tex": "For \\(m\\ge7\\) prime and each odd prime \\(p\\), the reduction of\n\\(F_{2m}\\) has at least three distinct nonzero roots of\nmultiplicity at most two over \\(\\overline{\\mathbb{F}}_p\\).",
+      "statement_location": {
+        "path": "papers/paper2/paper2-groups.tex",
+        "line": 19
+      },
+      "context_tex": null,
+      "proof_locations": [
+        {
+          "path": "papers/paper2/paper2-groups.tex",
+          "line": 19
+        }
+      ],
+      "scope_note": null,
+      "dependencies": [
+        "P1-T04"
+      ],
+      "status": "preprint-written-proof",
+      "audit": "papers/paper2/proof-audit.md",
+      "independent_validation": "not-established-by-this-audit",
+      "full_formalization": false,
+      "external_peer_review": false
+    },
+    {
+      "id": "P3-T01",
+      "anchor": "p3-t01",
+      "title": "Digital support and the growing prime window",
+      "title_zh": "数位支集界与增长素数窗口",
+      "kind": "main",
+      "paper": "paper3",
+      "paper_edition": "First preprint candidate",
+      "release": "v1.0.0-preprint",
+      "paper_number": "Theorem 1.1",
+      "proof_section": "§4",
+      "statement_tex": "For an odd prime \\(p\\), let \\(b_p\\) count the nonzero coefficients of\n\\(E_p(t)=(1-6t+t^2)^{(p-1)/2}\\) over \\(\\mathbb{F}_p\\). Then\n\\[\n \\#\\{0\\le n\\le X:S_n\\not\\equiv0\\bmod p\\}\n   =O_p(X^{\\log_p b_p}).\n\\]\nFix \\(p\\equiv3\\bmod4\\). The number of degrees \\(2<n\\le X\\) with\nirreducible reduction at \\(p\\) is \\(O_p(X^{\\log_p(p-1)})\\).\nFor all but \\(O(X/(\\log\\log X)^2)\\) degrees \\(2<n\\le X\\),\nno prime in the following range gives irreducible reduction:\n\\[\n p\\equiv3\\pmod4,\\qquad p\\le\\log X/(\\log\\log X)^2.\n\\]",
+      "statement_location": {
+        "path": "papers/paper3/paper3-digits.tex",
+        "line": 12
+      },
+      "context_tex": null,
+      "proof_locations": [
+        {
+          "path": "papers/paper3/paper3-digits.tex",
+          "line": 102
+        }
+      ],
+      "scope_note": null,
+      "dependencies": [
+        "P3-S01"
+      ],
+      "status": "preprint-written-proof",
+      "audit": "papers/paper3/proof-audit.md",
+      "independent_validation": "not-established-by-this-audit",
+      "full_formalization": false,
+      "external_peer_review": false
+    },
+    {
+      "id": "P3-T02",
+      "anchor": "p3-t02",
+      "title": "Diagonal bounds for extension roots and irreducible factors",
+      "title_zh": "对角线扩域根数及不可约因子数界",
+      "kind": "main",
+      "paper": "paper3",
+      "paper_edition": "First preprint candidate",
+      "release": "v1.0.0-preprint",
+      "paper_number": "Theorem 1.2",
+      "proof_section": "§§6–7",
+      "statement_tex": "Let \\(p\\) be an odd prime, \\(e,d\\ge1\\) integers, and \\(q=p^e\\).\nThen over \\(\\mathbb{F}_p\\),\n\\[\n \\deg\\gcd(F_q,X^{q^d}-X)\\le 2^{d+1}.\n\\]\nFor every integer \\(L\\ge1\\) the total degree of the distinct\nirreducible factors over \\(\\mathbb{F}_p\\) of degree at most \\(L\\) is\nat most \\(2^{L+2}-4\\).\nThe number \\(M_q\\) of distinct irreducible factors over \\(\\mathbb{F}_p\\)\nsatisfies \\(M_q\\le (1+o(1))q/\\log_2 q\\) uniformly as \\(q\\to\\infty\\).",
+      "statement_location": {
+        "path": "papers/paper3/paper3-digits.tex",
+        "line": 28
+      },
+      "context_tex": null,
+      "proof_locations": [
+        {
+          "path": "papers/paper3/paper3-correspondence.tex",
+          "line": 101
+        },
+        {
+          "path": "papers/paper3/paper3-correspondence.tex",
+          "line": 118
+        }
+      ],
+      "scope_note": null,
+      "dependencies": [
+        "P3-S02",
+        "P3-S03"
+      ],
+      "status": "preprint-written-proof",
+      "audit": "papers/paper3/proof-audit.md",
+      "independent_validation": "not-established-by-this-audit",
+      "full_formalization": false,
+      "external_peer_review": false
+    },
+    {
+      "id": "P3-S01",
+      "anchor": "p3-s01",
+      "title": "Middle digit and quadratic character sum",
+      "title_zh": "中位系数与二次特征和",
+      "kind": "supporting",
+      "paper": "paper3",
+      "paper_edition": "First preprint candidate",
+      "release": "v1.0.0-preprint",
+      "paper_number": "Proposition 3.1",
+      "proof_section": "§3",
+      "statement_tex": "For \\(a=(p-1)/2\\), the coefficient \\([t^a]E_p\\) is zero for\n\\(p\\equiv3\\bmod4\\). For \\(p\\equiv1\\bmod4\\) it equals\n\\(\\binom{a}{a/2}(-16)^{a/2}\\bmod p\\), and is nonzero.",
+      "statement_location": {
+        "path": "papers/paper3/paper3-digits.tex",
+        "line": 79
+      },
+      "context_tex": "For the odd prime \\(p\\), \\(E_p(t)=(1-6t+t^2)^{(p-1)/2}\\in\\mathbb{F}_p[t]\\).",
+      "proof_locations": [
+        {
+          "path": "papers/paper3/paper3-digits.tex",
+          "line": 79
+        }
+      ],
+      "scope_note": null,
+      "dependencies": [],
+      "status": "preprint-written-proof",
+      "audit": "papers/paper3/proof-audit.md",
+      "independent_validation": "not-established-by-this-audit",
+      "full_formalization": false,
+      "external_peer_review": false
+    },
+    {
+      "id": "P3-S02",
+      "anchor": "p3-s02",
+      "title": "Exact diagonal identity and Frobenius correspondence",
+      "title_zh": "对角线截断恒等式与全根对应",
+      "kind": "supporting",
+      "paper": "paper3",
+      "paper_edition": "First preprint candidate",
+      "release": "v1.0.0-preprint",
+      "paper_number": "§5, equations (1)–(2)",
+      "proof_section": "§5",
+      "statement_tex": "Let \\(q=p^e\\) with \\(p\\) odd prime and integer \\(e\\ge1\\). Put \\(D(X)=X^2-6X+1\\). Over \\(\\mathbb{F}_p\\),\n\\[\n2F_q(X)=(X-1)X^q-D(X)^{(q+1)/2}-3X+9.\n\\]\nFor \\(v\\in\\overline{\\mathbb{F}}_p^{\\times}\\), put \\(x=3+v+2/v\\) and \\(R(v,w)=2v^2+(v+2)w^2+3vw+2v\\). Then \\(F_q(x)=R(v,v^q)/(v\\,v^q)\\). Every \\(x\\in\\overline{\\mathbb{F}}_p\\) has preimages \\(\\{v,2/v\\}\\) under this projection, a singleton exactly when \\(v^2=2\\).",
+      "statement_location": {
+        "path": "papers/paper3/paper3-correspondence.tex",
+        "line": 1
+      },
+      "context_tex": null,
+      "proof_locations": [
+        {
+          "path": "papers/paper3/paper3-correspondence.tex",
+          "line": 1
+        }
+      ],
+      "scope_note": "Catalogue wording restates equations (1)-(2) and the accompanying projection fibers. It divides equation (2) by two in odd characteristic.",
+      "dependencies": [],
+      "status": "preprint-written-proof",
+      "audit": "papers/paper3/proof-audit.md",
+      "independent_validation": "not-established-by-this-audit",
+      "full_formalization": false,
+      "external_peer_review": false
+    },
+    {
+      "id": "P3-S03",
+      "anchor": "p3-s03",
+      "title": "Zero-dimensional ordinary and twisted chains",
+      "title_zh": "普通与扭转闭链均为零维",
+      "kind": "supporting",
+      "paper": "paper3",
+      "paper_edition": "First preprint candidate",
+      "release": "v1.0.0-preprint",
+      "paper_number": "Lemma 6.1",
+      "proof_section": "§6",
+      "statement_tex": "Both chain schemes are zero-dimensional, and each has at most\n\\(2^{d+1}\\) geometric points.",
+      "statement_location": {
+        "path": "papers/paper3/paper3-correspondence.tex",
+        "line": 49
+      },
+      "context_tex": "Over \\(\\overline{\\mathbb F}_p\\) for odd prime \\(p\\), use the bidegree-\\((2,2)\\) homogenization of \\(R\\) from P3-S02. For integer \\(d\\ge1\\), the scheme is in \\((\\mathbb P^1)^d\\) on coordinates \\(v_0,\\ldots,v_{d-1}\\). Impose \\(R(v_i,v_{i+1})=0\\) for \\(0\\le i<d\\), with \\(v_d=v_0\\) (ordinary) or \\(v_d=2/v_0\\) (twisted, using the projective involution).",
+      "proof_locations": [
+        {
+          "path": "papers/paper3/paper3-correspondence.tex",
+          "line": 49
+        }
+      ],
+      "scope_note": null,
+      "dependencies": [
+        "P3-S02"
+      ],
+      "status": "preprint-written-proof",
+      "audit": "papers/paper3/proof-audit.md",
+      "independent_validation": "not-established-by-this-audit",
+      "full_formalization": false,
+      "external_peer_review": false
+    },
+    {
+      "id": "P3-S04",
+      "anchor": "p3-s04",
+      "title": "Branch-locus obstruction to a self-map of the normalization",
+      "title_zh": "正规化曲线的分歧轨迹障碍",
+      "kind": "supporting",
+      "paper": "paper3",
+      "paper_edition": "First preprint candidate",
+      "release": "v1.0.0-preprint",
+      "paper_number": "Proposition 8.1",
+      "proof_section": "§8",
+      "statement_tex": "The two projections \\(\\pi_v,\\pi_w\\) from the smooth projective\nnormalization of \\(R=0\\) have different branch loci in every\nodd characteristic. There is no nonconstant self-map \\(A\\)\nof this normalization with \\(\\pi_w=\\pi_v\\circ A\\).",
+      "statement_location": {
+        "path": "papers/paper3/paper3-obstructions.tex",
+        "line": 3
+      },
+      "context_tex": "\\(R\\) denotes the bidegree-\\((2,2)\\) correspondence from P3-S02. The two maps project to its \\(v\\)- and \\(w\\)-coordinates.",
+      "proof_locations": [
+        {
+          "path": "papers/paper3/paper3-obstructions.tex",
+          "line": 3
+        }
+      ],
+      "scope_note": null,
+      "dependencies": [
+        "P3-S02"
+      ],
+      "status": "preprint-written-proof",
+      "audit": "papers/paper3/proof-audit.md",
+      "independent_validation": "not-established-by-this-audit",
+      "full_formalization": false,
+      "external_peer_review": false
+    },
+    {
+      "id": "P3-S05",
+      "anchor": "p3-s05",
+      "title": "Degree bound for fractional-linear Frobenius orbits",
+      "title_zh": "分式线性 Frobenius 轨道的次数界",
+      "kind": "supporting",
+      "paper": "paper3",
+      "paper_edition": "First preprint candidate",
+      "release": "v1.0.0-preprint",
+      "paper_number": "Proposition 8.2",
+      "proof_section": "§8",
+      "statement_tex": "For a fixed \\(k=\\mathbb{F}_{p^s}\\), suppose \\(a^{p^e}=A(a)\\) on\n\\(\\mathbb P^1\\), with \\(A\\in\\operatorname{PGL}_2(k)\\).\nIf a \\(k\\)-rational function \\(\\pi\\) takes a finite value at\n\\(a\\), then \\([\\mathbb{F}_p(\\pi(a)):\\mathbb{F}_p]\\le es|\\operatorname{PGL}_2(k)|\\).",
+      "statement_location": {
+        "path": "papers/paper3/paper3-obstructions.tex",
+        "line": 31
+      },
+      "context_tex": "Here \\(p\\) is prime, \\(s,e\\ge1\\) are integers and \\(a\\) is a point of \\(\\mathbb P^1(\\overline{\\mathbb F}_p)\\).",
+      "proof_locations": [
+        {
+          "path": "papers/paper3/paper3-obstructions.tex",
+          "line": 31
+        }
+      ],
+      "scope_note": null,
+      "dependencies": [],
+      "status": "preprint-written-proof",
+      "audit": "papers/paper3/proof-audit.md",
+      "independent_validation": "not-established-by-this-audit",
+      "full_formalization": false,
+      "external_peer_review": false
+    },
+    {
+      "id": "P3-S06",
+      "anchor": "p3-s06",
+      "title": "Persistence of an irreducible seed factor",
+      "title_zh": "不可约种子因子沿指数进程保留",
+      "kind": "supporting",
+      "paper": "paper3",
+      "paper_edition": "First preprint candidate",
+      "release": "v1.0.0-preprint",
+      "paper_number": "Proposition 8.3",
+      "proof_section": "§8",
+      "statement_tex": "Fix an odd \\(p\\), a positive integer \\(k\\), and an integer \\(j\\).\nLet \\(q_0=p^{e_0}>|j|+2\\). If an irreducible polynomial \\(g\\)\nof degree \\(d\\) over \\(\\mathbb{F}_p\\) divides \\(F_{kq_0+j}\\), then it\ndivides \\(F_{kp^e+j}\\) for \\(e\\equiv e_0\\bmod 2d\\) with\n\\(p^e>|j|+2\\). Thus increasing the degree along this progression\nretains a true factor once \\(kp^e+j>d\\).",
+      "statement_location": {
+        "path": "papers/paper3/paper3-obstructions.tex",
+        "line": 47
+      },
+      "context_tex": "Here \\(p\\) is an odd prime and \\(e_0,e\\ge1\\) are integer exponents.",
+      "proof_locations": [
+        {
+          "path": "papers/paper3/paper3-obstructions.tex",
+          "line": 47
+        }
+      ],
+      "scope_note": null,
+      "dependencies": [],
+      "status": "preprint-written-proof",
+      "audit": "papers/paper3/proof-audit.md",
+      "independent_validation": "not-established-by-this-audit",
+      "full_formalization": false,
+      "external_peer_review": false
+    }
+  ]
+}

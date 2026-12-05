@@ -1,0 +1,398 @@
+[
+  {
+    "id": "P1-T01",
+    "title": "Continuous superlinear non-splitting",
+    "title_zh": "连续超线性非分裂",
+    "source": "paper1-introduction.tex",
+    "label": "thm:continuous",
+    "number": "Theorem 1.1",
+    "sections": "§5, Proof of Theorem 1.1",
+    "proof": [
+      [
+        "paper1-uniform.tex",
+        "\\subsection*{Proof of Theorem~\\ref{thm:continuous}}"
+      ]
+    ],
+    "context": "Here complete splitting means \\(\\deg\\gcd(F_n,X^p-X)=n\\), equivalently \\(F_n\\mid X^p-X\\) over \\(\\mathbb{F}_p\\).",
+    "dependencies": [
+      "P1-T05"
+    ]
+  },
+  {
+    "id": "P1-T02",
+    "title": "Square-root deficit for linear factors",
+    "title_zh": "一次根的平方根级缺额",
+    "source": "paper1-introduction.tex",
+    "label": "thm:linear",
+    "number": "Theorem 1.2",
+    "sections": "§6",
+    "proof": [
+      [
+        "paper1-uniform.tex",
+        "\\subsection*{Proof of Theorem~\\ref{thm:linear}}"
+      ]
+    ],
+    "dependencies": [
+      "P1-T05"
+    ]
+  },
+  {
+    "id": "P1-T03",
+    "title": "Half-diagonal extension-field root bound",
+    "title_zh": "半对角线扩域根数界",
+    "source": "paper1-introduction.tex",
+    "label": "thm:extension",
+    "number": "Theorem 1.3",
+    "sections": "§7",
+    "proof": [
+      [
+        "paper1-extensions.tex",
+        "\\subsection*{Proof of Theorem~\\ref{thm:extension}}"
+      ]
+    ]
+  },
+  {
+    "id": "P1-T04",
+    "title": "Distinct nonzero roots of multiplicity prime to p",
+    "title_zh": "重数与特征互素的不同非零根",
+    "source": "paper1-introduction.tex",
+    "label": "thm:root-lower",
+    "number": "Theorem 1.4",
+    "sections": "§3",
+    "proof": [
+      [
+        "paper1-roots.tex",
+        "\\begin{proof}"
+      ]
+    ]
+  },
+  {
+    "id": "P1-T05",
+    "title": "Parameterized bound for the number of prime-field roots",
+    "title_zh": "参数化一次根数界",
+    "source": "paper1-uniform.tex",
+    "label": "thm:main",
+    "number": "Theorem 5.2",
+    "sections": "§5.3",
+    "proof": [
+      [
+        "paper1-uniform.tex",
+        "\\begin{proof}\nArgue by contradiction using"
+      ]
+    ],
+    "context": "For integer \\(s\\ge1\\), set \\(N_s=s(s+1)\\), \\(C_s=s(s+1)(3s^2+s+11)/6\\), and \\(B_s(h)=C_s+(N_s+1)h\\). The gcd is over \\(\\mathbb{F}_p\\)."
+  },
+  {
+    "id": "P2-T01",
+    "title": "Symmetric group or a unique system of root pairs",
+    "title_zh": "全对称群或唯一根配对",
+    "source": "paper2-introduction.tex",
+    "label": "thm:dichotomy",
+    "number": "Theorem 1.1",
+    "sections": "§6",
+    "proof": [
+      [
+        "paper2-groups.tex",
+        "\\begin{proof}[Proof of Theorem~\\ref{thm:dichotomy}]"
+      ]
+    ],
+    "dependencies": [
+      "P2-S02",
+      "P2-S03",
+      "P2-S04"
+    ]
+  },
+  {
+    "id": "P2-T02",
+    "title": "Exact obstruction to irreducible reductions in twice-prime degree",
+    "title_zh": "二倍素数次数的无见证充要条件",
+    "source": "paper2-introduction.tex",
+    "label": "thm:witness",
+    "number": "Theorem 1.2",
+    "sections": "§7",
+    "proof": [
+      [
+        "paper2-groups.tex",
+        "\\section{Fermat cases and the obstruction to irreducible reductions}"
+      ],
+      [
+        "paper2-groups.tex",
+        "\\begin{proof}[Conclusion of the proof of Theorem~\\ref{thm:witness}]"
+      ]
+    ],
+    "dependencies": [
+      "P2-T01",
+      "P2-T03",
+      "P2-S03"
+    ],
+    "scope": "Existence has no upper bound on the witness prime. The manuscript does not show that the obstructing group occurs."
+  },
+  {
+    "id": "P2-T03",
+    "title": "Even-degree discriminants and absence of real roots",
+    "title_zh": "偶数次数判别式及无实根",
+    "source": "paper2-introduction.tex",
+    "label": "thm:disc",
+    "number": "Theorem 1.3",
+    "sections": "§3",
+    "proof": [
+      [
+        "paper2-discriminant.tex",
+        "\\begin{proof}[Proof of Theorem~\\ref{thm:disc}]"
+      ]
+    ],
+    "scope": "The manuscript gives its own proof of the mod-eight formula, also recorded in public Left to Solve notes. This attribution does not imply independent peer review."
+  },
+  {
+    "id": "P2-S01",
+    "title": "Eisenstein irreducibility",
+    "title_zh": "Eisenstein 不可约性",
+    "source": "paper2-introduction.tex",
+    "label": null,
+    "number": "§2",
+    "sections": "§2",
+    "proof": [
+      [
+        "paper2-introduction.tex",
+        "\\section{Generating functions and Eisenstein irreducibility}"
+      ]
+    ],
+    "statement": "For every \\(j\\ge1\\), \\(S_j\\equiv2\\pmod4\\). For every \\(n\\ge1\\), \\(F_n\\) is \\(2\\)-Eisenstein, irreducible and separable over \\(\\mathbb{Q}\\). Its root field at \\(2\\) is totally ramified of degree \\(n\\); every root has valuation \\(1/n\\) for \\(v_2(2)=1\\).",
+    "scope": "Catalogue wording paraphrases the unnumbered paragraph in Paper 2, Section 2. Irreducibility over the rationals is the stated Eisenstein consequence."
+  },
+  {
+    "id": "P2-S02",
+    "title": "Root distances at 2",
+    "title_zh": "2 处根簇与根差",
+    "source": "paper2-local.tex",
+    "label": "lem:distances",
+    "number": "Lemma 4.1",
+    "sections": "§4",
+    "proof": [
+      [
+        "paper2-local.tex",
+        "\\begin{lemma}\\label{lem:distances}"
+      ]
+    ],
+    "dependencies": [
+      "P2-S01"
+    ]
+  },
+  {
+    "id": "P2-S03",
+    "title": "Wild inertia and Frobenius on the local root pairs",
+    "title_zh": "局部根对上的野惯性与 Frobenius",
+    "source": "paper2-local.tex",
+    "label": "prop:local",
+    "number": "Proposition 4.2",
+    "sections": "§4",
+    "proof": [
+      [
+        "paper2-local.tex",
+        "\\begin{proposition}\\label{prop:local}"
+      ]
+    ],
+    "dependencies": [
+      "P2-S02"
+    ]
+  },
+  {
+    "id": "P2-S04",
+    "title": "Exclusion of all transitive affine pair groups",
+    "title_zh": "排除所有传递仿射根对群",
+    "source": "paper2-groups.tex",
+    "label": "prop:affine",
+    "number": "Proposition 5.3",
+    "sections": "§5",
+    "proof": [
+      [
+        "paper2-groups.tex",
+        "\\begin{proposition}\\label{prop:affine}"
+      ]
+    ],
+    "dependencies": [
+      "P1-T04",
+      "P2-S03",
+      "P2-S05",
+      "P2-S06"
+    ],
+    "context": "The pairs are a \\(G_{2m}\\)-invariant partition of the roots of \\(F_{2m}\\), and the group in the statement is the induced action on those pairs."
+  },
+  {
+    "id": "P2-S05",
+    "title": "Single simple residue root rules out a pairing",
+    "title_zh": "唯一简单余根排除根配对",
+    "source": "paper2-groups.tex",
+    "label": "lem:single",
+    "number": "Lemma 5.1",
+    "sections": "§5",
+    "proof": [
+      [
+        "paper2-groups.tex",
+        "\\begin{lemma}\\label{lem:single}"
+      ]
+    ]
+  },
+  {
+    "id": "P2-S06",
+    "title": "Three nonzero residue roots of small multiplicity",
+    "title_zh": "至少三个低重数的不同非零余根",
+    "source": "paper2-groups.tex",
+    "label": "lem:residue",
+    "number": "Lemma 5.2",
+    "sections": "§5",
+    "proof": [
+      [
+        "paper2-groups.tex",
+        "\\begin{lemma}\\label{lem:residue}"
+      ]
+    ],
+    "dependencies": [
+      "P1-T04"
+    ]
+  },
+  {
+    "id": "P3-T01",
+    "title": "Digital support and the growing prime window",
+    "title_zh": "数位支集界与增长素数窗口",
+    "source": "paper3-digits.tex",
+    "label": "thm:density",
+    "number": "Theorem 1.1",
+    "sections": "§4",
+    "proof": [
+      [
+        "paper3-digits.tex",
+        "\\begin{proof}[Proof of Theorem~\\ref{thm:density}]"
+      ]
+    ],
+    "dependencies": [
+      "P3-S01"
+    ]
+  },
+  {
+    "id": "P3-T02",
+    "title": "Diagonal bounds for extension roots and irreducible factors",
+    "title_zh": "对角线扩域根数及不可约因子数界",
+    "source": "paper3-digits.tex",
+    "label": "thm:root",
+    "number": "Theorem 1.2",
+    "sections": "§§6–7",
+    "proof": [
+      [
+        "paper3-correspondence.tex",
+        "\\begin{proof}[Proof of the field-root bound in Theorem~\\ref{thm:root}]"
+      ],
+      [
+        "paper3-correspondence.tex",
+        "\\section{Counting distinct irreducible factors}"
+      ]
+    ],
+    "dependencies": [
+      "P3-S02",
+      "P3-S03"
+    ]
+  },
+  {
+    "id": "P3-S01",
+    "title": "Middle digit and quadratic character sum",
+    "title_zh": "中位系数与二次特征和",
+    "source": "paper3-digits.tex",
+    "label": "prop:middle",
+    "number": "Proposition 3.1",
+    "sections": "§3",
+    "proof": [
+      [
+        "paper3-digits.tex",
+        "\\begin{proposition}\\label{prop:middle}"
+      ]
+    ],
+    "context": "For the odd prime \\(p\\), \\(E_p(t)=(1-6t+t^2)^{(p-1)/2}\\in\\mathbb{F}_p[t]\\)."
+  },
+  {
+    "id": "P3-S02",
+    "title": "Exact diagonal identity and Frobenius correspondence",
+    "title_zh": "对角线截断恒等式与全根对应",
+    "source": "paper3-correspondence.tex",
+    "label": null,
+    "number": "§5, equations (1)–(2)",
+    "sections": "§5",
+    "proof": [
+      [
+        "paper3-correspondence.tex",
+        "\\section{Exact truncation on the prime-power diagonal}"
+      ]
+    ],
+    "statement": "Let \\(q=p^e\\) with \\(p\\) odd prime and integer \\(e\\ge1\\). Put \\(D(X)=X^2-6X+1\\). Over \\(\\mathbb{F}_p\\),\n\\[\n2F_q(X)=(X-1)X^q-D(X)^{(q+1)/2}-3X+9.\n\\]\nFor \\(v\\in\\overline{\\mathbb{F}}_p^{\\times}\\), put \\(x=3+v+2/v\\) and \\(R(v,w)=2v^2+(v+2)w^2+3vw+2v\\). Then \\(F_q(x)=R(v,v^q)/(v\\,v^q)\\). Every \\(x\\in\\overline{\\mathbb{F}}_p\\) has preimages \\(\\{v,2/v\\}\\) under this projection, a singleton exactly when \\(v^2=2\\).",
+    "scope": "Catalogue wording restates equations (1)-(2) and the accompanying projection fibers. It divides equation (2) by two in odd characteristic."
+  },
+  {
+    "id": "P3-S03",
+    "title": "Zero-dimensional ordinary and twisted chains",
+    "title_zh": "普通与扭转闭链均为零维",
+    "source": "paper3-correspondence.tex",
+    "label": "lem:chains",
+    "number": "Lemma 6.1",
+    "sections": "§6",
+    "proof": [
+      [
+        "paper3-correspondence.tex",
+        "\\begin{lemma}\\label{lem:chains}"
+      ]
+    ],
+    "context": "Over \\(\\overline{\\mathbb F}_p\\) for odd prime \\(p\\), use the bidegree-\\((2,2)\\) homogenization of \\(R\\) from P3-S02. For integer \\(d\\ge1\\), the scheme is in \\((\\mathbb P^1)^d\\) on coordinates \\(v_0,\\ldots,v_{d-1}\\). Impose \\(R(v_i,v_{i+1})=0\\) for \\(0\\le i<d\\), with \\(v_d=v_0\\) (ordinary) or \\(v_d=2/v_0\\) (twisted, using the projective involution).",
+    "dependencies": [
+      "P3-S02"
+    ]
+  },
+  {
+    "id": "P3-S04",
+    "title": "Branch-locus obstruction to a self-map of the normalization",
+    "title_zh": "正规化曲线的分歧轨迹障碍",
+    "source": "paper3-obstructions.tex",
+    "label": "prop:projections",
+    "number": "Proposition 8.1",
+    "sections": "§8",
+    "proof": [
+      [
+        "paper3-obstructions.tex",
+        "\\begin{proposition}\\label{prop:projections}"
+      ]
+    ],
+    "dependencies": [
+      "P3-S02"
+    ],
+    "context": "\\(R\\) denotes the bidegree-\\((2,2)\\) correspondence from P3-S02. The two maps project to its \\(v\\)- and \\(w\\)-coordinates."
+  },
+  {
+    "id": "P3-S05",
+    "title": "Degree bound for fractional-linear Frobenius orbits",
+    "title_zh": "分式线性 Frobenius 轨道的次数界",
+    "source": "paper3-obstructions.tex",
+    "label": "prop:mobius",
+    "number": "Proposition 8.2",
+    "sections": "§8",
+    "proof": [
+      [
+        "paper3-obstructions.tex",
+        "\\begin{proposition}\\label{prop:mobius}"
+      ]
+    ],
+    "context": "Here \\(p\\) is prime, \\(s,e\\ge1\\) are integers and \\(a\\) is a point of \\(\\mathbb P^1(\\overline{\\mathbb F}_p)\\)."
+  },
+  {
+    "id": "P3-S06",
+    "title": "Persistence of an irreducible seed factor",
+    "title_zh": "不可约种子因子沿指数进程保留",
+    "source": "paper3-obstructions.tex",
+    "label": "prop:seed",
+    "number": "Proposition 8.3",
+    "sections": "§8",
+    "proof": [
+      [
+        "paper3-obstructions.tex",
+        "\\begin{proposition}\\label{prop:seed}"
+      ]
+    ],
+    "context": "Here \\(p\\) is an odd prime and \\(e_0,e\\ge1\\) are integer exponents."
+  }
+]

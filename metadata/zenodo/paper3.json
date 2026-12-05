@@ -1,0 +1,34 @@
+{
+  "template_status": "local planning metadata; not an API payload",
+  "resource_type_label": "Publication / Preprint",
+  "title": "Digital Structure and Frobenius Factorization of Schröder Polynomials",
+  "title_zh": "Schröder 多项式的数位结构与 Frobenius 分解",
+  "description": "For reductions of the monic Schröder polynomial Fₙ, the support of the constant term at an odd prime p is controlled by the nonzero coefficients of (1−6t+t²)^((p−1)/2) modulo p. For almost all n ≤ X, no prime p ≡ 3 modulo 4 up to log X/(log log X)² gives an irreducible reduction. For an odd prime power q = pᵉ, the full root set of F_q modulo p is obtained by projecting the intersection of a Frobenius graph with an explicit bidegree-(2,2) correspondence. The number of its distinct roots in the field of qᵈ elements is at most 2^(d+1), uniformly in p, e and d. This bounds the number of distinct irreducible factors over the field of p elements. We give separate obstructions to three specific orbit constructions. Sun’s least-witness conjecture remains open.",
+  "language": "eng",
+  "keywords": [
+    "OEIS A006318",
+    "Schröder polynomials",
+    "finite-field factorization",
+    "irreducible reductions",
+    "Frobenius correspondence",
+    "digital congruences",
+    "Delannoy numbers"
+  ],
+  "msc2020": [
+    "12E20",
+    "11B83",
+    "14G15",
+    "37P05"
+  ],
+  "version": "v1.0.0-preprint",
+  "manuscript_edition": "First preprint candidate",
+  "first_public_release_date_for_exact_version": "2026-12-04",
+  "creators": [],
+  "license": null,
+  "doi": null,
+  "file": {
+    "path": "papers/paper3/paper3.pdf",
+    "sha256": "7bfd88621aaeba3c0dc00690652cbe712a79ab8d2eda550c5ddb0f27a93a759f"
+  },
+  "same_version_url": "https://github.com/czguna/schroeder-polynomials-research/releases/download/v1.0.0-preprint/paper3-digital-structure-and-frobenius.pdf"
+}
