@@ -6,6 +6,8 @@ The large Schröder numbers $S_j$ form [OEIS A006318](https://oeis.org/A006318).
 
 ## Papers
 
+The three manuscripts are by **Chen ZG**, an independent researcher. ChatGPT and Codex assisted the project. [Paper landing pages](https://czguna.github.io/schroeder-polynomials-research/) · [AI research disclosure](AI_DISCLOSURE.md)
+
 The [final discoverability audit](FINAL-RELEASE-AUDIT.md) documents statement checks, archival identifiers and the status of the manuscript metadata.
 
 Find a result by topic in the [research index](RESEARCH_INDEX.md). For exact statements and versioned proof locators use the [theorem catalogue](THEOREMS.md) and [theorem JSON](docs/theorems.json). The [agent guide](AGENTS.md) records the notation and verification boundaries. Individual [BibTeX citations](CITATIONS.bib) are available.
@@ -26,4 +28,4 @@ From the extracted repository root, run **python computation/tests/verify.py** w
 
 The quadratic witness bound and unbounded existence in all degrees are open. No actual instance of the obstructing group is known. Main theorem chains are not fully formalized and the manuscripts await external peer review. See [research status](RESEARCH_STATUS.md), [formalization](FORMALIZATION.md), and the [AI disclosure](AI_DISCLOSURE.md).
 
-For citation use the exact manuscript title, candidate version date, and theorem or section. [CITATION.cff](CITATION.cff) contains an attribution placeholder for confirmation. After publication, feedback can identify the title, section and equation, and attach a minimal calculation or counterexample when relevant.
+For citation use the exact manuscript title, candidate version date, and theorem or section. Use the individual references in [CITATIONS.bib](CITATIONS.bib) for papers and [CITATION.cff](CITATION.cff) for the repository. After publication, feedback can identify the title, section and equation, and attach a minimal calculation or counterexample when relevant.

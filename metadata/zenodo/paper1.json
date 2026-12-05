@@ -21,8 +21,15 @@
   "version": "v1.0.0-preprint",
   "manuscript_edition": "Revision 2, preprint candidate",
   "first_public_release_date_for_exact_version": "2026-12-04",
-  "creators": [],
-  "license": null,
+  "creators": [
+    {
+      "name": "Chen ZG",
+      "family_name": "Chen",
+      "given_name": "ZG",
+      "role": "Independent researcher"
+    }
+  ],
+  "license": "CC-BY-NC-4.0",
   "doi": null,
   "file": {
     "path": "papers/paper1/paper1.pdf",

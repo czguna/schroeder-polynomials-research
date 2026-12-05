@@ -95,14 +95,24 @@ def article(catalog, paper, records):
         person = {"@type": "Person", "name": a["name"]}
         if a.get("affiliation"):
             person["affiliation"] = {"@type": "Organization", "name": a["affiliation"]}
+        if a.get("role"):
+            person["jobTitle"] = a["role"]
         author_data.append(person)
-        author_names.append(a["name"] + (f" ({a['affiliation']})" if a.get("affiliation") else ""))
+        designation = a.get("affiliation") or a.get("role")
+        author_names.append(a["name"] + (f" ({designation})" if designation else ""))
     if author_data:
         data["author"] = author_data
     author_line = ", ".join(author_names) or "Author and affiliation pending confirmation"
     if paper["doi"]:
         tags["citation_doi"] = paper["doi"]
         data["identifier"] = "https://doi.org/" + paper["doi"]
+        doi_link = f'<a href="{escape(data["identifier"], quote=True)}">Zenodo DOI</a>'
+    else:
+        doi_link = ""
+    disclosure = (
+        f'<p>AI-assisted research with ChatGPT and Codex. '
+        f'<a href="{catalog["repository"]}/blob/main/AI_DISCLOSURE.md">Research disclosure</a>.</p>'
+    )
     theorem_links = "".join(
         f'<li><a href="../../theorems/index.html#{r["anchor"]}">{r["id"]} · {escape(r["title"])}</a></li>'
         for r in records if r["paper"] == pid and r["kind"] == "main"
@@ -112,7 +122,8 @@ def article(catalog, paper, records):
 <h1>{escape(title)}</h1>
 <p class="translation" lang="zh-Hans">{escape(paper['title_zh'])}</p>
 <p class="author-line">{escape(author_line)} · <time datetime="{catalog['release_date']}">{catalog['release_date']}</time></p>
-<p class="actions"><a class="primary" href="{pdf}" download>Download PDF</a><a href="../../citations.bib">BibTeX</a><a href="{version_tree(catalog)}/papers/{pid}/{pid}.tex">LaTeX source</a></p>
+<p class="actions"><a class="primary" href="{pdf}" download>Download PDF</a><a href="../../citations.bib">BibTeX</a><a href="{version_tree(catalog)}/papers/{pid}/{pid}.tex">LaTeX source</a>{doi_link}</p>
+{disclosure}
 <section aria-labelledby="abstract"><h2 id="abstract">Abstract</h2><p>{escape(abstract)}</p></section>
 <section aria-labelledby="main-theorems"><h2 id="main-theorems">Main theorems</h2><ul>{theorem_links}</ul></section>
 <p class="keywords">MSC 2020 · {', '.join(paper['msc'])}</p>

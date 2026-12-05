@@ -1,5 +1,7 @@
 # Schröder 多项式研究
 
+三篇论文署名为 **Chen ZG**（独立研究者），研究使用了 ChatGPT 和 Codex 辅助。[论文展示网站](https://czguna.github.io/schroeder-polynomials-research/) · [AI 辅助披露](AI_DISCLOSURE.md)
+
 [研究索引](RESEARCH_INDEX.md) · [定理总表](THEOREMS.md) · [AI 研究代理导读](AGENTS.md) · [三篇论文 BibTeX](CITATIONS.bib)
 
 大 Schröder 数 $S_j$ 见 [OEIS A006318](https://oeis.org/A006318)。令 $F_n(X)=\sum_{j=0}^nS_jX^{n-j}$，并记 $P(n)$ 为使它约化不可约的最小素数。没有见证时 $P(n)=+\infty$。Sun 的猜想要求每个 $n>2$ 都有 $P(n)<n(n+1)$。

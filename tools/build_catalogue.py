@@ -177,7 +177,10 @@ def bibliography(catalog):
         title = paper["title"].replace("Schröder", r'{Schr\"oder}')
         lines.append(f"@misc{{{paper['citation_key']},")
         if paper["authors"]:
-            names = " and ".join(a["name"] for a in paper["authors"])
+            names = " and ".join(
+                f"{a['family_name']}, {a['given_name']}" if "family_name" in a else a["name"]
+                for a in paper["authors"]
+            )
             lines.append(f"  author = {{{names}}},")
         if paper["doi"]:
             lines.append(f"  doi = {{{paper['doi']}}},")

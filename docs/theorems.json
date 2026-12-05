@@ -7,9 +7,16 @@
       "id": "paper1",
       "title": "Superlinear Non-Splitting Ranges and Root Bounds for Schröder Polynomials over Finite Fields",
       "title_zh": "Schröder 多项式在有限域上的超线性非分裂范围与根数界",
-      "authors": [],
+      "authors": [
+        {
+          "name": "Chen ZG",
+          "family_name": "Chen",
+          "given_name": "ZG",
+          "role": "Independent researcher"
+        }
+      ],
       "doi": null,
-      "license": null,
+      "license": "CC-BY-NC-4.0",
       "edition": "Revision 2, preprint candidate",
       "asset": "paper1-superlinear-non-splitting.pdf",
       "citation_key": "schroeder-nonsplitting-2026",
@@ -33,9 +40,16 @@
       "id": "paper2",
       "title": "Ramification, Galois Groups, and Irreducible Reductions of Schröder Polynomials",
       "title_zh": "局部分歧、伽罗瓦群与 Schröder 多项式的不可约约化",
-      "authors": [],
+      "authors": [
+        {
+          "name": "Chen ZG",
+          "family_name": "Chen",
+          "given_name": "ZG",
+          "role": "Independent researcher"
+        }
+      ],
       "doi": null,
-      "license": null,
+      "license": "CC-BY-NC-4.0",
       "edition": "First preprint candidate",
       "asset": "paper2-ramification-and-galois-groups.pdf",
       "citation_key": "schroeder-ramification-2026",
@@ -61,9 +75,16 @@
       "id": "paper3",
       "title": "Digital Structure and Frobenius Factorization of Schröder Polynomials",
       "title_zh": "Schröder 多项式的数位结构与 Frobenius 分解",
-      "authors": [],
+      "authors": [
+        {
+          "name": "Chen ZG",
+          "family_name": "Chen",
+          "given_name": "ZG",
+          "role": "Independent researcher"
+        }
+      ],
       "doi": null,
-      "license": null,
+      "license": "CC-BY-NC-4.0",
       "edition": "First preprint candidate",
       "asset": "paper3-digital-structure-and-frobenius.pdf",
       "citation_key": "schroeder-frobenius-2026",
